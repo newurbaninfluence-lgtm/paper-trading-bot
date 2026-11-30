@@ -5106,3 +5106,15 @@
 11-27 20:27:28 labeled 0 signals with outcomes
 11-27 20:27:30 daily report written
 11-27 20:27:30 bot session end
+11-30 08:38:34 alpaca paper mirror: ON
+11-30 08:38:34 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'ema_bounce', 'bull_flag', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+11-30 08:38:34 resumed state from 2026-11-27
+11-30 08:38:34 bot live start (max 5.9h)
+11-30 09:31:10 market brief written: briefs/2026-11-30.md (25 Benzinga items)
+11-30 09:31:12 scan keep SMMT +58.3% rvol 30.2 | [Benzinga] Summit Therapeutics Announces Positive Topline Results from Phase III
+11-30 09:31:12 scan keep LAES +39.1% rvol 175.1 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+11-30 09:31:12 scan keep DAVA +14.8% rvol 22.0 | [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors Encouraged - GlobeNew
+11-30 09:31:12 scan keep SNDK +7.3% rvol 3.2 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+11-30 09:31:12 scan drop PSLV +6.5% rvol 15.6: no news 24h
+11-30 09:31:12 scan drop WEGZY +6.2% rvol 6.3: no news 24h
+11-30 09:31:13 new day universe=['SMMT', 'LAES', 'DAVA', 'SNDK']
