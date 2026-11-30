@@ -5226,3 +5226,6 @@
 11-30 10:49:06 [$350] ALPACA result SMMT: sim $5.04 vs alpaca $None (partially open)
 11-30 10:50:05 status 200:done 250:done 350:done 400:done 550:done 1000:done
 11-30 11:00:05 status 200:done 250:done 350:done 400:done 550:done 1000:done
+11-30 11:10:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
+11-30 11:20:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
+11-30 11:30:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
