@@ -5179,3 +5179,43 @@
 11-30 10:00:05 scan keep CORZ +7.5% rvol 2.7 | [Benzinga] Needham Maintains Buy on Core Scientific, Lowers Price Target to $28 
 11-30 10:00:02 [$250] BUY 41 SEER @ 1.93 stop 1.87 half@1.99 tgt 2.05 | orb15 | 15-min ORB: closed above 15-min high 1.91, above VWAP | news: [Newswire] Seer, Inc. Announces Commencement of Modified Dut
 11-30 10:00:08 status 200:watching 250:pos SEER 350:watching 400:done 550:watching 1000:done
+11-30 10:08:02 [$200/vwap_pullback] SIGNAL CIFR: VWAP pullback: +8.6%, dipped to VWAP 6.12, reclaimed with green bar; stop 6.12; size 100%
+11-30 10:08:03 [$200] ALPACA paper bracket x2 sent: 24 CIFR limit 6.2 (ids 2)
+11-30 10:09:02 [$200] BUY 24 CIFR @ 6.2 stop 6.12 half@6.28 tgt 6.36 | vwap_pullback | VWAP pullback: +8.6%, dipped to VWAP 6.12, reclaimed with green bar | news: [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000)
+11-30 10:09:02 [$350/hod_break] SIGNAL SMMT: Gap-and-go: +73.4%, based 13 min, broke HOD 18.40 on 1.5x vol; stop 17.81; size 100%
+11-30 10:09:04 [$350] ALPACA paper bracket x2 sent: 5 SMMT limit 18.46 (ids 2)
+11-30 10:09:02 [$550/bull_flag] SIGNAL SMMT: Bull flag: 5.1% pole, 1.3% flag on light vol, broke 18.28; stop 18.03; size 100%
+11-30 10:09:04 [$550] ALPACA paper bracket x2 sent: 12 SMMT limit 18.46 (ids 2)
+11-30 10:10:02 [$200] EXIT 24 CIFR @ 6.1 (stop) total P&L $-2.4
+11-30 10:10:07 [$200] ALPACA result CIFR: sim $-2.4 vs alpaca $-0.96 (closed)
+11-30 10:10:02 [$350] BUY 5 SMMT @ 18.44 stop 17.81 half@19.07 tgt 19.7 | hod_break | Gap-and-go: +73.4%, based 13 min, broke HOD 18.40 on 1.5x vol | news: [Benzinga] Summit Therapeutics Announces Positive Topline Re
+11-30 10:10:02 [$550] BUY 13 SMMT @ 18.44 stop 18.03 half@18.85 tgt 19.26 | bull_flag | Bull flag: 5.1% pole, 1.3% flag on light vol, broke 18.28 | news: [Benzinga] Summit Therapeutics Announces Positive Topline Re
+11-30 10:10:07 status 200:done 250:pos SEER 350:pos SMMT 400:done 550:pos SMMT 1000:done
+11-30 10:12:02 [$250] EXIT 41 SEER @ 1.85 (stop) total P&L $-3.28
+11-30 10:12:06 [$250] ALPACA result SEER: sim $-3.28 vs alpaca $-1.55 (closed)
+11-30 10:15:03 scan keep SMMT +73.8% rvol 27.5 | [Benzinga] Summit Therapeutics Announces Positive Topline Results from Phase III
+11-30 10:15:03 scan keep LAES +40.1% rvol 123.2 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+11-30 10:15:03 scan keep SEER +33.2% rvol 326.6 | [Newswire] Seer, Inc. Announces Commencement of Modified Dutch Auction - GlobeNe
+11-30 10:15:03 scan keep DAVA +27.7% rvol 9.1 | [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors Encouraged - GlobeNew
+11-30 10:15:03 scan keep LIND +24.1% rvol 66.3 | [Benzinga] Lindblad Expeditions Agrees to Be Acquired in All-Cash Deal +8-K
+11-30 10:15:03 scan keep CABO +22.2% rvol 2.2 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+11-30 10:15:03 scan drop SILC +15.6% rvol 3.2: no news 24h
+11-30 10:15:03 scan keep VNET +10.6% rvol 2.7 | [Google News] What Investors Got Wrong About VNET Group Before A 68% Slide - Yah
+11-30 10:15:03 scan keep IREN +9.0% rvol 4.8 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+11-30 10:15:03 scan drop FINV +8.4% rvol 4.2: no news 24h
+11-30 10:15:03 scan keep IQMX +8.4% rvol 6.7 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+11-30 10:15:03 scan keep CMTL +8.0% rvol 3.6 | [Newswire] South Carolina Awards Allerium Multi-Year Contract for Continued Stat
+11-30 10:15:03 scan keep NBIS +7.9% rvol 4.2 | [Benzinga] Sereact, NVIDIA, Nebius, CEVA Logistics and Zalando Announce Closed T
+11-30 10:15:03 scan keep CIFR +7.6% rvol 2.1 | [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000) Interactive Stock C
+11-30 10:15:03 scan keep GEOS +7.3% rvol 2.9 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+11-30 10:15:03 scan keep ASTS +7.2% rvol 2.7 | [Benzinga] Deutsche Bank Upgrades AST SpaceMobile to Buy, Maintains Price Target
+11-30 10:15:03 scan keep CDXS +7.2% rvol 2.3 | [Benzinga] Codexis Reports Third Quarter 2026 Financial Results +8-K
+11-30 10:15:03 scan keep CRWV +6.9% rvol 3.5 | [Benzinga] Nvidia To $200? Here Are 10 Top Analyst Forecasts For Wednesday +8-K
+11-30 10:15:03 scan keep WULF +6.7% rvol 2.3 | [Benzinga] 10 Information Technology Stocks With Whale Alerts In Today’s Session
+11-30 10:15:03 scan keep GILT +6.6% rvol 4.3 | [Newswire] Gilat Consortium Selected for $303 Million Satellite-Based Tsunami Wa
+11-30 10:19:02 [$550] HALF OFF 6 SMMT @ 18.85 (+1R), stop to breakeven
+11-30 10:19:04 [$550] ALPACA runner stop moved to 18.46
+11-30 10:20:04 status 200:done 250:done 350:pos SMMT 400:done 550:pos SMMT 1000:done
+11-30 10:27:02 [$350] HALF OFF 2 SMMT @ 19.07 (+1R), stop to breakeven
+11-30 10:27:04 [$350] ALPACA runner stop moved to 18.46
+11-30 10:30:05 status 200:done 250:done 350:pos SMMT 400:done 550:pos SMMT 1000:done
