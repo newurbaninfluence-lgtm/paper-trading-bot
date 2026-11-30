@@ -174,3 +174,5 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-11-27,550,pm_high_break,LAES,8.22,73.0,36.0,1.21,,partially open
 2026-11-27,400,orb5,STLA,1.32,53.0,27.0,3.9,,partially open
 2026-11-27,1000,orb5,STLA,3.32,133.0,67.0,3.9,,partially open
+2026-11-30,400,orb5,DAVA,5.94,43.0,25.0,1.6512,,partially open
+2026-11-30,1000,orb5,DAVA,14.94,67.0,0.0,1.6522,,partially open

@@ -5118,3 +5118,64 @@
 11-30 09:31:12 scan drop PSLV +6.5% rvol 15.6: no news 24h
 11-30 09:31:12 scan drop WEGZY +6.2% rvol 6.3: no news 24h
 11-30 09:31:13 new day universe=['SMMT', 'LAES', 'DAVA', 'SNDK']
+11-30 09:36:02 [$400/orb5] SIGNAL DAVA: 5-min ORB: green first 5 min, closed above range high 1.63; stop 1.58; size 100%
+11-30 09:36:02 [$400] ALPACA paper bracket x2 sent: 50 DAVA limit 1.66 (ids 2)
+11-30 09:36:02 [$1000/orb5] SIGNAL DAVA: 5-min ORB: green first 5 min, closed above range high 1.63; stop 1.58; size 100%
+11-30 09:36:03 [$1000] ALPACA paper bracket x2 sent: 125 DAVA limit 1.66 (ids 2)
+11-30 09:37:02 [$400] BUY 66 DAVA @ 1.64 stop 1.58 half@1.7 tgt 1.76 | orb5 | 5-min ORB: green first 5 min, closed above range high 1.63 | news: [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors E
+11-30 09:37:02 [$1000] BUY 166 DAVA @ 1.64 stop 1.58 half@1.7 tgt 1.76 | orb5 | 5-min ORB: green first 5 min, closed above range high 1.63 | news: [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors E
+11-30 09:40:03 [$400] ALPACA entry not filled within 4 min: canceled unfilled part
+11-30 09:40:03 [$1000] ALPACA entry not filled within 4 min: canceled unfilled part
+11-30 09:40:03 status 200:watching 250:watching 350:watching 400:pos DAVA 550:watching 1000:pos DAVA
+11-30 09:45:03 scan keep SMMT +65.8% rvol 41.6 | [Benzinga] Summit Therapeutics Announces Positive Topline Results from Phase III
+11-30 09:45:03 scan keep LAES +36.3% rvol 217.6 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+11-30 09:45:03 scan keep SEER +32.3% rvol 607.9 | [Newswire] Seer, Inc. Announces Commencement of Modified Dutch Auction - GlobeNe
+11-30 09:45:03 scan keep DAVA +26.9% rvol 8.9 | [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors Encouraged - GlobeNew
+11-30 09:45:04 scan keep LIND +24.1% rvol 104.2 | [Benzinga] Lindblad Expeditions Agrees to Be Acquired in All-Cash Deal +8-K
+11-30 09:45:04 scan drop SILC +16.6% rvol 5.0: no news 24h
+11-30 09:45:04 scan keep IREN +12.9% rvol 5.5 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+11-30 09:45:04 scan keep CIFR +10.0% rvol 2.1 | [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000) Interactive Stock C
+11-30 09:45:04 scan keep SNDK +9.4% rvol 6.2 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+11-30 09:45:04 scan keep LU +9.3% rvol 5.1 | [Newswire] TAGRISSO® (osimertinib) plus savolitinib reduced the risk of disease 
+11-30 09:45:05 scan keep GEOS +9.3% rvol 2.5 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+11-30 09:45:05 scan keep NBIS +9.1% rvol 4.9 | [Benzinga] Sereact, NVIDIA, Nebius, CEVA Logistics and Zalando Announce Closed T
+11-30 09:45:05 scan keep CRWV +8.8% rvol 4.1 | [Benzinga] Nvidia To $200? Here Are 10 Top Analyst Forecasts For Wednesday +8-K
+11-30 09:45:06 scan keep GILT +8.6% rvol 8.2 | [Newswire] Gilat Consortium Selected for $303 Million Satellite-Based Tsunami Wa
+11-30 09:45:06 scan keep ANT +8.3% rvol 2.2 | [Benzinga] BMO Launches Canadian Depositary Receipt for Anthropic Shares
+11-30 09:45:06 scan keep KRT +8.3% rvol 3.8 | [Newswire] Karat Packaging Board of Directors Increases Share Repurchase Program
+11-30 09:45:06 scan keep ZKH +8.3% rvol 5.6 | [Newswire] ZKH and Intel Bring Industrial Multimodal AI to the Edge with LingLon
+11-30 09:45:06 scan keep AXTI +8.2% rvol 4.0 | [Benzinga] 10 Information Technology Stocks With Whale Alerts In Today’s Session
+11-30 09:45:06 scan keep AAOI +8.0% rvol 3.6 | [Benzinga] Applied Optoelectronics Remains Under Pressure After Last Week’s Q4 G
+11-30 09:45:06 scan keep IQMX +7.9% rvol 5.4 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+11-30 09:49:02 [$400] HALF OFF 33 DAVA @ 1.7 (+1R), stop to breakeven
+11-30 09:49:02 [$1000] HALF OFF 83 DAVA @ 1.7 (+1R), stop to breakeven
+11-30 09:49:04 [$1000] ALPACA runner stop moved to 1.66
+11-30 09:50:02 [$400] EXIT 33 DAVA @ 1.76 (target) total P&L $5.94
+11-30 09:50:06 [$400] ALPACA result DAVA: sim $5.94 vs alpaca $None (partially open)
+11-30 09:50:02 [$1000] EXIT 83 DAVA @ 1.76 (target) total P&L $14.94
+11-30 09:50:08 [$1000] ALPACA result DAVA: sim $14.94 vs alpaca $None (partially open)
+11-30 09:50:08 status 200:watching 250:watching 350:watching 400:done 550:watching 1000:done
+11-30 09:59:02 [$250/orb15] SIGNAL SEER: 15-min ORB: closed above 15-min high 1.91, above VWAP; stop 1.87; size 100%
+11-30 09:59:03 [$250] ALPACA paper bracket x2 sent: 31 SEER limit 1.95 (ids 2)
+11-30 10:00:03 scan keep SMMT +69.3% rvol 35.4 | [Benzinga] Summit Therapeutics Announces Positive Topline Results from Phase III
+11-30 10:00:03 scan keep LAES +42.9% rvol 169.4 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+11-30 10:00:03 scan keep SEER +32.9% rvol 445.7 | [Newswire] Seer, Inc. Announces Commencement of Modified Dutch Auction - GlobeNe
+11-30 10:00:03 scan keep DAVA +28.2% rvol 10.1 | [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors Encouraged - GlobeNew
+11-30 10:00:03 scan keep LIND +24.3% rvol 79.4 | [Benzinga] Lindblad Expeditions Agrees to Be Acquired in All-Cash Deal +8-K
+11-30 10:00:03 scan keep XRN +16.5% rvol 11.8 | [Benzinga] Chiron Real Estate Provides Update on Outpatient Medical Portfolio an
+11-30 10:00:03 scan drop SILC +15.5% rvol 4.1: no news 24h
+11-30 10:00:03 scan keep IREN +12.0% rvol 5.8 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+11-30 10:00:03 scan keep IAM +11.6% rvol 2.1 | [Benzinga] Jefferies Initiates Coverage On Iambic Therapeutics with Buy Rating, 
+11-30 10:00:03 scan keep CIFR +10.5% rvol 2.5 | [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000) Interactive Stock C
+11-30 10:00:03 scan keep IQMX +10.3% rvol 7.8 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+11-30 10:00:03 scan keep VNET +9.8% rvol 2.7 | [Google News] What Investors Got Wrong About VNET Group Before A 68% Slide - Yah
+11-30 10:00:03 scan keep LU +9.1% rvol 4.6 | [Newswire] TAGRISSO® (osimertinib) plus savolitinib reduced the risk of disease 
+11-30 10:00:03 scan keep WULF +9.1% rvol 2.7 | [Benzinga] 10 Information Technology Stocks With Whale Alerts In Today’s Session
+11-30 10:00:04 scan keep CMTL +9.1% rvol 4.5 | [Newswire] South Carolina Awards Allerium Multi-Year Contract for Continued Stat
+11-30 10:00:04 scan keep APLD +8.0% rvol 3.3 | [Benzinga] Soluna Holdings and Applied Digital Form Strategic Partnership for Te
+11-30 10:00:04 scan keep ASTS +7.7% rvol 3.2 | [Benzinga] Deutsche Bank Upgrades AST SpaceMobile to Buy, Maintains Price Target
+11-30 10:00:04 scan keep CRWV +7.7% rvol 4.3 | [Benzinga] Nvidia To $200? Here Are 10 Top Analyst Forecasts For Wednesday +8-K
+11-30 10:00:05 scan drop FINV +7.6% rvol 5.2: no news 24h
+11-30 10:00:05 scan keep CORZ +7.5% rvol 2.7 | [Benzinga] Needham Maintains Buy on Core Scientific, Lowers Price Target to $28 
+11-30 10:00:02 [$250] BUY 41 SEER @ 1.93 stop 1.87 half@1.99 tgt 2.05 | orb15 | 15-min ORB: closed above 15-min high 1.91, above VWAP | news: [Newswire] Seer, Inc. Announces Commencement of Modified Dut
+11-30 10:00:08 status 200:watching 250:pos SEER 350:watching 400:done 550:watching 1000:done
