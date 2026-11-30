@@ -178,3 +178,5 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-11-30,1000,orb5,DAVA,166,1.64,1.58,1.7,1.76,1.76,target,14.94,1.49,1.0,,1,"5-min ORB: green first 5 min, closed above range high 1.63 | news: [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors E"
 2026-11-30,200,vwap_pullback,CIFR,24,6.2,6.12,6.28,6.36,6.1,stop,-2.4,-1.2,1.0,,1,"VWAP pullback: +8.6%, dipped to VWAP 6.12, reclaimed with green bar | news: [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000)"
 2026-11-30,250,orb15,SEER,41,1.93,1.87,1.99,2.05,1.85,stop,-3.28,-1.31,1.0,,1,"15-min ORB: closed above 15-min high 1.91, above VWAP | news: [Newswire] Seer, Inc. Announces Commencement of Modified Dut"
+2026-11-30,550,bull_flag,SMMT,13,18.44,18.03,18.85,19.26,19.26,target,8.2,1.49,1.0,,1,"Bull flag: 5.1% pole, 1.3% flag on light vol, broke 18.28 | news: [Benzinga] Summit Therapeutics Announces Positive Topline Re"
+2026-11-30,350,hod_break,SMMT,5,18.44,17.81,19.07,19.7,19.7,target,5.04,1.44,1.0,,1,"Gap-and-go: +73.4%, based 13 min, broke HOD 18.40 on 1.5x vol | news: [Benzinga] Summit Therapeutics Announces Positive Topline Re"

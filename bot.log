@@ -5219,3 +5219,10 @@
 11-30 10:27:02 [$350] HALF OFF 2 SMMT @ 19.07 (+1R), stop to breakeven
 11-30 10:27:04 [$350] ALPACA runner stop moved to 18.46
 11-30 10:30:05 status 200:done 250:done 350:pos SMMT 400:done 550:pos SMMT 1000:done
+11-30 10:35:02 [$550] EXIT 7 SMMT @ 19.26 (target) total P&L $8.2
+11-30 10:35:07 [$550] ALPACA result SMMT: sim $8.2 vs alpaca $9.01 (closed)
+11-30 10:40:04 status 200:done 250:done 350:pos SMMT 400:done 550:done 1000:done
+11-30 10:49:02 [$350] EXIT 3 SMMT @ 19.7 (target) total P&L $5.04
+11-30 10:49:06 [$350] ALPACA result SMMT: sim $5.04 vs alpaca $None (partially open)
+11-30 10:50:05 status 200:done 250:done 350:done 400:done 550:done 1000:done
+11-30 11:00:05 status 200:done 250:done 350:done 400:done 550:done 1000:done
