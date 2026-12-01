@@ -5354,3 +5354,40 @@
 12-01 10:00:03 scan keep ASST +8.6% rvol 2.7 | [Newswire] Iconic Lambeau Field launches MyVenue in major POS upgrade. - Busines
 12-01 10:00:03 scan keep CTRN +8.6% rvol 12.3 | [Benzinga] Citi Trends Cancels $100 Million Shelf Registration and Plans to Resu
 12-01 10:00:07 status 200:watching 250:pos XE 350:pos PURR 400:pos CIFR 550:pos PURR 1000:pos CIFR
+12-01 10:03:02 [$200/vwap_pullback] SIGNAL AGLT: VWAP pullback: +9.7%, dipped to VWAP 8.87, reclaimed with green bar; stop 8.81; size 100%
+12-01 10:03:04 [$200] ALPACA paper bracket x2 sent: 15 AGLT limit 8.94 (ids 2)
+12-01 10:03:02 [$350] EXIT 25 PURR @ 8.36 (stop) total P&L $-4.0
+12-01 10:03:06 [$350] ALPACA result PURR: sim $-4.0 vs alpaca $-2.76 (closed)
+12-01 10:03:02 [$550] EXIT 39 PURR @ 8.36 (stop) total P&L $-6.24
+12-01 10:03:08 [$550] ALPACA result PURR: sim $-6.24 vs alpaca $-4.35 (closed)
+12-01 10:04:02 [$200] BUY 22 AGLT @ 8.84 stop 8.81 half@8.87 tgt 8.9 | vwap_pullback | VWAP pullback: +9.7%, dipped to VWAP 8.87, reclaimed with green bar | news: [Google News] Total debt per share of Agility Robotics, Inc.
+12-01 10:05:02 [$200] HALF OFF 11 AGLT @ 8.87 (+1R), stop to breakeven
+12-01 10:05:02 [$200] EXIT 11 AGLT @ 8.9 (target) total P&L $0.99
+12-01 10:05:07 [$200] ALPACA result AGLT: sim $0.99 vs alpaca $-2.57 (closed)
+12-01 10:10:04 status 200:done 250:pos XE 350:done 400:pos CIFR 550:done 1000:pos CIFR
+12-01 10:15:03 scan keep GLAS +52.3% rvol 41.2 | [Newswire] HSN Holiday Helpers - HSN
+12-01 10:15:03 scan keep STEM +22.0% rvol 14.3 | [Benzinga] SThree plc Executes Share Buyback
+12-01 10:15:03 scan drop HUT: negative news ([Newswire] Jiko Expands Access to T-Bill Offering - GlobeNewswire)
+12-01 10:15:03 scan keep UAMY +12.3% rvol 2.9 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-01 10:15:03 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-01 10:15:03 scan drop GEMI +11.9% rvol 2.9: no news 24h
+12-01 10:15:03 scan keep IAM +11.5% rvol 2.1 | [Benzinga] Jefferies Initiates Coverage On Iambic Therapeutics with Buy Rating, 
+12-01 10:15:03 scan keep CIFR +11.1% rvol 2.9 | [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000) Interactive Stock C
+12-01 10:15:03 scan keep INFQ +10.6% rvol 6.1 | [Benzinga] Infleqtion to Install Sqale Quantum Computer at NVIDIA Accelerated Qu
+12-01 10:15:03 scan keep SLS +10.3% rvol 2.8 | [Benzinga] SELLAS Life Sciences Announces Positive Topline Results from Pivotal 
+12-01 10:15:03 scan keep XE +9.1% rvol 2.1 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-01 10:15:03 scan keep APLD +8.3% rvol 3.1 | [Benzinga] Soluna Holdings and Applied Digital Form Strategic Partnership for Te
+12-01 10:15:04 scan keep NRGV +8.2% rvol 2.7 | [Google News] NTHI,HERZ,TRIN,EFOR,FFIN,GO,NXRT,AVBC,BLCO,CULP,VSNT,KWY,VIRC,FRST
+12-01 10:15:04 scan keep IREN +7.9% rvol 4.4 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+12-01 10:15:04 scan keep SANA +7.6% rvol 2.6 | [Google News] A type 1 diabetes graft kept working without immune suppression in
+12-01 10:15:04 scan keep SNAP +7.2% rvol 2.0 | [Newswire] CDE Solutions Leads the Way in EBT Chip Readiness as Nationwide SNAP 
+12-01 10:15:04 scan keep ASST +7.1% rvol 2.2 | [Newswire] Iconic Lambeau Field launches MyVenue in major POS upgrade. - Busines
+12-01 10:15:04 scan keep GLXY +6.9% rvol 2.0 | [Newswire] Galaxy Gaming Appoints Distinguished Gaming Industry Pioneer John M. 
+12-01 10:15:04 scan keep SMMT +6.8% rvol 7.3 | [Benzinga] Summit Therapeutics Announces Positive Topline Results from Phase III
+12-01 10:15:05 scan keep HOOD +6.6% rvol 2.7 | [Benzinga] Robinhood Plans January Launch of Weekend Trading for Stocks
+12-01 10:20:04 status 200:done 250:pos XE 350:done 400:pos CIFR 550:done 1000:pos CIFR
+12-01 10:30:05 status 200:done 250:pos XE 350:done 400:pos CIFR 550:done 1000:pos CIFR
+12-01 10:33:02 [$400] HALF OFF 9 CIFR @ 7.21 (+1R), stop to breakeven
+12-01 10:33:05 [$400] ALPACA runner stop moved to 7.01
+12-01 10:33:02 [$1000] HALF OFF 22 CIFR @ 7.21 (+1R), stop to breakeven
+12-01 10:33:05 [$1000] ALPACA runner stop moved to 7.01
