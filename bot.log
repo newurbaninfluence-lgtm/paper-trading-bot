@@ -5426,3 +5426,7 @@
 12-01 14:59:06 [$400] ALPACA result CIFR: sim $1.8 vs alpaca $2.64 (closed)
 12-01 14:59:02 [$1000] EXIT 23 CIFR @ 6.97 (breakeven) total P&L $4.38
 12-01 14:59:09 [$1000] ALPACA result CIFR: sim $4.38 vs alpaca $6.64 (closed)
+12-01 15:00:04 status 200:done 250:pos XE 350:done 400:done 550:done 1000:done
+12-01 15:10:04 status 200:done 250:pos XE 350:done 400:done 550:done 1000:done
+12-01 15:20:04 status 200:done 250:pos XE 350:done 400:done 550:done 1000:done
+12-01 15:30:06 status 200:done 250:pos XE 350:done 400:done 550:done 1000:done
