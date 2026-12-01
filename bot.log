@@ -5285,3 +5285,14 @@
 12-01 00:04:24 resumed state from 2026-11-30
 12-01 00:04:24 bot live start (max 5.9h)
 12-01 05:58:24 bot session end
+12-01 05:58:52 alpaca paper mirror: ON
+12-01 05:58:52 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'ema_bounce', 'bull_flag', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-01 05:58:52 resumed state from 2026-11-30
+12-01 05:58:52 bot live start (max 5.9h)
+12-01 09:31:30 market brief written: briefs/2026-12-01.md (25 Benzinga items)
+12-01 09:31:31 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-01 09:31:31 scan drop HUT: negative news ([Newswire] Jiko Expands Access to T-Bill Offering - GlobeNewswire)
+12-01 09:31:31 scan keep VPG +8.2% rvol 28.6 | [Newswire] Marriott Vacations Worldwide Corporation to Host 2026 Investor Day in
+12-01 09:31:31 scan keep YPF +5.0% rvol 2.2 | [Google News] YPF Mar 2027 80.000 call (YPF270319C00080000) interactive stock ch
+12-01 09:31:31 scan keep CRCL +4.1% rvol 2.3 | [Google News] Circle Rises 7% As Broad-Market Rebound Lifts Stocks - StocksToTra
+12-01 09:31:32 new day universe=['VPG', 'YPF', 'CRCL']
