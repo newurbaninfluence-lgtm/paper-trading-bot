@@ -5296,3 +5296,61 @@
 12-01 09:31:31 scan keep YPF +5.0% rvol 2.2 | [Google News] YPF Mar 2027 80.000 call (YPF270319C00080000) interactive stock ch
 12-01 09:31:31 scan keep CRCL +4.1% rvol 2.3 | [Google News] Circle Rises 7% As Broad-Market Rebound Lifts Stocks - StocksToTra
 12-01 09:31:32 new day universe=['VPG', 'YPF', 'CRCL']
+12-01 09:40:02 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:watching
+12-01 09:45:02 scan keep GLAS +42.4% rvol 51.9 | [Newswire] HSN Holiday Helpers - HSN
+12-01 09:45:03 scan drop GEMI +14.4% rvol 3.2: no news 24h
+12-01 09:45:03 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-01 09:45:03 scan drop HUT: negative news ([Newswire] Jiko Expands Access to T-Bill Offering - GlobeNewswire)
+12-01 09:45:03 scan keep INFQ +10.1% rvol 9.4 | [Benzinga] Infleqtion to Install Sqale Quantum Computer at NVIDIA Accelerated Qu
+12-01 09:45:03 scan keep UAMY +9.7% rvol 2.2 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-01 09:45:03 scan keep CIFR +9.0% rvol 2.2 | [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000) Interactive Stock C
+12-01 09:45:03 scan keep IAM +9.0% rvol 2.1 | [Benzinga] Jefferies Initiates Coverage On Iambic Therapeutics with Buy Rating, 
+12-01 09:45:04 scan drop SLQT +8.8% rvol 2.2: no news 24h
+12-01 09:45:04 scan keep TEM +8.7% rvol 3.7 | [Benzinga] Tempus AI Reports Third Quarter 2026 Financial Results +8-K
+12-01 09:45:04 scan keep PURR +8.6% rvol 2.1 | [Newswire] lemme - Instagram +8-K
+12-01 09:45:04 scan keep XE +8.5% rvol 2.3 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-01 09:45:04 scan keep FLNC +8.5% rvol 3.2 | [Benzinga] Goldman Sachs Maintains Neutral on Fluence Energy, Lowers Price Targe
+12-01 09:45:04 scan keep BYND +8.4% rvol 3.4 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-01 09:45:04 scan keep AGLT +8.2% rvol 5.1 | [Google News] Total debt per share of Agility Robotics, Inc. – NASDAQ:AGLT - Tra
+12-01 09:45:05 scan keep SANA +7.9% rvol 2.8 | [Google News] A type 1 diabetes graft kept working without immune suppression in
+12-01 09:45:05 scan keep LINC +7.6% rvol 2.3 | [Benzinga] Lincoln Educational Services Corporation Reports Third Quarter 2026 F
+12-01 09:45:05 scan keep IMSR +7.4% rvol 2.2 | [Benzinga] Terrestrial Energy Announces Share Repurchase Program +8-K
+12-01 09:45:06 scan drop RELY: negative news ([Newswire] The Trade Desk Launches Open Measurement, Offering Free Ind)
+12-01 09:45:06 scan keep WULF +7.0% rvol 2.3 | [Benzinga] 10 Information Technology Stocks With Whale Alerts In Today’s Session
+12-01 09:46:02 [$250/orb15] SIGNAL XE: 15-min ORB: closed above 15-min high 9.40, above VWAP; stop 9.17; size 100%
+12-01 09:46:04 [$250] ALPACA paper bracket x2 sent: 7 XE limit 9.5 (ids 2)
+12-01 09:46:02 [$400/orb5] SIGNAL CIFR: 5-min ORB: green first 5 min, closed above range high 6.89; stop 6.77; size 100%
+12-01 09:46:04 [$400] ALPACA paper bracket x2 sent: 16 CIFR limit 7.01 (ids 2)
+12-01 09:46:02 [$1000/orb5] SIGNAL CIFR: 5-min ORB: green first 5 min, closed above range high 6.89; stop 6.77; size 100%
+12-01 09:46:04 [$1000] ALPACA paper bracket x2 sent: 41 CIFR limit 7.01 (ids 2)
+12-01 09:47:02 [$250] BUY 7 XE @ 9.5 stop 9.17 half@9.83 tgt 10.16 | orb15 | 15-min ORB: closed above 15-min high 9.40, above VWAP | news: [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply
+12-01 09:47:02 [$400] BUY 18 CIFR @ 6.99 stop 6.77 half@7.21 tgt 7.43 | orb5 | 5-min ORB: green first 5 min, closed above range high 6.89 | news: [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000)
+12-01 09:47:02 [$1000] BUY 45 CIFR @ 6.99 stop 6.77 half@7.21 tgt 7.43 | orb5 | 5-min ORB: green first 5 min, closed above range high 6.89 | news: [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000)
+12-01 09:50:05 status 200:watching 250:pos XE 350:watching 400:pos CIFR 550:watching 1000:pos CIFR
+12-01 09:56:02 [$350/bull_flag] SIGNAL PURR: Bull flag: 3.3% pole, 1.1% flag on light vol, broke 8.48; stop 8.38; size 100%
+12-01 09:56:04 [$350] ALPACA paper bracket x2 sent: 23 PURR limit 8.53 (ids 2)
+12-01 09:56:02 [$550/bull_flag] SIGNAL PURR: Bull flag: 3.3% pole, 1.1% flag on light vol, broke 8.48; stop 8.38; size 100%
+12-01 09:56:04 [$550] ALPACA paper bracket x2 sent: 36 PURR limit 8.53 (ids 2)
+12-01 09:57:02 [$350] BUY 25 PURR @ 8.52 stop 8.38 half@8.66 tgt 8.8 | bull_flag | Bull flag: 3.3% pole, 1.1% flag on light vol, broke 8.48 | news: [Newswire] lemme - Instagram +8-K
+12-01 09:57:02 [$550] BUY 39 PURR @ 8.52 stop 8.38 half@8.66 tgt 8.8 | bull_flag | Bull flag: 3.3% pole, 1.1% flag on light vol, broke 8.48 | news: [Newswire] lemme - Instagram +8-K
+12-01 10:00:02 scan keep GLAS +48.4% rvol 51.0 | [Newswire] HSN Holiday Helpers - HSN
+12-01 10:00:02 scan keep STEM +28.4% rvol 18.4 | [Benzinga] SThree plc Executes Share Buyback
+12-01 10:00:02 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-01 10:00:02 scan drop GEMI +14.7% rvol 3.5: no news 24h
+12-01 10:00:02 scan drop HUT: negative news ([Newswire] Jiko Expands Access to T-Bill Offering - GlobeNewswire)
+12-01 10:00:02 scan keep UAMY +12.9% rvol 2.8 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-01 10:00:02 scan keep INFQ +12.2% rvol 8.0 | [Benzinga] Infleqtion to Install Sqale Quantum Computer at NVIDIA Accelerated Qu
+12-01 10:00:02 scan keep AGLT +12.0% rvol 5.5 | [Google News] Total debt per share of Agility Robotics, Inc. – NASDAQ:AGLT - Tra
+12-01 10:00:02 scan keep CIFR +11.3% rvol 2.9 | [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000) Interactive Stock C
+12-01 10:00:02 scan keep XE +10.6% rvol 2.5 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-01 10:00:02 scan keep IREN +10.3% rvol 4.9 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+12-01 10:00:03 scan keep EROC +10.2% rvol 2.1 | [Google News] ERock (NYSE:EROC) - Stock Analysis - Simply Wall St
+12-01 10:00:03 scan keep APLD +10.1% rvol 3.7 | [Benzinga] Soluna Holdings and Applied Digital Form Strategic Partnership for Te
+12-01 10:00:03 scan keep SLS +9.9% rvol 2.9 | [Benzinga] SELLAS Life Sciences Announces Positive Topline Results from Pivotal 
+12-01 10:00:03 scan keep TEM +9.7% rvol 3.4 | [Benzinga] Tempus AI Reports Third Quarter 2026 Financial Results +8-K
+12-01 10:00:03 scan keep MSTR +9.2% rvol 4.0 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
+12-01 10:00:03 scan keep GLXY +8.9% rvol 2.3 | [Newswire] Galaxy Gaming Appoints Distinguished Gaming Industry Pioneer John M. 
+12-01 10:00:03 scan keep SANA +8.7% rvol 2.7 | [Google News] A type 1 diabetes graft kept working without immune suppression in
+12-01 10:00:03 scan keep ASST +8.6% rvol 2.7 | [Newswire] Iconic Lambeau Field launches MyVenue in major POS upgrade. - Busines
+12-01 10:00:03 scan keep CTRN +8.6% rvol 12.3 | [Benzinga] Citi Trends Cancels $100 Million Shelf Registration and Plans to Resu
+12-01 10:00:07 status 200:watching 250:pos XE 350:pos PURR 400:pos CIFR 550:pos PURR 1000:pos CIFR
