@@ -5391,3 +5391,6 @@
 12-01 10:33:05 [$400] ALPACA runner stop moved to 7.01
 12-01 10:33:02 [$1000] HALF OFF 22 CIFR @ 7.21 (+1R), stop to breakeven
 12-01 10:33:05 [$1000] ALPACA runner stop moved to 7.01
+12-01 10:40:04 status 200:done 250:pos XE 350:done 400:pos CIFR 550:done 1000:pos CIFR
+12-01 10:50:05 status 200:done 250:pos XE 350:done 400:pos CIFR 550:done 1000:pos CIFR
+12-01 11:00:08 status 200:done 250:pos XE 350:done 400:pos CIFR 550:done 1000:pos CIFR
