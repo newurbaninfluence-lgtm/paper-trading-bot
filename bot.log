@@ -5430,3 +5430,14 @@
 12-01 15:10:04 status 200:done 250:pos XE 350:done 400:done 550:done 1000:done
 12-01 15:20:04 status 200:done 250:pos XE 350:done 400:done 550:done 1000:done
 12-01 15:30:06 status 200:done 250:pos XE 350:done 400:done 550:done 1000:done
+12-01 15:40:04 status 200:done 250:pos XE 350:done 400:done 550:done 1000:done
+12-01 15:50:05 status 200:done 250:pos XE 350:done 400:done 550:done 1000:done
+12-01 15:55:02 [$250] EXIT 7 XE @ 9.51 (time) total P&L $0.07
+12-01 15:55:36 alpaca DELETE /orders/e6e6f8cc-5d38-427f-a404-38ff87b20aad -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-01 15:55:37 alpaca DELETE /orders/1668dfd2-f5fc-436f-a126-facff138b32a -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-01 15:55:38 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"9","held_for_orders":"9","message":"insufficient qty available for order (requested: 7, available: 0)","related_orders":["479e9aaa-3c21-4268-a074-b3cd4'
+12-01 15:55:40 [$250] ALPACA result XE: sim $0.07 vs alpaca $None (partially open)
+12-01 16:02:35 fill test: 72 fills, avg buy vs next-bar open +0.147%, vs simulator -0.199%
+12-01 16:02:57 labeled 66 signals with outcomes
+12-01 16:03:01 daily report written
+12-01 16:03:01 bot session end
