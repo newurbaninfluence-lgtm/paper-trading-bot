@@ -5523,3 +5523,36 @@
 12-02 10:00:07 status 200:pos PEW 250:pos IRWD 350:pos NCNO 400:pos SMMT 550:pos PEW 1000:pos SMMT
 12-02 10:01:02 [$350] EXIT 7 NCNO @ 21.26 (stop) total P&L $-3.29
 12-02 10:01:06 [$350] ALPACA result NCNO: sim $-3.29 vs alpaca $-3.26 (closed)
+12-02 10:03:02 [$400] EXIT 4 SMMT @ 25.38 (stop) total P&L $-3.44
+12-02 10:03:05 [$400] ALPACA result SMMT: sim $-3.44 vs alpaca $-3.35 (closed)
+12-02 10:03:02 [$1000] EXIT 12 SMMT @ 25.38 (stop) total P&L $-10.32
+12-02 10:03:08 [$1000] ALPACA result SMMT: sim $-10.32 vs alpaca $-10.02 (closed)
+12-02 10:08:02 [$250] HALF OFF 5 IRWD @ 6.23 (+1R), stop to breakeven
+12-02 10:08:04 [$250] ALPACA runner stop moved to 6.03
+12-02 10:10:04 status 200:pos PEW 250:pos IRWD 350:done 400:done 550:pos PEW 1000:done
+12-02 10:15:03 scan keep CABO +33.1% rvol 8.3 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-02 10:15:03 scan keep IRWD +16.7% rvol 7.5 | [Benzinga] Ironwood Pharmaceuticals Reports Third Quarter 2026 Results and Raise
+12-02 10:15:03 scan keep NWL +16.5% rvol 7.4 | [Benzinga] Deutsche Bank Lowers Newell Brands Price Target to $5 +8-K
+12-02 10:15:03 scan drop ANTX: negative news ([Benzinga] AN2 Therapeutics Announces Pricing of $40 Million Underwrit)
+12-02 10:15:03 scan keep LFTO +11.9% rvol 30.1 | [Benzinga] RBC Raises Price Target on Liftoff Mobile to $38 From $35 +8-K
+12-02 10:15:03 scan keep OOMA +11.9% rvol 4.2 | [Benzinga] Ooma Reports Fiscal Third Quarter 2027 Financial Results +8-K
+12-02 10:15:03 scan keep METC +11.9% rvol 2.5 | [Google News] (METC) Movement as an Input in Quant Signal Sets - Stock Traders D
+12-02 10:15:03 scan keep STEM +11.5% rvol 18.2 | [Benzinga] SThree plc Executes Share Buyback
+12-02 10:15:03 scan keep SANA +11.0% rvol 3.5 | [Google News] A type 1 diabetes graft kept working without immune suppression in
+12-02 10:15:03 scan keep PEW +10.6% rvol 11.1 | [Google News] Black Friday and Cyber Monday sales grew over 40% year over year a
+12-02 10:15:03 scan keep EROC +10.1% rvol 2.2 | [Google News] ERock (NYSE:EROC) - Stock Analysis - Simply Wall St
+12-02 10:15:05 scan keep JMIA +9.6% rvol 3.0 | [Google News] Jumia and mylo Partner to Bring Buy Now, Pay Later (BNPL) to Onlin
+12-02 10:15:05 scan keep CRNC +9.1% rvol 7.0 | [Benzinga] Cerence Inc. Reports Financial Results for Fourth Quarter and Fiscal 
+12-02 10:15:05 scan keep SMMT +8.7% rvol 7.7 | [Benzinga] Summit Therapeutics Announces Positive Topline Results from Phase III
+12-02 10:15:05 scan keep USAR +8.6% rvol 4.5 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-02 10:15:05 scan keep EVO +8.4% rvol 3.0 | [Newswire] Evolution Well Services Announces Three-Year Three-Fleet Extension wi
+12-02 10:15:05 scan drop VC: negative news ([Newswire] SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PRICING OF COMMON S)
+12-02 10:15:05 scan keep CDNA +7.8% rvol 2.1 | [Benzinga] BTIG Maintains Buy on CareDx, Raises Price Target to $92 +8-K
+12-02 10:15:05 scan keep UAMY +7.5% rvol 2.5 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-02 10:15:05 scan keep CHA +7.5% rvol 4.6 | [Benzinga] Chagee Declares Special Cash Dividend Of ~$1.95/Share Or ADS; Board A
+12-02 10:20:04 status 200:pos PEW 250:pos IRWD 350:done 400:done 550:pos PEW 1000:done
+12-02 10:30:04 status 200:pos PEW 250:pos IRWD 350:done 400:done 550:pos PEW 1000:done
+12-02 10:32:02 [$200] EXIT 28 PEW @ 1.42 (stop) total P&L $-2.52
+12-02 10:32:07 [$200] ALPACA result PEW: sim $-2.52 vs alpaca $-1.38 (closed)
+12-02 10:32:02 [$550] EXIT 78 PEW @ 1.42 (stop) total P&L $-7.02
+12-02 10:32:09 [$550] ALPACA result PEW: sim $-7.02 vs alpaca $-4.08 (closed)

@@ -187,3 +187,7 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-01,1000,orb5,CIFR,45,6.99,6.77,7.21,7.43,6.97,breakeven,4.38,0.44,1.0,,1,"5-min ORB: green first 5 min, closed above range high 6.89 | news: [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000)"
 2026-12-01,250,orb15,XE,7,9.5,9.17,9.83,10.16,9.51,time,0.07,0.03,1.0,,1,"15-min ORB: closed above 15-min high 9.40, above VWAP | news: [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply"
 2026-12-02,350,bull_flag,NCNO,7,21.73,21.29,22.17,22.61,21.26,stop,-3.29,-0.94,1.0,,1,"Bull flag: 5.9% pole, 1.4% flag on light vol, broke 21.60 | news: [Benzinga] Morgan Stanley Adjusts nCino Price Target to $26 "
+2026-12-02,400,orb5,SMMT,4,26.24,25.42,27.06,27.88,25.38,stop,-3.44,-0.86,1.0,,1,"5-min ORB: green first 5 min, closed above range high 26.10 | news: [Benzinga] Summit Therapeutics Announces Positive Topline Re"
+2026-12-02,1000,orb5,SMMT,12,26.24,25.42,27.06,27.88,25.38,stop,-10.32,-1.03,1.0,,1,"5-min ORB: green first 5 min, closed above range high 26.10 | news: [Benzinga] Summit Therapeutics Announces Positive Topline Re"
+2026-12-02,200,pm_high_break,PEW,28,1.51,1.44,1.58,1.65,1.42,stop,-2.52,-1.26,1.0,,1,"Premarket-high break: closed above PM high 1.49, above VWAP | news: [Google News] Black Friday and Cyber Monday sales grew over "
+2026-12-02,550,pm_high_break,PEW,78,1.51,1.44,1.58,1.65,1.42,stop,-7.02,-1.28,1.0,,1,"Premarket-high break: closed above PM high 1.49, above VWAP | news: [Google News] Black Friday and Cyber Monday sales grew over "
