@@ -5449,3 +5449,14 @@
 12-01 16:03:45 labeled 0 signals with outcomes
 12-01 16:03:49 daily report written
 12-01 16:03:49 bot session end
+12-02 06:14:43 alpaca paper mirror: ON
+12-02 06:14:43 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'ema_bounce', 'bull_flag', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-02 06:14:43 resumed state from 2026-12-01
+12-02 06:14:43 bot live start (max 5.9h)
+12-02 09:31:23 market brief written: briefs/2026-12-02.md (25 Benzinga items)
+12-02 09:31:24 scan keep BHR +9.6% rvol 2.4 | [Google News] Braemar Hotels Releases Preliminary Twelve-Month Luxury Portfolio 
+12-02 09:31:25 scan drop STG +9.5% rvol 10.7: no news 24h
+12-02 09:31:26 scan keep PEW +7.3% rvol 14.8 | [Google News] Black Friday and Cyber Monday sales grew over 40% year over year a
+12-02 09:31:26 scan keep SMMT +6.8% rvol 2.6 | [Benzinga] Summit Therapeutics Announces Positive Topline Results from Phase III
+12-02 09:31:26 scan keep CRNC +4.5% rvol 5.2 | [Benzinga] Cerence Inc. Reports Financial Results for Fourth Quarter and Fiscal 
+12-02 09:31:27 new day universe=['BHR', 'PEW', 'SMMT', 'CRNC']
