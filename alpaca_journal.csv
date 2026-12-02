@@ -191,3 +191,4 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-02,1000,orb5,SMMT,-10.32,12.0,12.0,26.235,-10.02,closed
 2026-12-02,200,pm_high_break,PEW,-2.52,24.0,24.0,1.49,-1.38,closed
 2026-12-02,550,pm_high_break,PEW,-7.02,68.0,68.0,1.49,-4.08,closed
+2026-12-02,250,orb15,IRWD,1.46,10.0,5.0,6.03,,partially open

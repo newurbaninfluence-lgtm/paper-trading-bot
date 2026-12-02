@@ -5592,3 +5592,12 @@
 12-02 15:20:06 status 200:done 250:pos IRWD 350:done 400:done 550:done 1000:done
 12-02 15:30:04 status 200:done 250:pos IRWD 350:done 400:done 550:done 1000:done
 12-02 15:40:06 status 200:done 250:pos IRWD 350:done 400:done 550:done 1000:done
+12-02 15:50:05 status 200:done 250:pos IRWD 350:done 400:done 550:done 1000:done
+12-02 15:55:02 [$250] EXIT 6 IRWD @ 6.07 (time) total P&L $1.46
+12-02 15:55:17 alpaca DELETE /orders/f91916eb-e2f9-4e6c-a7d7-20013a9cbe09 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-02 15:55:18 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"8","held_for_orders":"8","message":"insufficient qty available for order (requested: 5, available: 0)","related_orders":["cdf74315-b3fd-437b-bda8-b9b46'
+12-02 15:55:20 [$250] ALPACA result IRWD: sim $1.46 vs alpaca $None (partially open)
+12-02 16:02:17 fill test: 46 fills, avg buy vs next-bar open +0.201%, vs simulator -0.166%
+12-02 16:02:27 labeled 44 signals with outcomes
+12-02 16:02:30 daily report written
+12-02 16:02:30 bot session end
