@@ -186,3 +186,4 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-01,400,orb5,CIFR,1.8,16.0,16.0,6.97,2.64,closed
 2026-12-01,1000,orb5,CIFR,4.38,41.0,41.0,6.97,6.64,closed
 2026-12-01,250,orb15,XE,0.07,7.0,0.0,9.5,,partially open
+2026-12-02,350,bull_flag,NCNO,-3.29,8.0,8.0,21.6475,-3.26,closed

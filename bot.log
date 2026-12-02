@@ -5460,3 +5460,66 @@
 12-02 09:31:26 scan keep SMMT +6.8% rvol 2.6 | [Benzinga] Summit Therapeutics Announces Positive Topline Results from Phase III
 12-02 09:31:26 scan keep CRNC +4.5% rvol 5.2 | [Benzinga] Cerence Inc. Reports Financial Results for Fourth Quarter and Fiscal 
 12-02 09:31:27 new day universe=['BHR', 'PEW', 'SMMT', 'CRNC']
+12-02 09:40:02 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:watching
+12-02 09:44:02 [$400/orb5] SIGNAL SMMT: 5-min ORB: green first 5 min, closed above range high 26.10; stop 25.42; size 100%
+12-02 09:44:03 [$400] ALPACA paper bracket x2 sent: 4 SMMT limit 26.24 (ids 2)
+12-02 09:44:02 [$1000/orb5] SIGNAL SMMT: 5-min ORB: green first 5 min, closed above range high 26.10; stop 25.42; size 100%
+12-02 09:44:03 [$1000] ALPACA paper bracket x2 sent: 12 SMMT limit 26.24 (ids 2)
+12-02 09:45:02 scan keep CABO +16.5% rvol 4.2 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-02 09:45:03 scan keep GTLB +15.7% rvol 17.7 | [Benzinga] RBC Raises Price Target on GitLab to $67 From $60 +8-K
+12-02 09:45:03 scan keep ASAN +14.2% rvol 3.1 | [Benzinga] Asana Reports Fiscal Q3 Results and Provides Financial Outlook +8-K
+12-02 09:45:03 scan keep SMMT +13.2% rvol 9.9 | [Benzinga] Summit Therapeutics Announces Positive Topline Results from Phase III
+12-02 09:45:03 scan keep NWL +12.5% rvol 8.7 | [Benzinga] Deutsche Bank Lowers Newell Brands Price Target to $5 +8-K
+12-02 09:45:04 scan keep OOMA +11.9% rvol 6.4 | [Benzinga] Ooma Reports Fiscal Third Quarter 2027 Financial Results +8-K
+12-02 09:45:05 scan drop ANTX: negative news ([Benzinga] AN2 Therapeutics Announces Pricing of $40 Million Underwrit)
+12-02 09:45:05 scan keep PEW +9.9% rvol 17.7 | [Google News] Black Friday and Cyber Monday sales grew over 40% year over year a
+12-02 09:45:05 scan keep IRWD +9.8% rvol 7.7 | [Benzinga] Ironwood Pharmaceuticals Reports Third Quarter 2026 Results and Raise
+12-02 09:45:05 scan keep SANA +7.3% rvol 3.9 | [Google News] A type 1 diabetes graft kept working without immune suppression in
+12-02 09:45:05 scan keep CLMT +7.3% rvol 2.2 | [Benzinga] Calumet, Inc. to Host Investor Day on January 26, 2027
+12-02 09:45:06 scan drop VC: negative news ([Newswire] SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PRICING OF COMMON S)
+12-02 09:45:06 scan keep NCNO +7.0% rvol 2.8 | [Benzinga] Morgan Stanley Adjusts nCino Price Target to $26 From $25 +8-K
+12-02 09:45:06 scan keep USAR +6.8% rvol 3.1 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-02 09:45:07 scan keep YSG +6.5% rvol 7.7 | [Google News] Veho, Yatsen say AI tech can help strengthen consumers' trust - ma
+12-02 09:45:07 scan keep ANVS +6.0% rvol 4.5 | [SEC] 8-K filed 2026-10-30
+12-02 09:45:07 scan keep LFTO +5.8% rvol 49.3 | [Benzinga] RBC Raises Price Target on Liftoff Mobile to $38 From $35 +8-K
+12-02 09:45:08 scan keep HQY +5.8% rvol 2.2 | [Benzinga] Baird Maintains Outperform Rating and Raises Price Target for HealthE
+12-02 09:45:08 scan keep RKT +5.5% rvol 8.0 | [Benzinga] Rocket Companies to Join S&P 500
+12-02 09:45:10 scan keep UVV +5.1% rvol 3.0 | [Google News] Universal (NYSE:UVV) CEO Preston Douglas Wigner Purchases 6,114 Sh
+12-02 09:45:02 [$400] BUY 4 SMMT @ 26.24 stop 25.42 half@27.06 tgt 27.88 | orb5 | 5-min ORB: green first 5 min, closed above range high 26.10 | news: [Benzinga] Summit Therapeutics Announces Positive Topline Re
+12-02 09:45:02 [$1000] BUY 12 SMMT @ 26.24 stop 25.42 half@27.06 tgt 27.88 | orb5 | 5-min ORB: green first 5 min, closed above range high 26.10 | news: [Benzinga] Summit Therapeutics Announces Positive Topline Re
+12-02 09:46:02 [$250/orb15] SIGNAL IRWD: 15-min ORB: closed above 15-min high 5.99, above VWAP; stop 5.79; size 100%
+12-02 09:46:04 [$250] ALPACA paper bracket x2 sent: 10 IRWD limit 6.03 (ids 2)
+12-02 09:47:02 [$250] BUY 11 IRWD @ 6.01 stop 5.79 half@6.23 tgt 6.45 | orb15 | 15-min ORB: closed above 15-min high 5.99, above VWAP | news: [Benzinga] Ironwood Pharmaceuticals Reports Third Quarter 20
+12-02 09:50:03 status 200:watching 250:pos IRWD 350:watching 400:pos SMMT 550:watching 1000:pos SMMT
+12-02 09:52:02 [$200/pm_high_break] SIGNAL PEW: Premarket-high break: closed above PM high 1.49, above VWAP; stop 1.44; size 100%
+12-02 09:52:04 [$200] ALPACA paper bracket x2 sent: 24 PEW limit 1.52 (ids 2)
+12-02 09:52:02 [$550/pm_high_break] SIGNAL PEW: Premarket-high break: closed above PM high 1.49, above VWAP; stop 1.44; size 100%
+12-02 09:52:04 [$550] ALPACA paper bracket x2 sent: 68 PEW limit 1.52 (ids 2)
+12-02 09:53:02 [$200] BUY 28 PEW @ 1.51 stop 1.44 half@1.58 tgt 1.65 | pm_high_break | Premarket-high break: closed above PM high 1.49, above VWAP | news: [Google News] Black Friday and Cyber Monday sales grew over 
+12-02 09:53:02 [$550] BUY 78 PEW @ 1.51 stop 1.44 half@1.58 tgt 1.65 | pm_high_break | Premarket-high break: closed above PM high 1.49, above VWAP | news: [Google News] Black Friday and Cyber Monday sales grew over 
+12-02 09:56:02 [$350/bull_flag] SIGNAL NCNO: Bull flag: 5.9% pole, 1.4% flag on light vol, broke 21.60; stop 21.29; size 100%
+12-02 09:56:04 [$350] ALPACA paper bracket x2 sent: 8 NCNO limit 21.69 (ids 2)
+12-02 09:57:02 [$350] BUY 7 NCNO @ 21.73 stop 21.29 half@22.17 tgt 22.61 | bull_flag | Bull flag: 5.9% pole, 1.4% flag on light vol, broke 21.60 | news: [Benzinga] Morgan Stanley Adjusts nCino Price Target to $26 
+12-02 10:00:02 scan keep CABO +24.0% rvol 4.7 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-02 10:00:02 scan keep NWL +14.7% rvol 9.2 | [Benzinga] Deutsche Bank Lowers Newell Brands Price Target to $5 +8-K
+12-02 10:00:02 scan drop ANTX: negative news ([Benzinga] AN2 Therapeutics Announces Pricing of $40 Million Underwrit)
+12-02 10:00:02 scan keep PEW +12.5% rvol 13.9 | [Google News] Black Friday and Cyber Monday sales grew over 40% year over year a
+12-02 10:00:02 scan keep IRWD +11.7% rvol 7.8 | [Benzinga] Ironwood Pharmaceuticals Reports Third Quarter 2026 Results and Raise
+12-02 10:00:02 scan keep GTLB +11.5% rvol 16.6 | [Benzinga] RBC Raises Price Target on GitLab to $67 From $60 +8-K
+12-02 10:00:02 scan keep OOMA +11.0% rvol 5.5 | [Benzinga] Ooma Reports Fiscal Third Quarter 2027 Financial Results +8-K
+12-02 10:00:02 scan keep USAR +10.5% rvol 4.6 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-02 10:00:02 scan keep STEM +9.9% rvol 24.0 | [Benzinga] SThree plc Executes Share Buyback
+12-02 10:00:02 scan keep SMMT +9.9% rvol 9.3 | [Benzinga] Summit Therapeutics Announces Positive Topline Results from Phase III
+12-02 10:00:02 scan keep LFTO +8.7% rvol 39.3 | [Benzinga] RBC Raises Price Target on Liftoff Mobile to $38 From $35 +8-K
+12-02 10:00:02 scan keep SANA +8.6% rvol 4.0 | [Google News] A type 1 diabetes graft kept working without immune suppression in
+12-02 10:00:02 scan drop VC: negative news ([Newswire] SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PRICING OF COMMON S)
+12-02 10:00:02 scan keep EROC +7.9% rvol 2.5 | [Google News] ERock (NYSE:EROC) - Stock Analysis - Simply Wall St
+12-02 10:00:03 scan keep EVO +7.7% rvol 3.6 | [Newswire] Evolution Well Services Announces Three-Year Three-Fleet Extension wi
+12-02 10:00:03 scan keep CLMT +7.6% rvol 2.1 | [Benzinga] Calumet, Inc. to Host Investor Day on January 26, 2027
+12-02 10:00:04 scan keep DCI +7.6% rvol 2.1 | [Benzinga] Donaldson Reports Record First Quarter Fiscal 2027 Sales and Earnings
+12-02 10:00:04 scan keep CDNA +7.4% rvol 2.2 | [Benzinga] BTIG Maintains Buy on CareDx, Raises Price Target to $92 +8-K
+12-02 10:00:04 scan drop MOGU +7.4% rvol 29.5: no news 24h
+12-02 10:00:05 scan keep BKD +7.3% rvol 2.5 | [Google News] Brookdale Senior Living director buys $460,760 in stock By Investi
+12-02 10:00:07 status 200:pos PEW 250:pos IRWD 350:pos NCNO 400:pos SMMT 550:pos PEW 1000:pos SMMT
+12-02 10:01:02 [$350] EXIT 7 NCNO @ 21.26 (stop) total P&L $-3.29
+12-02 10:01:06 [$350] ALPACA result NCNO: sim $-3.29 vs alpaca $-3.26 (closed)
