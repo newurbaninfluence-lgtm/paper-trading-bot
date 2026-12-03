@@ -5609,3 +5609,24 @@
 12-02 16:03:24 labeled 0 signals with outcomes
 12-02 16:03:28 daily report written
 12-02 16:03:28 bot session end
+12-03 08:39:27 alpaca paper mirror: ON
+12-03 08:39:27 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'ema_bounce', 'bull_flag', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-03 08:39:27 resumed state from 2026-12-02
+12-03 08:39:27 bot live start (max 5.9h)
+12-03 09:31:36 market brief written: briefs/2026-12-03.md (25 Benzinga items)
+12-03 09:31:37 scan keep LAES +39.1% rvol 137.1 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-03 09:31:37 scan keep NTSK +19.2% rvol 4.0 | [Google News] Netskope (NTSK) is Gaining Serious Wall Street Attention - Yahoo F
+12-03 09:31:37 scan drop SILC +16.3% rvol 12.4: no news 24h
+12-03 09:31:37 scan keep QNT +16.2% rvol 10.8 | [Benzinga] Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enab
+12-03 09:31:38 scan keep RMBS +12.0% rvol 3.8 | [Newswire] KBRA Releases Research – Private Credit: Business Development Company
+12-03 09:31:38 scan drop IONQ: negative news (SEC 424B5 filed 2026-10-14 (possible share offering))
+12-03 09:31:38 scan keep QBTS +10.7% rvol 10.4 | [Newswire] Deadline Alert: D-Wave Quantum, Inc. Investors Have Until - GlobeNews
+12-03 09:31:38 scan keep TAC +10.0% rvol 5.8 | [Newswire] TheEnergyMag | Energy, Compute, Markets, Stocks, Analysis, AI - TheEn
+12-03 09:31:38 scan keep INFQ +9.4% rvol 9.3 | [Benzinga] Infleqtion to Install Sqale Quantum Computer at NVIDIA Accelerated Qu
+12-03 09:31:38 scan keep RGTI +9.4% rvol 10.2 | [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF Including Rigetti C
+12-03 09:31:39 scan keep BB +7.8% rvol 3.3 | [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 Results on December 
+12-03 09:31:39 scan keep STEM +7.5% rvol 4.8 | [Benzinga] SThree plc Executes Share Buyback
+12-03 09:31:39 scan keep SGHC +7.3% rvol 2.5 | [Benzinga] Super Group Raises Quarterly Dividend to $0.15 per Share
+12-03 09:31:39 scan keep SNDK +6.5% rvol 3.4 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+12-03 09:31:39 scan drop MOGU +5.8% rvol 9.4: no news 24h
+12-03 09:31:42 new day universe=['LAES', 'NTSK', 'QNT', 'RMBS', 'QBTS', 'TAC', 'INFQ', 'RGTI', 'BB', 'STEM', 'SGHC', 'SNDK']
