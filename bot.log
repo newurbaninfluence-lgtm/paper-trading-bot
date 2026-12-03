@@ -5686,3 +5686,42 @@
 12-03 10:00:03 scan keep BAH +7.5% rvol 2.3 | [Google News] Booz Allen Hamilton Holding Cor (BAH) Stock Forecasts - Yahoo Fina
 12-03 10:00:03 scan keep INFQ +7.1% rvol 10.6 | [Benzinga] Infleqtion to Install Sqale Quantum Computer at NVIDIA Accelerated Qu
 12-03 10:00:07 status 200:watching 250:pos SGHC 350:watching 400:done 550:watching 1000:done
+12-03 10:10:05 status 200:watching 250:pos SGHC 350:watching 400:done 550:watching 1000:done
+12-03 10:15:02 scan keep NTSK +28.7% rvol 11.7 | [Google News] Netskope (NTSK) is Gaining Serious Wall Street Attention - Yahoo F
+12-03 10:15:02 scan keep LAES +21.3% rvol 95.6 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-03 10:15:02 scan keep RSI +17.6% rvol 3.2 | [Newswire] R Systems Names New Chief AI Officer to Accelerate Its Enterprise AI 
+12-03 10:15:02 scan keep ANVS +14.2% rvol 3.3 | [SEC] 8-K filed 2026-10-30
+12-03 10:15:02 scan drop IONQ: negative news (SEC 424B5 filed 2026-10-14 (possible share offering))
+12-03 10:15:02 scan keep TSQ +12.4% rvol 7.8 | [Google News] Michael S. Dell is named as a potential beneficial owner of Townsq
+12-03 10:15:02 scan drop LTGO +12.1% rvol 4.4: no news 24h
+12-03 10:15:02 scan drop SILC +12.0% rvol 14.5: no news 24h
+12-03 10:15:02 scan keep QNT +11.9% rvol 11.7 | [Benzinga] Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enab
+12-03 10:15:02 scan keep SAIL +10.2% rvol 2.8 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-03 10:15:03 scan drop MEMT +10.2% rvol 6.7: no news 24h
+12-03 10:15:03 scan keep INFQ +9.8% rvol 8.3 | [Benzinga] Infleqtion to Install Sqale Quantum Computer at NVIDIA Accelerated Qu
+12-03 10:15:03 scan keep QBTS +9.6% rvol 9.2 | [Newswire] Deadline Alert: D-Wave Quantum, Inc. Investors Have Until - GlobeNews
+12-03 10:15:03 scan keep RGTI +9.5% rvol 9.8 | [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF Including Rigetti C
+12-03 10:15:03 scan keep BAH +9.4% rvol 2.4 | [Google News] Booz Allen Hamilton Holding Cor (BAH) Stock Forecasts - Yahoo Fina
+12-03 10:15:03 scan keep AOUT +9.0% rvol 2.9 | [Benzinga] American Outdoor Brands, Inc. Reports Second Quarter Fiscal 2027 Fina
+12-03 10:15:03 scan keep SNDK +8.9% rvol 4.4 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+12-03 10:15:03 scan keep SGHC +8.5% rvol 2.7 | [Benzinga] Super Group Raises Quarterly Dividend to $0.15 per Share
+12-03 10:15:03 scan keep EROC +8.2% rvol 4.1 | [Google News] ERock (NYSE:EROC) - Stock Analysis - Simply Wall St
+12-03 10:15:03 scan keep ADTN +7.9% rvol 5.7 | [Benzinga] Telia Estonia Trials Adtran 50G PON Technology
+12-03 10:17:02 [$350/hod_break] SIGNAL QBTS: Gap-and-go: +11.4%, based 44 min, broke HOD 10.43 on 1.5x vol; stop 10.19; size 100%
+12-03 10:17:06 [$350] ALPACA paper bracket x2 sent: 12 QBTS limit 10.47 (ids 2)
+12-03 10:17:02 [$550/bull_flag] SIGNAL RGTI: Bull flag: 4.1% pole, 1.0% flag on light vol, broke 11.41; stop 11.29; size 100%
+12-03 10:17:06 [$550] ALPACA paper bracket x2 sent: 31 RGTI limit 11.47 (ids 2)
+12-03 10:18:02 [$200/vwap_pullback] SIGNAL ADTN: VWAP pullback: +8.2%, dipped to VWAP 5.56, reclaimed with green bar; stop 5.52; size 100%
+12-03 10:18:05 [$200] ALPACA paper bracket x2 sent: 28 ADTN limit 5.59 (ids 2)
+12-03 10:18:02 [$350] BUY 12 QBTS @ 10.46 stop 10.19 half@10.73 tgt 11.0 | hod_break | Gap-and-go: +11.4%, based 44 min, broke HOD 10.43 on 1.5x vol | news: [Newswire] Deadline Alert: D-Wave Quantum, Inc. Investors Ha
+12-03 10:18:02 [$550] BUY 32 RGTI @ 11.46 stop 11.29 half@11.63 tgt 11.8 | bull_flag | Bull flag: 4.1% pole, 1.0% flag on light vol, broke 11.41 | news: [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF
+12-03 10:19:02 [$200] BUY 35 ADTN @ 5.57 stop 5.52 half@5.62 tgt 5.67 | vwap_pullback | VWAP pullback: +8.2%, dipped to VWAP 5.56, reclaimed with green bar | news: [Benzinga] Telia Estonia Trials Adtran 50G PON Technology
+12-03 10:20:02 [$550] HALF OFF 16 RGTI @ 11.63 (+1R), stop to breakeven
+12-03 10:20:05 [$550] ALPACA runner stop moved to 11.47
+12-03 10:20:05 status 200:pos ADTN 250:pos SGHC 350:pos QBTS 400:done 550:pos RGTI 1000:done
+12-03 10:27:02 [$350] HALF OFF 6 QBTS @ 10.73 (+1R), stop to breakeven
+12-03 10:27:05 [$350] ALPACA runner stop moved to 10.47
+12-03 10:27:02 [$550] EXIT 16 RGTI @ 11.8 (target) total P&L $8.16
+12-03 10:27:07 [$550] ALPACA result RGTI: sim $8.16 vs alpaca $8.92 (closed)
+12-03 10:30:05 status 200:pos ADTN 250:pos SGHC 350:pos QBTS 400:done 550:done 1000:done
+12-03 10:31:02 [$200] HALF OFF 17 ADTN @ 5.62 (+1R), stop to breakeven
