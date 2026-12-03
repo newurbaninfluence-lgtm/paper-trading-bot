@@ -5730,3 +5730,8 @@
 12-03 10:40:05 status 200:done 250:pos SGHC 350:pos QBTS 400:done 550:done 1000:done
 12-03 10:50:04 status 200:done 250:pos SGHC 350:pos QBTS 400:done 550:done 1000:done
 12-03 11:00:05 status 200:done 250:pos SGHC 350:pos QBTS 400:done 550:done 1000:done
+12-03 11:10:04 status 200:done 250:pos SGHC 350:pos QBTS 400:done 550:done 1000:done
+12-03 11:19:02 [$350] EXIT 6 QBTS @ 10.44 (breakeven) total P&L $1.5
+12-03 11:19:07 [$350] ALPACA result QBTS: sim $1.5 vs alpaca $1.86 (closed)
+12-03 11:20:04 status 200:done 250:pos SGHC 350:done 400:done 550:done 1000:done
+12-03 11:30:04 status 200:done 250:pos SGHC 350:done 400:done 550:done 1000:done

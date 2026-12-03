@@ -196,3 +196,4 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-03,1000,orb5,STEM,-13.93,111.0,111.0,2.09,-6.64,closed
 2026-12-03,550,bull_flag,RGTI,8.16,31.0,31.0,11.46,8.92,closed
 2026-12-03,200,vwap_pullback,ADTN,2.65,28.0,28.0,5.56,-1.12,closed
+2026-12-03,350,hod_break,QBTS,1.5,12.0,12.0,10.455,1.86,closed
