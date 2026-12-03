@@ -197,3 +197,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-03,550,bull_flag,RGTI,32,11.46,11.29,11.63,11.8,11.8,target,8.16,1.48,1.0,,1,"Bull flag: 4.1% pole, 1.0% flag on light vol, broke 11.41 | news: [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF"
 2026-12-03,200,vwap_pullback,ADTN,35,5.57,5.52,5.62,5.67,5.67,target,2.65,1.32,1.0,,1,"VWAP pullback: +8.2%, dipped to VWAP 5.56, reclaimed with green bar | news: [Benzinga] Telia Estonia Trials Adtran 50G PON Technology"
 2026-12-03,350,hod_break,QBTS,12,10.46,10.19,10.73,11.0,10.44,breakeven,1.5,0.43,1.0,,1,"Gap-and-go: +11.4%, based 44 min, broke HOD 10.43 on 1.5x vol | news: [Newswire] Deadline Alert: D-Wave Quantum, Inc. Investors Ha"
+2026-12-03,250,orb15,SGHC,10,11.45,11.2,11.7,11.95,11.44,time,-0.1,-0.04,1.0,,1,"15-min ORB: closed above 15-min high 11.41, above VWAP | news: [Benzinga] Super Group Raises Quarterly Dividend to $0.15 pe"

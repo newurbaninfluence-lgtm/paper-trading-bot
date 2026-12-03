@@ -5764,3 +5764,14 @@
 12-03 15:10:04 status 200:done 250:pos SGHC 350:done 400:done 550:done 1000:done
 12-03 15:20:06 status 200:done 250:pos SGHC 350:done 400:done 550:done 1000:done
 12-03 15:30:05 status 200:done 250:pos SGHC 350:done 400:done 550:done 1000:done
+12-03 15:40:06 status 200:done 250:pos SGHC 350:done 400:done 550:done 1000:done
+12-03 15:50:07 status 200:done 250:pos SGHC 350:done 400:done 550:done 1000:done
+12-03 15:55:02 [$250] EXIT 10 SGHC @ 11.44 (time) total P&L $-0.1
+12-03 15:55:21 alpaca DELETE /orders/283433b8-17cc-4148-aed7-f93240f83808 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-03 15:55:21 alpaca DELETE /orders/c097a201-660e-49e5-a1ea-5c9674c2d484 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-03 15:55:22 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"11","held_for_orders":"11","message":"insufficient qty available for order (requested: 8, available: 0)","related_orders":["af3fd5a3-155f-46bc-92f7-2f9'
+12-03 15:55:25 [$250] ALPACA result SGHC: sim $-0.1 vs alpaca $None (partially open)
+12-03 16:02:19 fill test: 64 fills, avg buy vs next-bar open +0.136%, vs simulator -0.167%
+12-03 16:02:32 labeled 59 signals with outcomes
+12-03 16:02:36 daily report written
+12-03 16:02:36 bot session end
