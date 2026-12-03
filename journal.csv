@@ -192,3 +192,5 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-02,200,pm_high_break,PEW,28,1.51,1.44,1.58,1.65,1.42,stop,-2.52,-1.26,1.0,,1,"Premarket-high break: closed above PM high 1.49, above VWAP | news: [Google News] Black Friday and Cyber Monday sales grew over "
 2026-12-02,550,pm_high_break,PEW,78,1.51,1.44,1.58,1.65,1.42,stop,-7.02,-1.28,1.0,,1,"Premarket-high break: closed above PM high 1.49, above VWAP | news: [Google News] Black Friday and Cyber Monday sales grew over "
 2026-12-02,250,orb15,IRWD,11,6.01,5.79,6.23,6.45,6.07,time,1.46,0.58,1.0,,1,"15-min ORB: closed above 15-min high 5.99, above VWAP | news: [Benzinga] Ironwood Pharmaceuticals Reports Third Quarter 20"
+2026-12-03,400,orb5,STEM,79,2.08,2.03,2.13,2.18,2.01,stop,-5.53,-1.38,1.0,,1,"5-min ORB: green first 5 min, closed above range high 2.06 | news: [Benzinga] SThree plc Executes Share Buyback"
+2026-12-03,1000,orb5,STEM,199,2.08,2.03,2.13,2.18,2.01,stop,-13.93,-1.39,1.0,,1,"5-min ORB: green first 5 min, closed above range high 2.06 | news: [Benzinga] SThree plc Executes Share Buyback"
