@@ -5904,3 +5904,11 @@
 12-04 13:10:04 status 200:done 250:pos JMIA 350:pos LU 400:done 550:pos LU 1000:done
 12-04 13:20:03 status 200:done 250:pos JMIA 350:pos LU 400:done 550:pos LU 1000:done
 12-04 13:30:04 status 200:done 250:pos JMIA 350:pos LU 400:done 550:pos LU 1000:done
+12-04 13:40:04 status 200:done 250:pos JMIA 350:pos LU 400:done 550:pos LU 1000:done
+12-04 13:50:04 status 200:done 250:pos JMIA 350:pos LU 400:done 550:pos LU 1000:done
+12-04 13:59:02 [$350] EXIT 20 LU @ 7.92 (stop) total P&L $-4.4
+12-04 13:59:05 [$350] ALPACA result LU: sim $-4.4 vs alpaca $-3.99 (closed)
+12-04 13:59:02 [$550] EXIT 32 LU @ 7.92 (stop) total P&L $-7.04
+12-04 13:59:08 [$550] ALPACA result LU: sim $-7.04 vs alpaca $-6.46 (closed)
+12-04 14:00:04 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
+12-04 14:10:04 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
