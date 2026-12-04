@@ -5849,3 +5849,38 @@
 12-04 10:01:05 [$400] ALPACA paper bracket x2 sent: 12 S limit 31.02 (ids 2)
 12-04 10:02:02 [$200] BUY 12 TTD @ 16.11 stop 15.95 half@16.27 tgt 16.43 | vwap_pullback | VWAP pullback: +8.9%, dipped to VWAP 15.99, reclaimed with green bar | news: [Benzinga] What's Going On With The Trade Desk Stock Monday?
 12-04 10:02:02 [$400] BUY 12 S @ 31.04 stop 30.74 half@31.34 tgt 31.64 | vwap_pullback | VWAP pullback: +16.6%, dipped to VWAP 30.85, reclaimed with green bar | news: [Benzinga] Wedbush Raises Price Target on SentinelOne to $36
+12-04 10:04:02 [$400] EXIT 12 S @ 30.69 (stop) total P&L $-4.2
+12-04 10:04:06 [$400] ALPACA result S: sim $-4.2 vs alpaca $-3.48 (closed)
+12-04 10:05:02 [$200] EXIT 12 TTD @ 15.93 (stop) total P&L $-2.16
+12-04 10:05:06 [$200] ALPACA result TTD: sim $-2.16 vs alpaca $-1.37 (closed)
+12-04 10:05:02 [$1000] EXIT 2 DOCU @ 89.29 (stop) total P&L $-7.06
+12-04 10:05:08 [$1000] ALPACA result DOCU: sim $-7.06 vs alpaca $-7.86 (closed)
+12-04 10:10:04 status 200:done 250:pos JMIA 350:watching 400:done 550:watching 1000:done
+12-04 10:11:02 [$350/bull_flag] SIGNAL LU: Bull flag: 5.2% pole, 1.4% flag on light vol, broke 8.09; stop 7.97; size 100%
+12-04 10:11:04 [$350] ALPACA paper bracket x2 sent: 21 LU limit 8.13 (ids 2)
+12-04 10:11:02 [$550/bull_flag] SIGNAL LU: Bull flag: 5.2% pole, 1.4% flag on light vol, broke 8.09; stop 7.97; size 100%
+12-04 10:11:05 [$550] ALPACA paper bracket x2 sent: 34 LU limit 8.13 (ids 2)
+12-04 10:12:02 [$350] BUY 20 LU @ 8.14 stop 7.97 half@8.31 tgt 8.48 | bull_flag | Bull flag: 5.2% pole, 1.4% flag on light vol, broke 8.09 | news: [Newswire] TAGRISSO® (osimertinib) plus savolitinib reduced 
+12-04 10:12:02 [$550] BUY 32 LU @ 8.14 stop 7.97 half@8.31 tgt 8.48 | bull_flag | Bull flag: 5.2% pole, 1.4% flag on light vol, broke 8.09 | news: [Newswire] TAGRISSO® (osimertinib) plus savolitinib reduced 
+12-04 10:15:02 scan keep CHPT +33.2% rvol 41.3 | [Newswire] CRIF Launches Ahmedabad Chapter of 'Credit Goes to HER' to Advance Wo
+12-04 10:15:02 scan keep DOCU +15.4% rvol 13.1 | [Benzinga] Docusign Reports Third Quarter Fiscal 2027 Financial Results +8-K
+12-04 10:15:02 scan keep ATRC +14.4% rvol 2.8 | [Google News] AtriCure, Inc. (ATRC) Nearly Doubled in Q3: Is More Upside Ahead f
+12-04 10:15:02 scan keep S +13.8% rvol 8.9 | [Benzinga] Wedbush Raises Price Target on SentinelOne to $36 From $27 +8-K
+12-04 10:15:02 scan keep JMIA +13.1% rvol 3.7 | [Google News] Jumia and mylo Partner to Bring Buy Now, Pay Later (BNPL) to Onlin
+12-04 10:15:03 scan keep TYRA +12.5% rvol 2.2 | [Google News] Tyra Biosciences stock Buy rating reiterated by H.C. Wainwright on
+12-04 10:15:03 scan drop BV: negative news ([Benzinga] BrightView Announces Pricing of Secondary Offering and Conc)
+12-04 10:15:03 scan drop PD: negative news ([Newswire] BriaCell Therapeutics Announces Proposed Public Offering - )
+12-04 10:15:03 scan keep VSXY +9.7% rvol 7.2 | [Benzinga] Watching Victorias Secret & Co.; Hearing Investor Business Daily Swin
+12-04 10:15:03 scan keep FPI +9.5% rvol 3.5 | [Benzinga] Farmland Partners Inc. Announces Review of Strategic Alternatives +8-
+12-04 10:15:03 scan keep CABO +9.4% rvol 3.4 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-04 10:15:03 scan keep BYND +9.2% rvol 6.6 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-04 10:15:04 scan keep NTH +9.0% rvol 100.8 | [Google News] Latham & Watkins Advises on Nth Cycle Inc. SPAC Merger and NYSE Li
+12-04 10:15:04 scan keep HRB +8.2% rvol 2.1 | [Benzinga] H&R Block Announces New $1.5 Billion Share Repurchase Program and Rai
+12-04 10:15:04 scan keep LU +7.7% rvol 3.9 | [Newswire] TAGRISSO® (osimertinib) plus savolitinib reduced the risk of disease 
+12-04 10:15:04 scan keep TTD +7.4% rvol 4.7 | [Benzinga] What's Going On With The Trade Desk Stock Monday?
+12-04 10:15:04 scan keep CSTE +5.7% rvol 2.9 | [Benzinga] Caesarstone Expands ICON Crystalline-Silica Free Range
+12-04 10:15:05 scan keep GT +5.4% rvol 2.0 | [Newswire] Dodge (@dodgeofficial) - Instagram
+12-04 10:15:05 scan keep CSHR +5.0% rvol 2.6 | [Benzinga] CoinShares Board Approves Repurchase Of Up To $40M Of Ordinary Shares
+12-04 10:15:05 scan keep RELX +5.0% rvol 2.5 | [Benzinga] RELX Announces Share Buyback Program of Up to £250 Million
+12-04 10:20:04 status 200:done 250:pos JMIA 350:pos LU 400:done 550:pos LU 1000:done
+12-04 10:30:04 status 200:done 250:pos JMIA 350:pos LU 400:done 550:pos LU 1000:done
