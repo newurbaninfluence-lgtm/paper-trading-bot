@@ -5794,3 +5794,58 @@
 12-04 09:31:14 scan keep VSXY +9.1% rvol 3.8 | [Benzinga] Watching Victorias Secret & Co.; Hearing Investor Business Daily Swin
 12-04 09:31:14 scan keep TTD +6.9% rvol 4.8 | [Benzinga] What's Going On With The Trade Desk Stock Monday?
 12-04 09:31:15 new day universe=['DOCU', 'S', 'BYND', 'VSXY', 'TTD']
+12-04 09:36:02 [$1000/orb5] SIGNAL DOCU: 5-min ORB: green first 5 min, closed above range high 92.00; stop 89.42; size 100%
+12-04 09:36:03 [$1000] ALPACA paper bracket x2 sent: 3 DOCU limit 92.21 (ids 2)
+12-04 09:37:02 [$1000] BUY 2 DOCU @ 92.82 stop 89.42 half@96.22 tgt 99.62 | orb5 | 5-min ORB: green first 5 min, closed above range high 92.00 | news: [Benzinga] Docusign Reports Third Quarter Fiscal 2027 Financ
+12-04 09:40:03 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:pos DOCU
+12-04 09:45:02 scan keep CHPT +45.3% rvol 54.4 | [Newswire] CRIF Launches Ahmedabad Chapter of 'Credit Goes to HER' to Advance Wo
+12-04 09:45:02 scan keep DOCU +18.7% rvol 14.6 | [Benzinga] Docusign Reports Third Quarter Fiscal 2027 Financial Results +8-K
+12-04 09:45:03 scan drop PD: negative news ([Newswire] BriaCell Therapeutics Announces Proposed Public Offering - )
+12-04 09:45:03 scan keep CABO +17.8% rvol 4.3 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-04 09:45:03 scan keep S +15.7% rvol 12.5 | [Benzinga] Wedbush Raises Price Target on SentinelOne to $36 From $27 +8-K
+12-04 09:45:03 scan keep VSXY +9.0% rvol 10.1 | [Benzinga] Watching Victorias Secret & Co.; Hearing Investor Business Daily Swin
+12-04 09:45:04 scan keep FPI +8.5% rvol 4.2 | [Benzinga] Farmland Partners Inc. Announces Review of Strategic Alternatives +8-
+12-04 09:45:04 scan drop LITB +8.4% rvol 3.3: no news 24h
+12-04 09:45:04 scan keep TTD +8.1% rvol 7.7 | [Benzinga] What's Going On With The Trade Desk Stock Monday?
+12-04 09:45:04 scan drop BV: negative news ([Benzinga] BrightView Announces Pricing of Secondary Offering and Conc)
+12-04 09:45:04 scan keep JMIA +7.8% rvol 3.8 | [Google News] Jumia and mylo Partner to Bring Buy Now, Pay Later (BNPL) to Onlin
+12-04 09:45:04 scan drop SILC +7.6% rvol 15.8: no news 24h
+12-04 09:45:05 scan keep HRB +7.3% rvol 2.6 | [Benzinga] H&R Block Announces New $1.5 Billion Share Repurchase Program and Rai
+12-04 09:45:05 scan keep CSHR +6.8% rvol 2.8 | [Benzinga] CoinShares Board Approves Repurchase Of Up To $40M Of Ordinary Shares
+12-04 09:45:05 scan keep YSG +6.5% rvol 2.2 | [Google News] Veho, Yatsen say AI tech can help strengthen consumers' trust - ma
+12-04 09:45:05 scan keep KRT +6.4% rvol 2.7 | [Newswire] Karat Packaging Board of Directors Increases Share Repurchase Program
+12-04 09:45:05 scan keep SPWH +6.4% rvol 14.7 | [Google News] Sportsman's Warehouse Q3 2027 Earnings Results and Report - Market
+12-04 09:45:05 scan drop CMCM +6.3% rvol 22.5: no news 24h
+12-04 09:45:06 scan keep SGP +6.0% rvol 2.0 | [Benzinga] Cantor Fitzgerald Initiates Coverage on SpyGlass Pharma With Overweig
+12-04 09:45:07 scan keep RELX +4.9% rvol 2.8 | [Benzinga] RELX Announces Share Buyback Program of Up to £250 Million
+12-04 09:48:02 [$250/orb15] SIGNAL JMIA: 15-min ORB: closed above 15-min high 3.96, above VWAP; stop 3.83; size 100%
+12-04 09:48:03 [$250] ALPACA paper bracket x2 sent: 14 JMIA limit 4.0 (ids 2)
+12-04 09:49:02 [$250] BUY 14 JMIA @ 4.0 stop 3.83 half@4.17 tgt 4.34 | orb15 | 15-min ORB: closed above 15-min high 3.96, above VWAP | news: [Google News] Jumia and mylo Partner to Bring Buy Now, Pay L
+12-04 09:50:04 status 200:watching 250:pos JMIA 350:watching 400:watching 550:watching 1000:pos DOCU
+12-04 10:00:02 scan keep CHPT +38.2% rvol 51.7 | [Newswire] CRIF Launches Ahmedabad Chapter of 'Credit Goes to HER' to Advance Wo
+12-04 10:00:02 scan keep DOCU +19.3% rvol 14.4 | [Benzinga] Docusign Reports Third Quarter Fiscal 2027 Financial Results +8-K
+12-04 10:00:02 scan keep S +16.4% rvol 11.3 | [Benzinga] Wedbush Raises Price Target on SentinelOne to $36 From $27 +8-K
+12-04 10:00:03 scan keep ATRC +16.2% rvol 2.5 | [Google News] AtriCure, Inc. (ATRC) Nearly Doubled in Q3: Is More Upside Ahead f
+12-04 10:00:03 scan drop PD: negative news ([Newswire] BriaCell Therapeutics Announces Proposed Public Offering - )
+12-04 10:00:03 scan keep CABO +11.9% rvol 4.2 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-04 10:00:03 scan drop BV: negative news ([Benzinga] BrightView Announces Pricing of Secondary Offering and Conc)
+12-04 10:00:03 scan keep VSXY +9.9% rvol 8.8 | [Benzinga] Watching Victorias Secret & Co.; Hearing Investor Business Daily Swin
+12-04 10:00:03 scan keep JMIA +9.8% rvol 4.3 | [Google News] Jumia and mylo Partner to Bring Buy Now, Pay Later (BNPL) to Onlin
+12-04 10:00:03 scan drop CMCM +9.1% rvol 16.0: no news 24h
+12-04 10:00:03 scan keep XTND +8.7% rvol 2.1 | [Benzinga] XTEND AI Robotics Reports Preliminary 9M Sales Of ~$24.5-$26.5M, AI R
+12-04 10:00:03 scan keep FPI +8.6% rvol 4.3 | [Benzinga] Farmland Partners Inc. Announces Review of Strategic Alternatives +8-
+12-04 10:00:03 scan keep TTD +8.1% rvol 6.2 | [Benzinga] What's Going On With The Trade Desk Stock Monday?
+12-04 10:00:03 scan keep HRB +7.8% rvol 2.5 | [Benzinga] H&R Block Announces New $1.5 Billion Share Repurchase Program and Rai
+12-04 10:00:03 scan keep LU +7.6% rvol 4.1 | [Newswire] TAGRISSO® (osimertinib) plus savolitinib reduced the risk of disease 
+12-04 10:00:04 scan keep CXM +7.6% rvol 2.1 | [Google News] New Analyst Forecast: $CXM Given $7 Price Target - Quiver Quantita
+12-04 10:00:04 scan keep BYND +6.8% rvol 7.8 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-04 10:00:04 scan keep CDXS +6.6% rvol 4.3 | [Benzinga] Codexis Reports Third Quarter 2026 Financial Results +8-K
+12-04 10:00:05 scan keep MNTN +6.5% rvol 3.2 | [Newswire] SentinelOne Announces Third Quarter Fiscal Year 2027 Financial Result
+12-04 10:00:05 scan drop SILC +6.5% rvol 15.3: no news 24h
+12-04 10:00:07 status 200:watching 250:pos JMIA 350:watching 400:watching 550:watching 1000:pos DOCU
+12-04 10:01:02 [$200/vwap_pullback] SIGNAL TTD: VWAP pullback: +8.9%, dipped to VWAP 15.99, reclaimed with green bar; stop 15.95; size 100%
+12-04 10:01:04 [$200] ALPACA paper bracket x2 sent: 11 TTD limit 16.12 (ids 2)
+12-04 10:01:02 [$400/vwap_pullback] SIGNAL S: VWAP pullback: +16.6%, dipped to VWAP 30.85, reclaimed with green bar; stop 30.74; size 100%
+12-04 10:01:05 [$400] ALPACA paper bracket x2 sent: 12 S limit 31.02 (ids 2)
+12-04 10:02:02 [$200] BUY 12 TTD @ 16.11 stop 15.95 half@16.27 tgt 16.43 | vwap_pullback | VWAP pullback: +8.9%, dipped to VWAP 15.99, reclaimed with green bar | news: [Benzinga] What's Going On With The Trade Desk Stock Monday?
+12-04 10:02:02 [$400] BUY 12 S @ 31.04 stop 30.74 half@31.34 tgt 31.64 | vwap_pullback | VWAP pullback: +16.6%, dipped to VWAP 30.85, reclaimed with green bar | news: [Benzinga] Wedbush Raises Price Target on SentinelOne to $36
