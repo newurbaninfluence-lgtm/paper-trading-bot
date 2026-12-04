@@ -5915,3 +5915,10 @@
 12-04 14:20:03 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
 12-04 14:30:04 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
 12-04 14:33:02 bot session end
+12-04 14:33:24 alpaca paper mirror: ON
+12-04 14:33:24 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'ema_bounce', 'bull_flag', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-04 14:33:24 resumed state from 2026-12-04
+12-04 14:33:24 bot live start (max 5.9h)
+12-04 14:40:05 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
+12-04 14:50:05 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
+12-04 15:00:05 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
