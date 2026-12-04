@@ -5783,3 +5783,14 @@
 12-03 16:03:14 labeled 0 signals with outcomes
 12-03 16:03:18 daily report written
 12-03 16:03:18 bot session end
+12-04 08:38:33 alpaca paper mirror: ON
+12-04 08:38:33 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'ema_bounce', 'bull_flag', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-04 08:38:33 resumed state from 2026-12-03
+12-04 08:38:33 bot live start (max 5.9h)
+12-04 09:31:12 market brief written: briefs/2026-12-04.md (25 Benzinga items)
+12-04 09:31:13 scan keep DOCU +18.9% rvol 4.2 | [Benzinga] Docusign Reports Third Quarter Fiscal 2027 Financial Results +8-K
+12-04 09:31:14 scan keep S +16.6% rvol 4.4 | [Benzinga] Wedbush Raises Price Target on SentinelOne to $36 From $27 +8-K
+12-04 09:31:14 scan keep BYND +9.5% rvol 2.7 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-04 09:31:14 scan keep VSXY +9.1% rvol 3.8 | [Benzinga] Watching Victorias Secret & Co.; Hearing Investor Business Daily Swin
+12-04 09:31:14 scan keep TTD +6.9% rvol 4.8 | [Benzinga] What's Going On With The Trade Desk Stock Monday?
+12-04 09:31:15 new day universe=['DOCU', 'S', 'BYND', 'VSXY', 'TTD']
