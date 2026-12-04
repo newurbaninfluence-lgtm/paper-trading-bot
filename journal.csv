@@ -203,3 +203,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-04,1000,orb5,DOCU,2,92.82,89.42,96.22,99.62,89.29,stop,-7.06,-0.71,1.0,,1,"5-min ORB: green first 5 min, closed above range high 92.00 | news: [Benzinga] Docusign Reports Third Quarter Fiscal 2027 Financ"
 2026-12-04,350,bull_flag,LU,20,8.14,7.97,8.31,8.48,7.92,stop,-4.4,-1.26,1.0,,1,"Bull flag: 5.2% pole, 1.4% flag on light vol, broke 8.09 | news: [Newswire] TAGRISSO® (osimertinib) plus savolitinib reduced "
 2026-12-04,550,bull_flag,LU,32,8.14,7.97,8.31,8.48,7.92,stop,-7.04,-1.28,1.0,,1,"Bull flag: 5.2% pole, 1.4% flag on light vol, broke 8.09 | news: [Newswire] TAGRISSO® (osimertinib) plus savolitinib reduced "
+2026-12-04,250,orb15,JMIA,14,4.0,3.83,4.17,4.34,4.26,time,3.01,1.2,1.0,,1,"15-min ORB: closed above 15-min high 3.96, above VWAP | news: [Google News] Jumia and mylo Partner to Bring Buy Now, Pay L"

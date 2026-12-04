@@ -5925,3 +5925,13 @@
 12-04 15:10:06 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
 12-04 15:20:05 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
 12-04 15:30:05 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
+12-04 15:40:09 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
+12-04 15:50:05 status 200:done 250:pos JMIA 350:done 400:done 550:done 1000:done
+12-04 15:55:02 [$250] EXIT 7 JMIA @ 4.26 (time) total P&L $3.01
+12-04 15:55:14 alpaca DELETE /orders/f9e44c8b-9925-4db3-8c4c-a8418dbf22b5 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-04 15:55:15 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"10","held_for_orders":"10","message":"insufficient qty available for order (requested: 7, available: 0)","related_orders":["3ef5ebb9-c882-4de2-b577-6fa'
+12-04 15:55:17 [$250] ALPACA result JMIA: sim $3.01 vs alpaca $None (partially open)
+12-04 16:02:12 fill test: 36 fills, avg buy vs next-bar open +0.231%, vs simulator -0.031%
+12-04 16:02:19 labeled 32 signals with outcomes
+12-04 16:02:21 daily report written
+12-04 16:02:21 bot session end
