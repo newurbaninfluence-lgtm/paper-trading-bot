@@ -1,15 +1,15 @@
-# Swing strategies backtest (2026-11-28)
+# Swing strategies backtest (2026-12-05)
 
-497 signal days from 2024-11-29 to 2026-11-25, 99158 simulated trades. Entry next open at market, stops fill at the worse of stop or open (gaps count against us). Measured quoted spread for these stocks: median 0.059%, 75th pct 0.129% (392 samples). Win % and t use typical-spread market orders. The bot-slippage column (2c or 0.15% a side) is a stress test.
+497 signal days from 2024-12-06 to 2026-12-03, 97788 simulated trades. Entry next open at market, stops fill at the worse of stop or open (gaps count against us). Measured quoted spread for these stocks: median 0.066%, 75th pct 0.147% (394 samples). Win % and t use typical-spread market orders. The bot-slippage column (2c or 0.15% a side) is a stress test.
 
 ## Every signal, by strategy and exit plan
 
 | Strategy | Plan | Trades | Win % | Avg days | Gross R | Market orders, typical spread | Market orders, bad spread | Open/close auction orders | Bot slippage (stress test) | t | 1st half | 2nd half |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| earn_gap | t20 | 158 | 29% | 11.8 | -0.251 | -0.261 | -0.272 | -0.258 | -0.301 | -4.3 | -0.022 | -0.499 |
-| earn_gap | tr10 | 156 | 24% | 14.1 | -0.306 | -0.316 | -0.327 | -0.313 | -0.356 | -4.09 | -0.088 | -0.544 |
-| trend_pb | sma5 | 49377 | 63% | 3.2 | +0.017 | +0.004 | -0.012 | +0.014 | -0.051 | -0.58 | +0.003 | +0.005 |
-| trend_pb | t10 | 48383 | 46% | 8.4 | +0.011 | -0.003 | -0.019 | +0.005 | -0.058 | -0.63 | +0.019 | -0.025 |
+| earn_gap | t20 | 168 | 33% | 12.3 | -0.182 | -0.193 | -0.207 | -0.190 | -0.232 | -3.46 | -0.011 | -0.375 |
+| earn_gap | tr10 | 156 | 24% | 14.1 | -0.306 | -0.317 | -0.330 | -0.314 | -0.356 | -4.1 | -0.089 | -0.545 |
+| trend_pb | sma5 | 48644 | 63% | 3.2 | +0.025 | +0.010 | -0.008 | +0.021 | -0.043 | -0.21 | +0.022 | -0.002 |
+| trend_pb | t10 | 48285 | 47% | 8.5 | +0.030 | +0.015 | -0.003 | +0.024 | -0.038 | -0.45 | +0.073 | -0.044 |
 
 **Pass the survivor test (net > +0.05R, t > 2, positive in both halves, 200+ trades, positive with market orders at typical and bad spreads and with auction orders): 0**
 
@@ -17,11 +17,11 @@
 
 | Account | Trades | Win % | P&L | $/trading day | Worst trade |
 |---|---|---|---|---|---|
-| $200 | 425 | 48% | $-4.25 | $-0.01 | $-3.49 |
-| $250 | 441 | 48% | $4.87 | $+0.01 | $-4.61 |
-| $350 | 452 | 47% | $-40.34 | $-0.08 | $-5.17 |
-| $400 | 457 | 47% | $-33.18 | $-0.07 | $-5.91 |
-| $550 | 458 | 48% | $5.47 | $+0.01 | $-10.00 |
-| $1000 | 471 | 47% | $1.88 | $+0.00 | $-17.94 |
+| $200 | 422 | 48% | $4.29 | $+0.01 | $-3.59 |
+| $250 | 437 | 48% | $6.85 | $+0.01 | $-4.54 |
+| $350 | 451 | 47% | $-40.17 | $-0.08 | $-5.03 |
+| $400 | 453 | 47% | $-51.49 | $-0.10 | $-5.68 |
+| $550 | 457 | 47% | $-9.15 | $-0.02 | $-9.50 |
+| $1000 | 468 | 47% | $-17.90 | $-0.04 | $-17.26 |
 
-**All 6 accounts together: $-0.13 per trading day.**
+**All 6 accounts together: $-0.22 per trading day.**
