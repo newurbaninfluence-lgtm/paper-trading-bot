@@ -12,16 +12,16 @@
   "vwap_pullback": "off"
  },
  "why": {
-  "hod_break": "loses -0.14R/trade over 732 trades",
-  "pm_high_break": "loses -0.17R/trade over 722 trades",
-  "orb15": "decay: last 50 live signals avg -0.34R",
-  "orb5": "decay: last 50 live signals avg -0.49R",
-  "afternoon_hod": "decay: last 50 live signals avg -0.54R",
-  "ema_bounce": "decay: last 50 live signals avg -0.45R",
-  "bull_flag": "decay: last 50 live signals avg -0.70R",
-  "failed_breakdown": "decay: last 50 live signals avg -0.30R",
-  "eod_squeeze": "loses -0.31R/trade over 790 trades",
-  "vwap_pullback": "decay: last 50 live signals avg -0.40R"
+  "hod_break": "loses -0.14R/trade over 736 trades",
+  "pm_high_break": "loses -0.17R/trade over 731 trades",
+  "orb15": "decay: last 50 live signals avg -0.15R",
+  "orb5": "decay: last 50 live signals avg -0.31R",
+  "afternoon_hod": "decay: last 50 live signals avg -0.43R",
+  "ema_bounce": "loses -0.26R/trade over 5697 trades",
+  "bull_flag": "decay: last 50 live signals avg -0.34R",
+  "failed_breakdown": "decay: last 50 live signals avg -0.25R",
+  "eod_squeeze": "loses -0.31R/trade over 799 trades",
+  "vwap_pullback": "loses -0.42R/trade over 4854 trades"
  },
- "updated": "2026-11-28"
+ "updated": "2026-12-05"
 }
