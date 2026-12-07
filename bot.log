@@ -5967,3 +5967,12 @@
 12-04 19:57:53 labeled 0 signals with outcomes
 12-04 19:57:56 daily report written
 12-04 19:57:56 bot session end
+12-07 08:38:31 alpaca paper mirror: ON
+12-07 08:38:31 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'ema_bounce', 'bull_flag', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-07 08:38:31 resumed state from 2026-12-04
+12-07 08:38:31 bot live start (max 5.9h)
+12-07 09:31:09 market brief written: briefs/2026-12-07.md (25 Benzinga items)
+12-07 09:31:10 scan keep RBLX +11.3% rvol 2.5 | [Benzinga] BofA and Morgan Stanley Update Roblox Ratings and Price Targets
+12-07 09:31:11 scan drop AD: negative news ([Newswire] Charles River Laboratories Announces Proposed Convertible S)
+12-07 09:31:11 scan keep IQMX +4.9% rvol 3.6 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-07 09:31:11 new day universe=['RBLX', 'IQMX']
