@@ -6066,3 +6066,10 @@
 12-07 10:25:02 [$550] HALF OFF 21 BHFAO @ 13.21 (+1R), stop to breakeven
 12-07 10:25:04 [$550] ALPACA runner stop moved to 13.16
 12-07 10:30:03 status 200:watching 250:done 350:pos BHFAO 400:pos PRT 550:pos BHFAO 1000:done
+12-07 10:40:04 status 200:watching 250:done 350:pos BHFAO 400:pos PRT 550:pos BHFAO 1000:done
+12-07 10:50:04 status 200:watching 250:done 350:pos BHFAO 400:pos PRT 550:pos BHFAO 1000:done
+12-07 10:59:02 [$350] EXIT 13 BHFAO @ 13.33 (target) total P&L $4.68
+12-07 10:59:05 [$350] ALPACA result BHFAO: sim $4.68 vs alpaca $None (partially open)
+12-07 10:59:02 [$550] EXIT 21 BHFAO @ 13.33 (target) total P&L $7.56
+12-07 10:59:08 [$550] ALPACA result BHFAO: sim $7.56 vs alpaca $None (partially open)
+12-07 11:00:04 status 200:watching 250:done 350:done 400:pos PRT 550:done 1000:done
