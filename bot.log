@@ -5976,3 +5976,60 @@
 12-07 09:31:11 scan drop AD: negative news ([Newswire] Charles River Laboratories Announces Proposed Convertible S)
 12-07 09:31:11 scan keep IQMX +4.9% rvol 3.6 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
 12-07 09:31:11 new day universe=['RBLX', 'IQMX']
+12-07 09:40:02 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:watching
+12-07 09:45:03 scan keep XTND +21.7% rvol 3.7 | [Benzinga] XTEND AI Robotics Reports Preliminary 9M Sales Of ~$24.5-$26.5M, AI R
+12-07 09:45:03 scan keep IH +12.8% rvol 25.2 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-07 09:45:03 scan keep BHFAN +12.6% rvol 20.2 | [Google News] Brighthouse: Looking At Double Digit Preferred Yields As Aquarian 
+12-07 09:45:04 scan keep BHFAM +11.7% rvol 4.0 | [Google News] Brighthouse: Looking At Double Digit Preferred Yields As Aquarian 
+12-07 09:45:04 scan keep BHFAO +11.7% rvol 25.0 | [SEC] 8-K filed 2026-12-07
+12-07 09:45:04 scan drop SILC +11.2% rvol 25.0: no news 24h
+12-07 09:45:04 scan keep RBLX +10.8% rvol 7.6 | [Benzinga] BofA and Morgan Stanley Update Roblox Ratings and Price Targets
+12-07 09:45:04 scan keep DAVA +10.6% rvol 3.1 | [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors Encouraged - GlobeNew
+12-07 09:45:05 scan keep BHFAP +10.4% rvol 15.9 | [Newswire] Brighthouse Financial Announces Decision to Terminate Merger Agreemen
+12-07 09:45:05 scan keep LAES +9.2% rvol 30.5 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-07 09:45:06 scan drop DDL +9.0% rvol 7.5: no news 24h
+12-07 09:45:06 scan keep PRT +8.1% rvol 4.0 | [Newswire] ELITEWHEELS Launches Drive Ultra 40D and 50D: Sub 1 kg Road Wheelsets
+12-07 09:45:07 scan drop SM: negative news ([Newswire] BKV Corporation Announces Launch of Public Offering of Comm)
+12-07 09:45:07 scan keep MMSI +7.1% rvol 5.8 | [Benzinga] Merit Medical to Acquire Boston Scientific's Peripheral Embolization 
+12-07 09:45:07 scan keep IQMX +7.1% rvol 6.0 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-07 09:45:07 scan drop AD: negative news ([Newswire] Charles River Laboratories Announces Proposed Convertible S)
+12-07 09:45:07 scan drop CINT +5.8% rvol 2.2: no news 24h
+12-07 09:45:07 scan keep FUBO +5.7% rvol 2.8 | [Benzinga] FuboTV Reports Fiscal 2026 Financial Results +8-K
+12-07 09:45:08 scan keep TCOM +5.6% rvol 4.6 | [Newswire] Trip.com Group Limited (NASDAQ: TCOM) Investors: Class - GlobeNewswir
+12-07 09:45:08 scan keep ATEN +5.5% rvol 4.9 | [Benzinga] A10 Networks Reports Financial Results for the Third Quarter of 2026 
+12-07 09:50:03 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:watching
+12-07 09:51:02 [$250/orb15] SIGNAL IQMX: 15-min ORB: closed above 15-min high 9.75, above VWAP; stop 9.58; size 100%
+12-07 09:51:04 [$250] ALPACA paper bracket x2 sent: 12 IQMX limit 9.78 (ids 2)
+12-07 09:51:02 [$1000/orb15] SIGNAL IQMX: 15-min ORB: closed above 15-min high 9.75, above VWAP; stop 9.58; size 100%
+12-07 09:51:04 [$1000] ALPACA paper bracket x2 sent: 50 IQMX limit 9.78 (ids 2)
+12-07 09:53:02 [$250] BUY 26 IQMX @ 9.6 stop 9.58 half@9.62 tgt 9.64 | orb15 | 15-min ORB: closed above 15-min high 9.75, above VWAP | news: [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock 
+12-07 09:53:02 [$1000] BUY 104 IQMX @ 9.6 stop 9.58 half@9.62 tgt 9.64 | orb15 | 15-min ORB: closed above 15-min high 9.75, above VWAP | news: [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock 
+12-07 09:54:02 [$250] EXIT 26 IQMX @ 9.56 (stop) total P&L $-1.04
+12-07 09:54:06 [$250] ALPACA result IQMX: sim $-1.04 vs alpaca $-3.0 (closed)
+12-07 09:54:02 [$400/orb5] SIGNAL PRT: 5-min ORB: green first 5 min, closed above range high 1.14; stop 1.11; size 100%
+12-07 09:54:06 [$400] ALPACA paper bracket x2 sent: 63 PRT limit 1.17 (ids 2)
+12-07 09:54:02 [$1000] EXIT 104 IQMX @ 9.56 (stop) total P&L $-4.16
+12-07 09:54:08 [$1000] ALPACA result IQMX: sim $-4.16 vs alpaca $-12.5 (closed)
+12-07 09:56:02 [$400] BUY 66 PRT @ 1.17 stop 1.11 half@1.23 tgt 1.29 | orb5 | 5-min ORB: green first 5 min, closed above range high 1.14 | news: [Newswire] ELITEWHEELS Launches Drive Ultra 40D and 50D: Sub
+12-07 09:59:04 [$400] ALPACA entry not filled within 4 min: canceled unfilled part
+12-07 10:00:02 scan keep XTND +26.1% rvol 5.9 | [Benzinga] XTEND AI Robotics Reports Preliminary 9M Sales Of ~$24.5-$26.5M, AI R
+12-07 10:00:02 scan keep JMIA +10.6% rvol 3.6 | [Google News] Jumia and mylo Partner to Bring Buy Now, Pay Later (BNPL) to Onlin
+12-07 10:00:02 scan keep BHFAN +10.0% rvol 16.1 | [Google News] Brighthouse: Looking At Double Digit Preferred Yields As Aquarian 
+12-07 10:00:02 scan keep BHFAM +9.7% rvol 8.9 | [Google News] Brighthouse: Looking At Double Digit Preferred Yields As Aquarian 
+12-07 10:00:02 scan drop SM: negative news ([Newswire] BKV Corporation Announces Launch of Public Offering of Comm)
+12-07 10:00:02 scan keep DAVA +9.2% rvol 3.1 | [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors Encouraged - GlobeNew
+12-07 10:00:02 scan keep PRT +9.0% rvol 6.3 | [Newswire] ELITEWHEELS Launches Drive Ultra 40D and 50D: Sub 1 kg Road Wheelsets
+12-07 10:00:02 scan keep IH +8.6% rvol 21.4 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-07 10:00:02 scan keep BHFAO +8.6% rvol 19.6 | [SEC] 8-K filed 2026-12-07
+12-07 10:00:02 scan keep MNTN +8.5% rvol 2.4 | [Newswire] SentinelOne Announces Third Quarter Fiscal Year 2027 Financial Result
+12-07 10:00:02 scan keep WGS +8.4% rvol 2.6 | [Google News] GeneDx Holdings Corp. Estimates – NASDAQ:WGS - TradingView
+12-07 10:00:02 scan keep BHFAP +8.3% rvol 12.0 | [Newswire] Brighthouse Financial Announces Decision to Terminate Merger Agreemen
+12-07 10:00:02 scan keep RBLX +7.8% rvol 7.5 | [Benzinga] BofA and Morgan Stanley Update Roblox Ratings and Price Targets
+12-07 10:00:02 scan keep MMSI +7.6% rvol 6.1 | [Benzinga] Merit Medical to Acquire Boston Scientific's Peripheral Embolization 
+12-07 10:00:02 scan keep FUBO +7.4% rvol 2.6 | [Benzinga] FuboTV Reports Fiscal 2026 Financial Results +8-K
+12-07 10:00:02 scan drop AD: negative news ([Newswire] Charles River Laboratories Announces Proposed Convertible S)
+12-07 10:00:02 scan drop DDL +6.4% rvol 6.8: no news 24h
+12-07 10:00:02 scan keep TCOM +6.1% rvol 4.0 | [Newswire] Trip.com Group Limited (NASDAQ: TCOM) Investors: Class - GlobeNewswir
+12-07 10:00:02 scan keep IQMX +5.9% rvol 4.7 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-07 10:00:02 scan keep AAON +5.8% rvol 2.3 | [Benzinga] AAON, Inc. Declares Quarterly Cash Dividend +8-K
+12-07 10:00:06 status 200:watching 250:done 350:watching 400:pos PRT 550:watching 1000:done
