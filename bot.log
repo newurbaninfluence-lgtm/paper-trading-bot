@@ -6083,3 +6083,6 @@
 12-07 11:32:05 [$200] ALPACA result IQMX: sim $-18.2 vs alpaca $-5.88 (closed)
 12-07 11:35:02 [$400] EXIT 66 PRT @ 1.07 (stop) total P&L $-6.6
 12-07 11:35:06 [$400] ALPACA result PRT: sim $-6.6 vs alpaca $None (no fill)
+12-07 11:40:03 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-07 11:50:03 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-07 12:00:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
