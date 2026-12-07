@@ -208,3 +208,5 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-07,1000,orb15,IQMX,-4.16,50.0,50.0,9.75,-12.5,closed
 2026-12-07,350,bull_flag,BHFAO,4.68,18.0,9.0,13.14,,partially open
 2026-12-07,550,bull_flag,BHFAO,7.56,28.0,14.0,13.14,,partially open
+2026-12-07,200,vwap_pullback,IQMX,-18.2,20.0,20.0,9.65,-5.88,closed
+2026-12-07,400,orb5,PRT,-6.6,0.0,0.0,,,no fill

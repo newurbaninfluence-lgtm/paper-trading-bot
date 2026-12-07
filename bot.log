@@ -6073,3 +6073,13 @@
 12-07 10:59:02 [$550] EXIT 21 BHFAO @ 13.33 (target) total P&L $7.56
 12-07 10:59:08 [$550] ALPACA result BHFAO: sim $7.56 vs alpaca $None (partially open)
 12-07 11:00:04 status 200:watching 250:done 350:done 400:pos PRT 550:done 1000:done
+12-07 11:10:04 status 200:watching 250:done 350:done 400:pos PRT 550:done 1000:done
+12-07 11:20:04 status 200:watching 250:done 350:done 400:pos PRT 550:done 1000:done
+12-07 11:27:02 [$200/vwap_pullback] SIGNAL IQMX: VWAP pullback: +6.7%, dipped to VWAP 9.62, reclaimed with green bar; stop 9.61; size 100%
+12-07 11:27:04 [$200] ALPACA paper bracket x2 sent: 20 IQMX limit 9.68 (ids 2)
+12-07 11:28:02 [$200] BUY 20 IQMX @ 9.63 stop 9.61 half@9.65 tgt 9.67 | vwap_pullback | VWAP pullback: +6.7%, dipped to VWAP 9.62, reclaimed with green bar | news: [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock 
+12-07 11:30:04 status 200:pos IQMX 250:done 350:done 400:pos PRT 550:done 1000:done
+12-07 11:32:02 [$200] EXIT 20 IQMX @ 8.72 (stop) total P&L $-18.2
+12-07 11:32:05 [$200] ALPACA result IQMX: sim $-18.2 vs alpaca $-5.88 (closed)
+12-07 11:35:02 [$400] EXIT 66 PRT @ 1.07 (stop) total P&L $-6.6
+12-07 11:35:06 [$400] ALPACA result PRT: sim $-6.6 vs alpaca $None (no fill)
