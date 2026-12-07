@@ -6033,3 +6033,36 @@
 12-07 10:00:02 scan keep IQMX +5.9% rvol 4.7 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
 12-07 10:00:02 scan keep AAON +5.8% rvol 2.3 | [Benzinga] AAON, Inc. Declares Quarterly Cash Dividend +8-K
 12-07 10:00:06 status 200:watching 250:done 350:watching 400:pos PRT 550:watching 1000:done
+12-07 10:10:03 status 200:watching 250:done 350:watching 400:pos PRT 550:watching 1000:done
+12-07 10:12:02 [$350/bull_flag] SIGNAL BHFAO: Bull flag: 5.6% pole, 0.9% flag on light vol, broke 13.09; stop 12.97; size 100%
+12-07 10:12:04 [$350] ALPACA paper bracket x2 sent: 18 BHFAO limit 13.16 (ids 2)
+12-07 10:12:02 [$550/bull_flag] SIGNAL BHFAO: Bull flag: 5.6% pole, 0.9% flag on light vol, broke 13.09; stop 12.97; size 100%
+12-07 10:12:05 [$550] ALPACA paper bracket x2 sent: 28 BHFAO limit 13.16 (ids 2)
+12-07 10:14:02 [$350] BUY 26 BHFAO @ 13.09 stop 12.97 half@13.21 tgt 13.33 | bull_flag | Bull flag: 5.6% pole, 0.9% flag on light vol, broke 13.09 | news: [SEC] 8-K filed 2026-12-07
+12-07 10:14:02 [$550] BUY 42 BHFAO @ 13.09 stop 12.97 half@13.21 tgt 13.33 | bull_flag | Bull flag: 5.6% pole, 0.9% flag on light vol, broke 13.09 | news: [SEC] 8-K filed 2026-12-07
+12-07 10:15:02 scan keep XTND +23.9% rvol 5.9 | [Benzinga] XTEND AI Robotics Reports Preliminary 9M Sales Of ~$24.5-$26.5M, AI R
+12-07 10:15:02 scan keep JMIA +14.4% rvol 3.8 | [Google News] Jumia and mylo Partner to Bring Buy Now, Pay Later (BNPL) to Onlin
+12-07 10:15:02 scan keep BHFAM +10.1% rvol 9.0 | [Google News] Brighthouse: Looking At Double Digit Preferred Yields As Aquarian 
+12-07 10:15:02 scan keep WGS +10.0% rvol 2.1 | [Google News] GeneDx Holdings Corp. Estimates – NASDAQ:WGS - TradingView
+12-07 10:15:02 scan keep PRT +10.0% rvol 4.3 | [Newswire] ELITEWHEELS Launches Drive Ultra 40D and 50D: Sub 1 kg Road Wheelsets
+12-07 10:15:02 scan keep BHFAN +9.7% rvol 11.3 | [Google News] Brighthouse: Looking At Double Digit Preferred Yields As Aquarian 
+12-07 10:15:02 scan drop SM: negative news ([Newswire] BKV Corporation Announces Launch of Public Offering of Comm)
+12-07 10:15:02 scan drop SILC +9.3% rvol 16.5: no news 24h
+12-07 10:15:02 scan keep IH +8.7% rvol 16.0 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-07 10:15:02 scan keep BHFAO +8.7% rvol 14.9 | [SEC] 8-K filed 2026-12-07
+12-07 10:15:02 scan drop MOGU +8.3% rvol 5.4: no news 24h
+12-07 10:15:02 scan keep LAES +8.0% rvol 18.9 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-07 10:15:02 scan keep BLSH +7.7% rvol 2.2 | [Benzinga] Bullish Reports Third Quarter 2026 Financial Results
+12-07 10:15:02 scan keep BHFAP +7.6% rvol 9.7 | [Newswire] Brighthouse Financial Announces Decision to Terminate Merger Agreemen
+12-07 10:15:02 scan keep IQMX +7.3% rvol 4.1 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-07 10:15:02 scan keep RBLX +7.2% rvol 5.9 | [Benzinga] BofA and Morgan Stanley Update Roblox Ratings and Price Targets
+12-07 10:15:02 scan keep FUBO +6.9% rvol 2.2 | [Benzinga] FuboTV Reports Fiscal 2026 Financial Results +8-K
+12-07 10:15:02 scan drop AD: negative news ([Newswire] Charles River Laboratories Announces Proposed Convertible S)
+12-07 10:15:02 scan keep MMSI +6.8% rvol 4.8 | [Benzinga] Merit Medical to Acquire Boston Scientific's Peripheral Embolization 
+12-07 10:15:02 scan keep ATEN +6.6% rvol 5.7 | [Benzinga] A10 Networks Reports Financial Results for the Third Quarter of 2026 
+12-07 10:20:04 status 200:watching 250:done 350:pos BHFAO 400:pos PRT 550:pos BHFAO 1000:done
+12-07 10:25:02 [$350] HALF OFF 13 BHFAO @ 13.21 (+1R), stop to breakeven
+12-07 10:25:04 [$350] ALPACA runner stop moved to 13.16
+12-07 10:25:02 [$550] HALF OFF 21 BHFAO @ 13.21 (+1R), stop to breakeven
+12-07 10:25:04 [$550] ALPACA runner stop moved to 13.16
+12-07 10:30:03 status 200:watching 250:done 350:pos BHFAO 400:pos PRT 550:pos BHFAO 1000:done
