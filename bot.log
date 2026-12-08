@@ -6147,3 +6147,16 @@
 12-08 01:05:53 resumed state from 2026-12-07
 12-08 01:05:53 bot live start (max 5.9h)
 12-08 06:59:54 bot session end
+12-08 07:00:17 alpaca paper mirror: ON
+12-08 07:00:17 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'ema_bounce', 'bull_flag', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-08 07:00:17 resumed state from 2026-12-07
+12-08 07:00:17 bot live start (max 5.9h)
+12-08 09:31:27 market brief written: briefs/2026-12-08.md (25 Benzinga items)
+12-08 09:31:28 scan keep USNA +26.3% rvol 18.2 | [Benzinga] USANA Health Sciences Expects $180 Million in Proceeds from Sale of B
+12-08 09:31:29 scan keep DBI +17.5% rvol 8.3 | [Benzinga] Designer Brands Inc. Reports Fiscal Third-Quarter 2026 Financial Resu
+12-08 09:31:30 scan keep SOS +12.1% rvol 55.7 | [Newswire] Life360 for Apple Watch® Expands Connection and Safety Platform to In
+12-08 09:31:30 scan drop BKV: negative news (SEC 424B2 filed 2026-12-07 (possible share offering))
+12-08 09:31:30 scan keep SAIL +7.3% rvol 5.3 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-08 09:31:30 scan keep IH +5.1% rvol 33.3 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-08 09:31:30 scan keep XTND +4.3% rvol 2.4 | [Benzinga] XTEND AI Robotics Reports Preliminary 9M Sales Of ~$24.5-$26.5M, AI R
+12-08 09:31:31 new day universe=['USNA', 'DBI', 'SOS', 'SAIL', 'IH', 'XTND']
