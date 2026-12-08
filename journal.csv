@@ -215,3 +215,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-08,1000,orb15,SAIL,10,26.25,25.27,27.23,28.21,25.23,stop,-10.2,-1.02,1.0,,1,"15-min ORB: closed above 15-min high 26.14, above VWAP | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag"
 2026-12-08,250,orb15,EXFY,19,1.42,1.29,1.55,1.68,1.27,stop,-2.85,-1.14,1.0,,1,"15-min ORB: closed above 15-min high 1.33, above VWAP | news: [Newswire] Expensify Expands to 37 HR Integrations, Adding P"
 2026-12-08,350,bull_flag,YEXT,15,8.92,8.7,9.14,9.36,8.68,stop,-3.6,-1.03,1.0,,1,"Bull flag: 6.7% pole, 1.1% flag on light vol, broke 8.81 | news: [Benzinga] Yext, Inc. Reports Fiscal Third Quarter 2027 Fina"
+2026-12-08,200,vwap_pullback,YEXT,22,8.76,8.68,8.84,8.92,8.92,target,2.64,1.32,1.0,,1,"VWAP pullback: +12.9%, dipped to VWAP 8.67, reclaimed with green bar | news: [Benzinga] Yext, Inc. Reports Fiscal Third Quarter 2027 Fina"

@@ -6254,3 +6254,13 @@
 12-08 10:40:06 status 200:watching 250:done 350:done 400:done 550:done 1000:done
 12-08 10:50:05 status 200:watching 250:done 350:done 400:done 550:done 1000:done
 12-08 11:00:05 status 200:watching 250:done 350:done 400:done 550:done 1000:done
+12-08 11:08:02 [$200/vwap_pullback] SIGNAL YEXT: VWAP pullback: +12.9%, dipped to VWAP 8.67, reclaimed with green bar; stop 8.68; size 100%
+12-08 11:08:05 [$200] ALPACA paper bracket x2 sent: 22 YEXT limit 8.76 (ids 2)
+12-08 11:09:02 [$200] BUY 22 YEXT @ 8.76 stop 8.68 half@8.84 tgt 8.92 | vwap_pullback | VWAP pullback: +12.9%, dipped to VWAP 8.67, reclaimed with green bar | news: [Benzinga] Yext, Inc. Reports Fiscal Third Quarter 2027 Fina
+12-08 11:10:06 status 200:pos YEXT 250:done 350:done 400:done 550:done 1000:done
+12-08 11:12:05 [$200] ALPACA entry not filled within 4 min: canceled unfilled part
+12-08 11:20:02 [$200] HALF OFF 11 YEXT @ 8.84 (+1R), stop to breakeven
+12-08 11:20:05 status 200:pos YEXT 250:done 350:done 400:done 550:done 1000:done
+12-08 11:23:02 [$200] EXIT 11 YEXT @ 8.92 (target) total P&L $2.64
+12-08 11:23:08 [$200] ALPACA result YEXT: sim $2.64 vs alpaca $None (no fill)
+12-08 11:30:05 status 200:done 250:done 350:done 400:done 550:done 1000:done
