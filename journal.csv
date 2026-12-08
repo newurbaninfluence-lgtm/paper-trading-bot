@@ -212,3 +212,5 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-07,400,orb5,PRT,66,1.17,1.11,1.23,1.29,1.07,stop,-6.6,-1.65,1.0,,1,"5-min ORB: green first 5 min, closed above range high 1.14 | news: [Newswire] ELITEWHEELS Launches Drive Ultra 40D and 50D: Sub"
 2026-12-08,400,orb5,DWSN,99,2.14,2.1,2.18,2.22,2.22,target,5.96,1.49,1.0,,1,"5-min ORB: green first 5 min, closed above range high 2.13 | news: [Google News] Oil Slips, a Seismic Stock Rises: Dawson Geoph"
 2026-12-08,550,pm_high_break,SAIL,9,26.5,25.89,27.11,27.72,25.85,stop,-5.85,-1.06,1.0,,1,"Premarket-high break: closed above PM high 26.45, above VWAP | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag"
+2026-12-08,1000,orb15,SAIL,10,26.25,25.27,27.23,28.21,25.23,stop,-10.2,-1.02,1.0,,1,"15-min ORB: closed above 15-min high 26.14, above VWAP | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag"
+2026-12-08,250,orb15,EXFY,19,1.42,1.29,1.55,1.68,1.27,stop,-2.85,-1.14,1.0,,1,"15-min ORB: closed above 15-min high 1.33, above VWAP | news: [Newswire] Expensify Expands to 37 HR Integrations, Adding P"

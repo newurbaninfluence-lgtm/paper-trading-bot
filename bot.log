@@ -6219,3 +6219,33 @@
 12-08 10:00:04 scan keep TENB +5.6% rvol 2.1 | [Google News] Tenable Holdings Insider Sold Shares Worth $1,475,400, According t
 12-08 10:00:05 scan drop CFND +5.3% rvol 9.0: no news 24h
 12-08 10:00:09 status 200:watching 250:pos EXFY 350:watching 400:done 550:done 1000:pos SAIL
+12-08 10:04:02 [$1000] EXIT 10 SAIL @ 25.23 (stop) total P&L $-10.2
+12-08 10:04:07 [$1000] ALPACA result SAIL: sim $-10.2 vs alpaca $-10.77 (closed)
+12-08 10:10:05 status 200:watching 250:pos EXFY 350:watching 400:done 550:done 1000:done
+12-08 10:11:02 [$250] EXIT 19 EXFY @ 1.27 (stop) total P&L $-2.85
+12-08 10:11:07 [$250] ALPACA result EXFY: sim $-2.85 vs alpaca $-2.48 (closed)
+12-08 10:12:02 [$350/bull_flag] SIGNAL YEXT: Bull flag: 6.7% pole, 1.1% flag on light vol, broke 8.81; stop 8.7; size 100%
+12-08 10:12:05 [$350] ALPACA paper bracket x2 sent: 15 YEXT limit 8.93 (ids 2)
+12-08 10:13:02 [$350] BUY 15 YEXT @ 8.92 stop 8.70 half@9.14 tgt 9.36 | bull_flag | Bull flag: 6.7% pole, 1.1% flag on light vol, broke 8.81 | news: [Benzinga] Yext, Inc. Reports Fiscal Third Quarter 2027 Fina
+12-08 10:15:02 scan keep DBI +21.4% rvol 13.3 | [Benzinga] Designer Brands Inc. Reports Fiscal Third-Quarter 2026 Financial Resu
+12-08 10:15:02 scan keep RC +20.1% rvol 4.4 | [Benzinga] Ready Capital Corporation Announces Effectiveness of One-for-Ten Reve
+12-08 10:15:02 scan drop AIFU +18.9% rvol 6.0: no news 24h
+12-08 10:15:02 scan keep FOIL +16.8% rvol 2.4 | [Google News] Londian Wason New Energy Tech (NYSE:FOIL) - Stock Analysis - Simpl
+12-08 10:15:02 scan keep EPRX +15.2% rvol 27.6 | [Newswire] ORCL Stock Price | Oracle Corp. Stock Quote (U.S.: NYSE) - MarketWatc
+12-08 10:15:02 scan keep YEXT +14.9% rvol 4.7 | [Benzinga] Yext, Inc. Reports Fiscal Third Quarter 2027 Financial Results +8-K
+12-08 10:15:02 scan keep USNA +14.5% rvol 41.4 | [Benzinga] USANA Health Sciences Expects $180 Million in Proceeds from Sale of B
+12-08 10:15:03 scan keep MANU +12.6% rvol 23.9 | [Newswire] Merger and Acquisition Breaking News and Press Releases - Business Wi
+12-08 10:15:03 scan keep GSIT +11.4% rvol 6.7 | [Benzinga] GSI Technology CFO Douglas M. Schirle Purchases 10,000 Shares
+12-08 10:15:03 scan keep DWSN +10.6% rvol 4.5 | [Google News] Oil Slips, a Seismic Stock Rises: Dawson Geophysical (NASDAQ:DWSN)
+12-08 10:15:03 scan keep UNFI +9.9% rvol 2.3 | [Benzinga] Goldman Sachs Upgrades United Natural Foods to Buy +8-K
+12-08 10:15:03 scan keep SAIL +7.9% rvol 11.4 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-08 10:15:03 scan keep PKX +7.6% rvol 5.4 | [Google News] POSCO Holdings Inc. American Depositary Shares (Each representing 
+12-08 10:15:03 scan keep CMCSA +7.0% rvol 3.4 | [Benzinga] Comcast Q3 2026 Earnings Call Transcript +8-K
+12-08 10:15:03 scan keep ATEN +6.3% rvol 3.8 | [Benzinga] A10 Networks Reports Financial Results for the Third Quarter of 2026 
+12-08 10:15:03 scan keep IH +5.8% rvol 19.1 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-08 10:15:03 scan keep ZM +5.7% rvol 3.2 | [Benzinga] Zoom Joins UK Government's SME Technology Adoption Accelerator
+12-08 10:15:03 scan drop CFND +5.3% rvol 6.2: no news 24h
+12-08 10:15:03 scan keep NTSK +4.7% rvol 3.0 | [Google News] Netskope (NTSK) is Gaining Serious Wall Street Attention - Yahoo F
+12-08 10:15:03 scan keep S +4.4% rvol 3.0 | [Benzinga] Wedbush Raises Price Target on SentinelOne to $36 From $27 +8-K
+12-08 10:20:05 status 200:watching 250:done 350:pos YEXT 400:done 550:done 1000:done
+12-08 10:30:10 status 200:watching 250:done 350:pos YEXT 400:done 550:done 1000:done
