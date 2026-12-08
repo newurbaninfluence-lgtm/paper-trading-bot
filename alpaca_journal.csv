@@ -214,3 +214,4 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-08,550,pm_high_break,SAIL,-5.85,8.0,8.0,26.51,-4.46,closed
 2026-12-08,1000,orb15,SAIL,-10.2,9.0,9.0,26.2933,-10.77,closed
 2026-12-08,250,orb15,EXFY,-2.85,31.0,31.0,1.35,-2.48,closed
+2026-12-08,350,bull_flag,YEXT,-3.6,15.0,15.0,8.9233,-3.65,closed

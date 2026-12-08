@@ -214,3 +214,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-08,550,pm_high_break,SAIL,9,26.5,25.89,27.11,27.72,25.85,stop,-5.85,-1.06,1.0,,1,"Premarket-high break: closed above PM high 26.45, above VWAP | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag"
 2026-12-08,1000,orb15,SAIL,10,26.25,25.27,27.23,28.21,25.23,stop,-10.2,-1.02,1.0,,1,"15-min ORB: closed above 15-min high 26.14, above VWAP | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag"
 2026-12-08,250,orb15,EXFY,19,1.42,1.29,1.55,1.68,1.27,stop,-2.85,-1.14,1.0,,1,"15-min ORB: closed above 15-min high 1.33, above VWAP | news: [Newswire] Expensify Expands to 37 HR Integrations, Adding P"
+2026-12-08,350,bull_flag,YEXT,15,8.92,8.7,9.14,9.36,8.68,stop,-3.6,-1.03,1.0,,1,"Bull flag: 6.7% pole, 1.1% flag on light vol, broke 8.81 | news: [Benzinga] Yext, Inc. Reports Fiscal Third Quarter 2027 Fina"

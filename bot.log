@@ -6249,3 +6249,8 @@
 12-08 10:15:03 scan keep S +4.4% rvol 3.0 | [Benzinga] Wedbush Raises Price Target on SentinelOne to $36 From $27 +8-K
 12-08 10:20:05 status 200:watching 250:done 350:pos YEXT 400:done 550:done 1000:done
 12-08 10:30:10 status 200:watching 250:done 350:pos YEXT 400:done 550:done 1000:done
+12-08 10:39:02 [$350] EXIT 15 YEXT @ 8.68 (stop) total P&L $-3.6
+12-08 10:39:07 [$350] ALPACA result YEXT: sim $-3.6 vs alpaca $-3.65 (closed)
+12-08 10:40:06 status 200:watching 250:done 350:done 400:done 550:done 1000:done
+12-08 10:50:05 status 200:watching 250:done 350:done 400:done 550:done 1000:done
+12-08 11:00:05 status 200:watching 250:done 350:done 400:done 550:done 1000:done
