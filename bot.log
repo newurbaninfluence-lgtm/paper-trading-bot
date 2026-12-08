@@ -6160,3 +6160,62 @@
 12-08 09:31:30 scan keep IH +5.1% rvol 33.3 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
 12-08 09:31:30 scan keep XTND +4.3% rvol 2.4 | [Benzinga] XTEND AI Robotics Reports Preliminary 9M Sales Of ~$24.5-$26.5M, AI R
 12-08 09:31:31 new day universe=['USNA', 'DBI', 'SOS', 'SAIL', 'IH', 'XTND']
+12-08 09:40:03 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:watching
+12-08 09:45:02 scan keep USNA +28.1% rvol 55.4 | [Benzinga] USANA Health Sciences Expects $180 Million in Proceeds from Sale of B
+12-08 09:45:02 scan keep DBI +14.4% rvol 18.0 | [Benzinga] Designer Brands Inc. Reports Fiscal Third-Quarter 2026 Financial Resu
+12-08 09:45:02 scan keep SAIL +10.2% rvol 13.4 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-08 09:45:03 scan keep YEXT +9.9% rvol 4.0 | [Benzinga] Yext, Inc. Reports Fiscal Third Quarter 2027 Financial Results +8-K
+12-08 09:45:04 scan keep DWSN +9.3% rvol 4.1 | [Google News] Oil Slips, a Seismic Stock Rises: Dawson Geophysical (NASDAQ:DWSN)
+12-08 09:45:04 scan keep EPRX +8.8% rvol 43.3 | [Newswire] ORCL Stock Price | Oracle Corp. Stock Quote (U.S.: NYSE) - MarketWatc
+12-08 09:45:05 scan keep PKX +8.6% rvol 7.3 | [Google News] POSCO Holdings Inc. American Depositary Shares (Each representing 
+12-08 09:45:06 scan keep EXFY +7.9% rvol 8.4 | [Newswire] Expensify Expands to 37 HR Integrations, Adding Paycom, Oracle Cloud 
+12-08 09:45:06 scan keep RC +7.5% rvol 3.6 | [Benzinga] Ready Capital Corporation Announces Effectiveness of One-for-Ten Reve
+12-08 09:45:06 scan keep CMCSA +7.1% rvol 4.3 | [Benzinga] Comcast Q3 2026 Earnings Call Transcript +8-K
+12-08 09:45:06 scan drop AIFU +7.0% rvol 4.4: no news 24h
+12-08 09:45:06 scan keep IH +6.8% rvol 39.1 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-08 09:45:07 scan keep GSIT +6.7% rvol 3.2 | [Benzinga] GSI Technology CFO Douglas M. Schirle Purchases 10,000 Shares
+12-08 09:45:07 scan keep FOIL +6.6% rvol 3.5 | [Google News] Londian Wason New Energy Tech (NYSE:FOIL) - Stock Analysis - Simpl
+12-08 09:45:07 scan keep STEM +5.4% rvol 11.1 | [Benzinga] SThree plc Executes Share Buyback
+12-08 09:45:07 scan keep ALXO +5.3% rvol 42.0 | [Benzinga] ALX Oncology Appoints Siddhartha Mitra as Chief Medical Officer +8-K
+12-08 09:45:07 scan keep ULH +5.2% rvol 4.2 | [Benzinga] Universal Logistics Holdings, Inc. Reports Third Quarter 2026 Financi
+12-08 09:45:07 scan keep LUNG +4.3% rvol 2.4 | [Benzinga] Pulmonx Reports Third Quarter 2026 Financial Results +8-K
+12-08 09:46:02 [$250/orb15] SIGNAL EXFY: 15-min ORB: closed above 15-min high 1.33, above VWAP; stop 1.29; size 100%
+12-08 09:46:05 [$250] ALPACA paper bracket x2 sent: 31 EXFY limit 1.37 (ids 2)
+12-08 09:46:02 [$1000/orb15] SIGNAL SAIL: 15-min ORB: closed above 15-min high 26.14, above VWAP; stop 25.27; size 100%
+12-08 09:46:06 [$1000] ALPACA paper bracket x2 sent: 9 SAIL limit 26.31 (ids 2)
+12-08 09:47:02 [$250] BUY 19 EXFY @ 1.42 stop 1.29 half@1.55 tgt 1.68 | orb15 | 15-min ORB: closed above 15-min high 1.33, above VWAP | news: [Newswire] Expensify Expands to 37 HR Integrations, Adding P
+12-08 09:47:02 [$1000] BUY 10 SAIL @ 26.25 stop 25.27 half@27.23 tgt 28.21 | orb15 | 15-min ORB: closed above 15-min high 26.14, above VWAP | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag
+12-08 09:48:02 [$400/orb5] SIGNAL DWSN: 5-min ORB: green first 5 min, closed above range high 2.13; stop 2.1; size 100%
+12-08 09:48:05 [$400] ALPACA paper bracket x2 sent: 40 DWSN limit 2.2 (ids 2)
+12-08 09:50:02 [$550/pm_high_break] SIGNAL SAIL: Premarket-high break: closed above PM high 26.45, above VWAP; stop 25.89; size 100%
+12-08 09:50:05 [$550] ALPACA paper bracket x2 sent: 8 SAIL limit 26.51 (ids 2)
+12-08 09:50:05 status 200:watching 250:pos EXFY 350:watching 400:pending 550:pending 1000:pos SAIL
+12-08 09:51:02 [$400] BUY 99 DWSN @ 2.14 stop 2.10 half@2.18 tgt 2.22 | orb5 | 5-min ORB: green first 5 min, closed above range high 2.13 | news: [Google News] Oil Slips, a Seismic Stock Rises: Dawson Geoph
+12-08 09:51:02 [$550] BUY 9 SAIL @ 26.5 stop 25.89 half@27.11 tgt 27.72 | pm_high_break | Premarket-high break: closed above PM high 26.45, above VWAP | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag
+12-08 09:57:02 [$400] HALF OFF 49 DWSN @ 2.18 (+1R), stop to breakeven
+12-08 09:57:05 [$400] ALPACA runner stop moved to 2.2
+12-08 09:57:02 [$400] EXIT 50 DWSN @ 2.22 (target) total P&L $5.96
+12-08 09:57:07 [$400] ALPACA result DWSN: sim $5.96 vs alpaca $None (partially open)
+12-08 09:57:02 [$550] EXIT 9 SAIL @ 25.85 (stop) total P&L $-5.85
+12-08 09:57:09 [$550] ALPACA result SAIL: sim $-5.85 vs alpaca $-4.46 (closed)
+12-08 10:00:03 scan keep USNA +19.8% rvol 51.0 | [Benzinga] USANA Health Sciences Expects $180 Million in Proceeds from Sale of B
+12-08 10:00:03 scan keep FOIL +16.8% rvol 3.1 | [Google News] Londian Wason New Energy Tech (NYSE:FOIL) - Stock Analysis - Simpl
+12-08 10:00:03 scan keep YEXT +15.1% rvol 5.4 | [Benzinga] Yext, Inc. Reports Fiscal Third Quarter 2027 Financial Results +8-K
+12-08 10:00:03 scan keep DBI +14.6% rvol 14.7 | [Benzinga] Designer Brands Inc. Reports Fiscal Third-Quarter 2026 Financial Resu
+12-08 10:00:03 scan keep EPRX +14.5% rvol 35.8 | [Newswire] ORCL Stock Price | Oracle Corp. Stock Quote (U.S.: NYSE) - MarketWatc
+12-08 10:00:03 scan keep RC +14.0% rvol 4.4 | [Benzinga] Ready Capital Corporation Announces Effectiveness of One-for-Ten Reve
+12-08 10:00:03 scan keep EXFY +11.3% rvol 10.3 | [Newswire] Expensify Expands to 37 HR Integrations, Adding Paycom, Oracle Cloud 
+12-08 10:00:03 scan keep SAIL +10.5% rvol 13.2 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-08 10:00:03 scan keep GSIT +10.3% rvol 3.8 | [Benzinga] GSI Technology CFO Douglas M. Schirle Purchases 10,000 Shares
+12-08 10:00:03 scan drop AIFU +9.6% rvol 4.1: no news 24h
+12-08 10:00:03 scan keep DWSN +9.6% rvol 6.2 | [Google News] Oil Slips, a Seismic Stock Rises: Dawson Geophysical (NASDAQ:DWSN)
+12-08 10:00:03 scan keep UNFI +8.4% rvol 2.1 | [Benzinga] Goldman Sachs Upgrades United Natural Foods to Buy +8-K
+12-08 10:00:03 scan keep CMCSA +7.8% rvol 4.1 | [Benzinga] Comcast Q3 2026 Earnings Call Transcript +8-K
+12-08 10:00:03 scan keep PKX +7.7% rvol 7.6 | [Google News] POSCO Holdings Inc. American Depositary Shares (Each representing 
+12-08 10:00:03 scan keep GTLB +6.5% rvol 2.1 | [Benzinga] RBC Raises Price Target on GitLab to $67 From $60 +8-K
+12-08 10:00:04 scan keep ZM +6.3% rvol 2.7 | [Benzinga] Zoom Joins UK Government's SME Technology Adoption Accelerator
+12-08 10:00:04 scan keep ATEN +5.9% rvol 2.9 | [Benzinga] A10 Networks Reports Financial Results for the Third Quarter of 2026 
+12-08 10:00:04 scan keep IH +5.8% rvol 27.0 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-08 10:00:04 scan keep TENB +5.6% rvol 2.1 | [Google News] Tenable Holdings Insider Sold Shares Worth $1,475,400, According t
+12-08 10:00:05 scan drop CFND +5.3% rvol 9.0: no news 24h
+12-08 10:00:09 status 200:watching 250:pos EXFY 350:watching 400:done 550:done 1000:pos SAIL
