@@ -6478,3 +6478,14 @@
 12-09 15:10:05 status 200:done 250:done 350:pos MARA 400:done 550:done 1000:done
 12-09 15:20:05 status 200:done 250:done 350:pos MARA 400:done 550:done 1000:done
 12-09 15:30:05 status 200:done 250:done 350:pos MARA 400:done 550:done 1000:done
+12-09 15:40:05 status 200:done 250:done 350:pos MARA 400:done 550:done 1000:done
+12-09 15:50:06 status 200:done 250:done 350:pos MARA 400:done 550:done 1000:done
+12-09 15:55:02 [$350] EXIT 15 MARA @ 5.43 (time) total P&L $0.45
+12-09 15:55:16 alpaca DELETE /orders/13357580-a676-442b-a12e-638b45547d80 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-09 15:55:16 alpaca DELETE /orders/f7c6b395-c90e-4e9c-bb59-de7b30d85aff -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-09 15:55:17 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"18","held_for_orders":"18","message":"insufficient qty available for order (requested: 14, available: 0)","related_orders":["dbb7aff0-5b2d-45a4-85e3-f8'
+12-09 15:55:19 [$350] ALPACA result MARA: sim $0.45 vs alpaca $None (partially open)
+12-09 16:02:10 fill test: 45 fills, avg buy vs next-bar open +0.124%, vs simulator -0.139%
+12-09 16:02:16 labeled 45 signals with outcomes
+12-09 16:02:20 daily report written
+12-09 16:02:20 bot session end
