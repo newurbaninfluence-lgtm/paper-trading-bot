@@ -6331,3 +6331,19 @@
 12-08 22:44:28 labeled 0 signals with outcomes
 12-08 22:44:33 daily report written
 12-08 22:44:33 bot session end
+12-09 08:38:17 alpaca paper mirror: ON
+12-09 08:38:17 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'ema_bounce', 'bull_flag', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-09 08:38:17 resumed state from 2026-12-08
+12-09 08:38:17 bot live start (max 5.9h)
+12-09 09:31:27 market brief written: briefs/2026-12-09.md (25 Benzinga items)
+12-09 09:31:28 scan keep MBX +33.3% rvol 40.6 | [Benzinga] MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing
+12-09 09:31:29 scan keep NAVN +20.7% rvol 7.2 | [Benzinga] Morgan Stanley Raises Navan Price Target to $42 +8-K
+12-09 09:31:29 scan keep BNED +20.7% rvol 3.8 | [Benzinga] Barnes & Noble Education Launches $50 Million Campus Retail Investmen
+12-09 09:31:31 scan drop SBDS +10.2% rvol 2.9: no news 24h
+12-09 09:31:31 scan keep ATEN +9.7% rvol 2.1 | [Benzinga] A10 Networks Reports Financial Results for the Third Quarter of 2026 
+12-09 09:31:31 scan keep FOIL +7.7% rvol 3.0 | [Google News] Londian Wason New Energy Tech (NYSE:FOIL) - Stock Analysis - Simpl
+12-09 09:31:31 scan keep CRCL +7.4% rvol 2.5 | [Google News] Circle Rises 7% As Broad-Market Rebound Lifts Stocks - StocksToTra
+12-09 09:31:32 scan keep LAB +7.2% rvol 66.3 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-09 09:31:32 scan keep MSTR +5.9% rvol 3.6 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
+12-09 09:31:32 scan keep SKIL +5.8% rvol 3.2 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-09 09:31:33 new day universe=['MBX', 'NAVN', 'BNED', 'ATEN', 'FOIL', 'CRCL', 'LAB', 'MSTR', 'SKIL']
