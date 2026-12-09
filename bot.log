@@ -6408,3 +6408,34 @@
 12-09 10:01:02 [$200/vwap_pullback] SIGNAL USAR: VWAP pullback: +10.8%, dipped to VWAP 6.98, reclaimed with green bar; stop 6.98; size 100%
 12-09 10:01:05 [$200] ALPACA paper bracket x2 sent: 17 USAR limit 7.1 (ids 2)
 12-09 10:02:02 [$200] BUY 25 USAR @ 7.06 stop 6.98 half@7.14 tgt 7.22 | vwap_pullback | VWAP pullback: +10.8%, dipped to VWAP 6.98, reclaimed with green bar | news: [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,'
+12-09 10:10:03 status 200:pos USAR 250:pos NUS 350:pos MARA 400:pos ATEN 550:pos CRCL 1000:pos CRCL
+12-09 10:15:02 scan keep MBX +56.1% rvol 44.0 | [Benzinga] MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing
+12-09 10:15:02 scan keep CHWY +26.1% rvol 14.5 | [Benzinga] Welltayl Launches Pet Skincare Products on Chewy +8-K
+12-09 10:15:02 scan keep NAVN +20.6% rvol 10.6 | [Benzinga] Morgan Stanley Raises Navan Price Target to $42 +8-K
+12-09 10:15:02 scan keep MARA +17.4% rvol 3.5 | [Benzinga] Guggenheim Reiterates Neutral on MARA Holdingsto Neutral +8-K
+12-09 10:15:02 scan keep CSIQ +17.4% rvol 4.0 | [Google News] CSIQ Nov 2026 14.000 call (CSIQ261120C00014000) interactive stock 
+12-09 10:15:02 scan keep IMSR +16.6% rvol 2.0 | [Benzinga] Terrestrial Energy Announces Share Repurchase Program +8-K
+12-09 10:15:02 scan drop DNTH +14.0% rvol 11.3: no news 24h
+12-09 10:15:02 scan keep PLAY +13.0% rvol 2.3 | [Newswire] Parallel - Web Infrastructure for AI Agents - Parallel Web Systems
+12-09 10:15:02 scan keep METC +12.3% rvol 2.2 | [Google News] (METC) Movement as an Input in Quant Signal Sets - Stock Traders D
+12-09 10:15:02 scan keep CRCL +11.7% rvol 3.7 | [Google News] Circle Rises 7% As Broad-Market Rebound Lifts Stocks - StocksToTra
+12-09 10:15:02 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-09 10:15:02 scan keep USAR +10.8% rvol 2.8 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-09 10:15:02 scan keep BYND +10.7% rvol 4.0 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-09 10:15:02 scan keep MSTR +9.4% rvol 5.5 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
+12-09 10:15:03 scan keep PL +9.3% rvol 3.2 | [Newswire] Synthetic Biology Platforms Market Forecast to Grow from - GlobeNewsw
+12-09 10:15:03 scan keep GLXY +9.0% rvol 2.6 | [Newswire] Galaxy Gaming Appoints Distinguished Gaming Industry Pioneer John M. 
+12-09 10:15:03 scan keep CSHR +8.7% rvol 3.7 | [Benzinga] CoinShares Board Approves Repurchase Of Up To $40M Of Ordinary Shares
+12-09 10:15:03 scan keep LCID +8.6% rvol 3.3 | [Google News] Lucid Group Advances Over Five Percent Amid Electric Vehicle Secto
+12-09 10:15:03 scan keep BMNR +8.3% rvol 3.2 | [Benzinga] Bitmine Immersion Technologies Announces Halt to Weekly Ethereum Purc
+12-09 10:15:03 scan keep NU +7.7% rvol 2.9 | [Benzinga] Stock Market Today: Dow Jones, S&P 500, Nasdaq 100  Futures Rise as N
+12-09 10:16:02 [$250] EXIT 27 NUS @ 5.12 (stop) total P&L $-3.24
+12-09 10:16:07 [$250] ALPACA result NUS: sim $-3.24 vs alpaca $-1.81 (closed)
+12-09 10:16:02 [$550] HALF OFF 3 CRCL @ 51.83 (+1R), stop to breakeven
+12-09 10:16:07 [$550] ALPACA runner stop moved to 51.1
+12-09 10:20:04 status 200:pos USAR 250:done 350:pos MARA 400:pos ATEN 550:pos CRCL 1000:pos CRCL
+12-09 10:26:02 [$200] EXIT 25 USAR @ 6.96 (stop) total P&L $-2.5
+12-09 10:26:07 [$200] ALPACA result USAR: sim $-2.5 vs alpaca $-1.7 (closed)
+12-09 10:30:04 status 200:done 250:done 350:pos MARA 400:pos ATEN 550:pos CRCL 1000:pos CRCL
+12-09 10:31:02 [$550] EXIT 4 CRCL @ 51.03 (breakeven) total P&L $1.84
+12-09 10:31:07 [$550] ALPACA result CRCL: sim $1.84 vs alpaca $2.01 (closed)
