@@ -6347,3 +6347,64 @@
 12-09 09:31:32 scan keep MSTR +5.9% rvol 3.6 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
 12-09 09:31:32 scan keep SKIL +5.8% rvol 3.2 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
 12-09 09:31:33 new day universe=['MBX', 'NAVN', 'BNED', 'ATEN', 'FOIL', 'CRCL', 'LAB', 'MSTR', 'SKIL']
+12-09 09:39:02 [$1000/orb5] SIGNAL CRCL: 5-min ORB: green first 5 min, closed above range high 50.63; stop 49.23; size 100%
+12-09 09:39:04 [$1000] ALPACA paper bracket x2 sent: 6 CRCL limit 50.78 (ids 2)
+12-09 09:40:02 [$1000] BUY 6 CRCL @ 50.86 stop 49.23 half@52.49 tgt 54.12 | orb5 | 5-min ORB: green first 5 min, closed above range high 50.63 | news: [Google News] Circle Rises 7% As Broad-Market Rebound Lifts 
+12-09 09:40:02 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:pos CRCL
+12-09 09:45:03 scan keep NUS +43.3% rvol 66.2 | [Newswire] Investment Group Led by Sandlot Partners and Including Nu Skin Founde
+12-09 09:45:03 scan keep MBX +38.9% rvol 61.3 | [Benzinga] MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing
+12-09 09:45:04 scan keep CHWY +23.9% rvol 18.6 | [Benzinga] Welltayl Launches Pet Skincare Products on Chewy +8-K
+12-09 09:45:04 scan keep NAVN +17.6% rvol 15.7 | [Benzinga] Morgan Stanley Raises Navan Price Target to $42 +8-K
+12-09 09:45:04 scan keep CSIQ +16.9% rvol 4.9 | [Google News] CSIQ Nov 2026 14.000 call (CSIQ261120C00014000) interactive stock 
+12-09 09:45:04 scan keep NTH +16.5% rvol 4.3 | [Google News] Latham & Watkins Advises on Nth Cycle Inc. SPAC Merger and NYSE Li
+12-09 09:45:04 scan drop DNTH +14.4% rvol 14.2: no news 24h
+12-09 09:45:04 scan keep USAR +13.7% rvol 3.9 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-09 09:45:04 scan keep CYH +13.0% rvol 6.9 | [Benzinga] Analyst Rating Updates for Community Health Systems
+12-09 09:45:04 scan keep BNED +12.3% rvol 17.9 | [Benzinga] Barnes & Noble Education Launches $50 Million Campus Retail Investmen
+12-09 09:45:04 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-09 09:45:04 scan keep BYND +11.9% rvol 2.5 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-09 09:45:04 scan keep MARA +10.8% rvol 3.7 | [Benzinga] Guggenheim Reiterates Neutral on MARA Holdingsto Neutral +8-K
+12-09 09:45:04 scan keep TNGX +10.3% rvol 2.3 | [Google News] Tango Therapeutics (TNGX) Has Striking Pancreatic Cancer Data. How
+12-09 09:45:04 scan keep METC +10.3% rvol 2.4 | [Google News] (METC) Movement as an Input in Quant Signal Sets - Stock Traders D
+12-09 09:45:04 scan keep ACTG +10.0% rvol 7.1 | [Benzinga] Acacia Research Corporation Announces $10 Million Stock Repurchase Pr
+12-09 09:45:04 scan keep CRCL +9.7% rvol 5.3 | [Google News] Circle Rises 7% As Broad-Market Rebound Lifts Stocks - StocksToTra
+12-09 09:45:04 scan drop MP: negative news ([Newswire] Ardagh Metal Packaging S.A. Launches €1,250 Million Senior )
+12-09 09:45:04 scan drop GEMI +9.5% rvol 4.1: no news 24h
+12-09 09:45:04 scan keep UAMY +9.4% rvol 2.6 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-09 09:47:02 [$250/orb15] SIGNAL NUS: 15-min ORB: closed above 15-min high 5.21, above VWAP; stop 5.15; size 100%
+12-09 09:47:06 [$250] ALPACA paper bracket x2 sent: 26 NUS limit 5.25 (ids 2)
+12-09 09:47:02 [$400/orb5] SIGNAL ATEN: 5-min ORB: green first 5 min, closed above range high 38.22; stop 37.11; size 100%
+12-09 09:47:07 [$400] ALPACA paper bracket x2 sent: 3 ATEN limit 38.29 (ids 2)
+12-09 09:48:02 [$250] BUY 27 NUS @ 5.24 stop 5.15 half@5.33 tgt 5.42 | orb15 | 15-min ORB: closed above 15-min high 5.21, above VWAP | news: [Newswire] Investment Group Led by Sandlot Partners and Incl
+12-09 09:48:02 [$400] BUY 3 ATEN @ 38.22 stop 37.11 half@39.33 tgt 40.44 | orb5 | 5-min ORB: green first 5 min, closed above range high 38.22 | news: [Benzinga] A10 Networks Reports Financial Results for the Th
+12-09 09:50:04 status 200:watching 250:pos NUS 350:watching 400:pos ATEN 550:watching 1000:pos CRCL
+12-09 09:54:02 [$350/hod_break] SIGNAL MARA: Gap-and-go: +13.5%, based 20 min, broke HOD 5.32 on 1.5x vol; stop 5.17; size 100%
+12-09 09:54:04 [$350] ALPACA paper bracket x2 sent: 14 MARA limit 5.41 (ids 2)
+12-09 09:55:02 [$350] BUY 15 MARA @ 5.4 stop 5.17 half@5.63 tgt 5.86 | hod_break | Gap-and-go: +13.5%, based 20 min, broke HOD 5.32 on 1.5x vol | news: [Benzinga] Guggenheim Reiterates Neutral on MARA Holdingsto 
+12-09 09:55:02 [$550/bull_flag] SIGNAL CRCL: Bull flag: 3.1% pole, 1.3% flag on light vol, broke 51.05; stop 50.39; size 100%
+12-09 09:55:05 [$550] ALPACA paper bracket x2 sent: 7 CRCL limit 51.1 (ids 2)
+12-09 09:56:02 [$550] BUY 7 CRCL @ 51.11 stop 50.39 half@51.83 tgt 52.55 | bull_flag | Bull flag: 3.1% pole, 1.3% flag on light vol, broke 51.05 | news: [Google News] Circle Rises 7% As Broad-Market Rebound Lifts 
+12-09 10:00:02 scan keep MBX +45.6% rvol 55.7 | [Benzinga] MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing
+12-09 10:00:02 scan keep NUS +44.3% rvol 63.3 | [Newswire] Investment Group Led by Sandlot Partners and Including Nu Skin Founde
+12-09 10:00:02 scan keep CHWY +27.7% rvol 18.4 | [Benzinga] Welltayl Launches Pet Skincare Products on Chewy +8-K
+12-09 10:00:02 scan keep STEM +24.0% rvol 5.5 | [Benzinga] SThree plc Executes Share Buyback
+12-09 10:00:02 scan keep NAVN +20.4% rvol 13.8 | [Benzinga] Morgan Stanley Raises Navan Price Target to $42 +8-K
+12-09 10:00:02 scan keep CSIQ +18.7% rvol 4.7 | [Google News] CSIQ Nov 2026 14.000 call (CSIQ261120C00014000) interactive stock 
+12-09 10:00:02 scan keep PLAY +15.7% rvol 2.6 | [Newswire] Parallel - Web Infrastructure for AI Agents - Parallel Web Systems
+12-09 10:00:02 scan keep IMSR +14.9% rvol 2.2 | [Benzinga] Terrestrial Energy Announces Share Repurchase Program +8-K
+12-09 10:00:02 scan keep BNED +13.8% rvol 14.8 | [Benzinga] Barnes & Noble Education Launches $50 Million Campus Retail Investmen
+12-09 10:00:02 scan keep MARA +13.2% rvol 3.9 | [Benzinga] Guggenheim Reiterates Neutral on MARA Holdingsto Neutral +8-K
+12-09 10:00:02 scan keep METC +12.9% rvol 2.5 | [Google News] (METC) Movement as an Input in Quant Signal Sets - Stock Traders D
+12-09 10:00:02 scan keep PURR +12.3% rvol 2.2 | [Newswire] lemme - Instagram +8-K
+12-09 10:00:02 scan keep NTH +12.2% rvol 3.6 | [Google News] Latham & Watkins Advises on Nth Cycle Inc. SPAC Merger and NYSE Li
+12-09 10:00:02 scan keep CYH +12.1% rvol 5.2 | [Benzinga] Analyst Rating Updates for Community Health Systems
+12-09 10:00:02 scan keep BYND +11.3% rvol 4.8 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-09 10:00:02 scan drop DNTH +11.2% rvol 13.2: no news 24h
+12-09 10:00:02 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-09 10:00:02 scan keep USAR +9.9% rvol 3.6 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-09 10:00:02 scan keep CRCL +9.8% rvol 4.5 | [Google News] Circle Rises 7% As Broad-Market Rebound Lifts Stocks - StocksToTra
+12-09 10:00:02 scan keep GLXY +9.6% rvol 3.3 | [Newswire] Galaxy Gaming Appoints Distinguished Gaming Industry Pioneer John M. 
+12-09 10:00:07 status 200:watching 250:pos NUS 350:pos MARA 400:pos ATEN 550:pos CRCL 1000:pos CRCL
+12-09 10:01:02 [$200/vwap_pullback] SIGNAL USAR: VWAP pullback: +10.8%, dipped to VWAP 6.98, reclaimed with green bar; stop 6.98; size 100%
+12-09 10:01:05 [$200] ALPACA paper bracket x2 sent: 17 USAR limit 7.1 (ids 2)
+12-09 10:02:02 [$200] BUY 25 USAR @ 7.06 stop 6.98 half@7.14 tgt 7.22 | vwap_pullback | VWAP pullback: +10.8%, dipped to VWAP 6.98, reclaimed with green bar | news: [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,'
