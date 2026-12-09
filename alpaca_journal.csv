@@ -220,3 +220,4 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-09,200,vwap_pullback,USAR,-2.5,17.0,17.0,7.07,-1.7,closed
 2026-12-09,550,bull_flag,CRCL,1.84,7.0,7.0,51.1,2.01,closed
 2026-12-09,1000,orb5,CRCL,-10.2,6.0,6.0,50.75,-9.21,closed
+2026-12-09,400,orb5,ATEN,-3.63,3.0,3.0,38.2567,-3.59,closed
