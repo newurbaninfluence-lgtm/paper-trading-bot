@@ -1,44 +1,60 @@
-# Swing paper books (2026-12-07)
+# Swing paper books (2026-12-08)
 
-Signals at today's close (bought at the next open): COLM (trend_pb), TEAM (trend_pb), AMP (trend_pb), CRBG (trend_pb), JXN (trend_pb), EQH (trend_pb), PRU (trend_pb), KTB (trend_pb), WWW (trend_pb), VCR (trend_pb), VIA (trend_pb), LEVI (trend_pb), BLK (trend_pb), XLY (trend_pb), VOYA (trend_pb), RL (trend_pb), ASO (trend_pb), IYC (trend_pb), QUAL (trend_pb), JHX (trend_pb), ENR (trend_pb), HTFL (trend_pb), BNY (trend_pb), HIW (trend_pb), DRI (trend_pb), BEN (trend_pb), BANF (trend_pb), MET (trend_pb), EWTX (trend_pb), TGTX (trend_pb), MOAT (trend_pb), QTWO (trend_pb), MAZE (trend_pb), AGYS (trend_pb), ICUI (trend_pb), PVLA (trend_pb), QLTY (trend_pb), SGRY (trend_pb), KWR (trend_pb), TPG (trend_pb), IYF (trend_pb), FBIN (trend_pb), AVLV (trend_pb), RWL (trend_pb), IVZ (trend_pb), KYMR (trend_pb), ORKA (trend_pb), KSS (trend_pb), IJJ (trend_pb), DUHP (trend_pb), DBMF (trend_pb), ZETA (trend_pb), FERG (trend_pb), BAM (trend_pb), CROX (trend_pb), BLLN (trend_pb), EG (trend_pb), PFG (trend_pb), APH (trend_pb), CNO (trend_pb), PRF (trend_pb), IRON (trend_pb)
+Signals at today's close (bought at the next open): SAIL (earn_gap), COLM (trend_pb), HIW (trend_pb), QTWO (trend_pb), KTB (trend_pb), JXN (trend_pb), PRU (trend_pb), VOYA (trend_pb), MAZE (trend_pb), MBX (trend_pb), IRON (trend_pb), ASO (trend_pb), EWTX (trend_pb), CRBG (trend_pb), VCR (trend_pb), SGRY (trend_pb), LEVI (trend_pb), JHX (trend_pb), XLY (trend_pb), TBBB (trend_pb), MANE (trend_pb), ORKA (trend_pb), W (trend_pb), UNP (trend_pb), DINO (trend_pb), ENR (trend_pb), CNI (trend_pb), KSS (trend_pb), BEN (trend_pb), BRKR (trend_pb), CP (trend_pb), FBIN (trend_pb), PAR (trend_pb), MPC (trend_pb), EG (trend_pb), BANF (trend_pb), EVRG (trend_pb), CSX (trend_pb), ANRO (trend_pb), JKHY (trend_pb), SYRE (trend_pb), DAL (trend_pb), LUV (trend_pb), XBI (trend_pb), XNCR (trend_pb), AMLX (trend_pb), ZYME (trend_pb), KSPI (trend_pb), ALLE (trend_pb), KOD (trend_pb), KYMR (trend_pb), D (trend_pb), CAKE (trend_pb), SBUX (trend_pb), CNC (trend_pb), CGON (trend_pb), HZN (trend_pb), HHH (trend_pb), TARS (trend_pb), OVV (trend_pb), TW (trend_pb), VBR (trend_pb), RVMD (trend_pb), CBC (trend_pb), SIRI (trend_pb), WT (trend_pb), SWK (trend_pb), MAIN (trend_pb), BMRN (trend_pb), IYC (trend_pb), SONY (trend_pb), FTV (trend_pb), VAC (trend_pb), XRT (trend_pb), ARCB (trend_pb), LTH (trend_pb), LGND (trend_pb), LIN (trend_pb), NSC (trend_pb)
 
 ## Open positions
 
 | Account | Ticker | Strategy | Entry date | Entry | Stop | Shares | Last | Unrealized |
 |---|---|---|---|---|---|---|---|---|
-| $200 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.1354 | 137.27 | $-0.18 |
-| $200 | PFE | trend_pb | 2026-11-24 | 27.49 | 25.97 | 0.7261 | 28.92 | $1.04 |
-| $200 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.1033 | 25.33 | $0.9 |
-| $200 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 0.6734 | 31.23 | $0.12 |
-| $200 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.383 | 34.96 | $-0.45 |
-| $250 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.1693 | 137.27 | $-0.22 |
-| $250 | PFE | trend_pb | 2026-11-24 | 27.49 | 25.97 | 0.9087 | 28.92 | $1.3 |
-| $250 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.3794 | 25.33 | $1.13 |
-| $250 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 0.8412 | 31.23 | $0.15 |
-| $250 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.4789 | 34.96 | $-0.57 |
-| $350 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.237 | 137.27 | $-0.31 |
-| $350 | PFE | trend_pb | 2026-11-24 | 27.49 | 25.97 | 1.0684 | 28.92 | $1.53 |
-| $350 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.9214 | 25.33 | $1.58 |
-| $350 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 1.1849 | 31.23 | $0.21 |
-| $350 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.6672 | 34.96 | $-0.79 |
-| $400 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.2708 | 137.27 | $-0.36 |
-| $400 | PFE | trend_pb | 2026-11-24 | 27.49 | 25.97 | 1.2215 | 28.92 | $1.75 |
-| $400 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 2.1959 | 25.33 | $1.8 |
-| $400 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 1.3543 | 31.23 | $0.24 |
-| $400 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.7625 | 34.96 | $-0.9 |
-| $550 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.3724 | 137.27 | $-0.49 |
-| $550 | PFE | trend_pb | 2026-11-24 | 27.49 | 25.97 | 1.6795 | 28.92 | $2.4 |
-| $550 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 3.0192 | 25.33 | $2.48 |
-| $550 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 1.8618 | 31.23 | $0.34 |
-| $550 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.0483 | 34.96 | $-1.24 |
-| $550 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.0351 | 294.99 | $-0.46 |
-| $1000 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.6772 | 137.27 | $-0.89 |
-| $1000 | PFE | trend_pb | 2026-11-24 | 27.49 | 25.97 | 2.5591 | 28.92 | $3.66 |
-| $1000 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 5.4896 | 25.33 | $4.5 |
-| $1000 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 2.9208 | 31.23 | $0.53 |
-| $1000 | SJM | trend_pb | 2026-11-30 | 126.9 | 119.04 | 0.1081 | 135.16 | $0.89 |
-| $1000 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.9011 | 34.96 | $-2.24 |
-| $1000 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.1031 | 294.99 | $-1.34 |
+| $200 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.1354 | 136.87 | $-0.23 |
+| $200 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.1033 | 24.87 | $0.4 |
+| $200 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 0.6734 | 31.19 | $0.09 |
+| $200 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.383 | 37.21 | $0.41 |
+| $200 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.3836 | 70.22 | $0.2 |
+| $200 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.1067 | 139.53 | $0.64 |
+| $200 | AMP | trend_pb | 2026-12-08 | 493.92 | 467.76 | 0.0696 | 494.81 | $0.06 |
+| $250 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.1693 | 136.87 | $-0.29 |
+| $250 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.3794 | 24.87 | $0.5 |
+| $250 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 0.8412 | 31.19 | $0.12 |
+| $250 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.4789 | 37.21 | $0.51 |
+| $250 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.4796 | 70.22 | $0.25 |
+| $250 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.1334 | 139.53 | $0.8 |
+| $250 | AMP | trend_pb | 2026-12-08 | 493.92 | 467.76 | 0.087 | 494.81 | $0.08 |
+| $350 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.237 | 136.87 | $-0.41 |
+| $350 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.9214 | 24.87 | $0.69 |
+| $350 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 1.1849 | 31.19 | $0.17 |
+| $350 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.6672 | 37.21 | $0.71 |
+| $350 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.6677 | 70.22 | $0.35 |
+| $350 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.1857 | 139.53 | $1.12 |
+| $350 | AMP | trend_pb | 2026-12-08 | 493.92 | 467.76 | 0.1211 | 494.81 | $0.11 |
+| $350 | CRBG | trend_pb | 2026-12-08 | 34.01 | 31.71 | 0.4505 | 33.97 | $-0.02 |
+| $400 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.2708 | 136.87 | $-0.47 |
+| $400 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 2.1959 | 24.87 | $0.79 |
+| $400 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 1.3543 | 31.19 | $0.19 |
+| $400 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.7625 | 37.21 | $0.82 |
+| $400 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.7632 | 70.22 | $0.4 |
+| $400 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.2122 | 139.53 | $1.28 |
+| $400 | AMP | trend_pb | 2026-12-08 | 493.92 | 467.76 | 0.1384 | 494.81 | $0.12 |
+| $400 | CRBG | trend_pb | 2026-12-08 | 34.01 | 31.71 | 0.5147 | 33.97 | $-0.02 |
+| $550 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.3724 | 136.87 | $-0.64 |
+| $550 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 3.0192 | 24.87 | $1.09 |
+| $550 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 1.8618 | 31.19 | $0.26 |
+| $550 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.0483 | 37.21 | $1.12 |
+| $550 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.0351 | 300.06 | $-0.28 |
+| $550 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 1.0493 | 70.22 | $0.55 |
+| $550 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.2917 | 139.53 | $1.75 |
+| $550 | AMP | trend_pb | 2026-12-08 | 493.92 | 467.76 | 0.1902 | 494.81 | $0.17 |
+| $550 | CRBG | trend_pb | 2026-12-08 | 34.01 | 31.71 | 0.3899 | 33.97 | $-0.02 |
+| $1000 | TJX | earn_gap | 2026-11-19 | 138.59 | 134.04 | 0.6772 | 136.87 | $-1.16 |
+| $1000 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 5.4896 | 24.87 | $1.98 |
+| $1000 | HPQ | earn_gap | 2026-11-27 | 31.05 | 29.69 | 2.9208 | 31.19 | $0.41 |
+| $1000 | SJM | trend_pb | 2026-11-30 | 126.9 | 119.04 | 0.1081 | 135.36 | $0.91 |
+| $1000 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.9011 | 37.21 | $2.03 |
+| $1000 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.1031 | 300.06 | $-0.82 |
+| $1000 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 1.9029 | 70.22 | $0.99 |
+| $1000 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.5291 | 139.53 | $3.18 |
+| $1000 | AMP | trend_pb | 2026-12-08 | 493.92 | 467.76 | 0.345 | 494.81 | $0.31 |
+| $1000 | CRBG | trend_pb | 2026-12-08 | 34.01 | 31.71 | 0.7371 | 33.97 | $-0.03 |
 
 ## Closed trades
 
@@ -78,6 +94,7 @@ Signals at today's close (bought at the next open): COLM (trend_pb), TEAM (trend
 | $200 | HRB | trend_pb | 2026-11-23 | 2026-12-07 | time | $2.74 | 1.57 |
 | $200 | CUBI | trend_pb | 2026-11-23 | 2026-12-03 | stop | $-1.76 | -1.01 |
 | $200 | TD | trend_pb | 2026-11-23 | 2026-12-07 | time | $-0.83 | -0.48 |
+| $200 | PFE | trend_pb | 2026-11-24 | 2026-12-08 | time | $0.89 | 0.51 |
 | $250 | DNTH | trend_pb | 2026-10-12 | 2026-10-15 | stop | $-2.52 | -1.01 |
 | $250 | JAZZ | trend_pb | 2026-10-12 | 2026-10-23 | time | $-0.84 | -0.34 |
 | $250 | AMBQ | trend_pb | 2026-10-12 | 2026-10-14 | stop | $-2.51 | -1.0 |
@@ -112,6 +129,7 @@ Signals at today's close (bought at the next open): COLM (trend_pb), TEAM (trend
 | $250 | HRB | trend_pb | 2026-11-23 | 2026-12-07 | time | $3.43 | 1.57 |
 | $250 | CUBI | trend_pb | 2026-11-23 | 2026-12-03 | stop | $-2.2 | -1.01 |
 | $250 | TD | trend_pb | 2026-11-23 | 2026-12-07 | time | $-1.03 | -0.47 |
+| $250 | PFE | trend_pb | 2026-11-24 | 2026-12-08 | time | $1.11 | 0.51 |
 | $350 | DNTH | trend_pb | 2026-10-12 | 2026-10-15 | stop | $-3.53 | -1.01 |
 | $350 | JAZZ | trend_pb | 2026-10-12 | 2026-10-23 | time | $-1.17 | -0.33 |
 | $350 | AMBQ | trend_pb | 2026-10-12 | 2026-10-14 | stop | $-3.52 | -1.01 |
@@ -147,6 +165,7 @@ Signals at today's close (bought at the next open): COLM (trend_pb), TEAM (trend
 | $350 | HRB | trend_pb | 2026-11-23 | 2026-12-07 | time | $4.77 | 1.57 |
 | $350 | CUBI | trend_pb | 2026-11-23 | 2026-12-03 | stop | $-3.05 | -1.01 |
 | $350 | TD | trend_pb | 2026-11-23 | 2026-12-07 | time | $-1.63 | -0.54 |
+| $350 | PFE | trend_pb | 2026-11-24 | 2026-12-08 | time | $1.31 | 0.43 |
 | $400 | DNTH | trend_pb | 2026-10-12 | 2026-10-15 | stop | $-4.03 | -1.01 |
 | $400 | JAZZ | trend_pb | 2026-10-12 | 2026-10-23 | time | $-1.34 | -0.34 |
 | $400 | AMBQ | trend_pb | 2026-10-12 | 2026-10-14 | stop | $-4.02 | -1.0 |
@@ -182,6 +201,7 @@ Signals at today's close (bought at the next open): COLM (trend_pb), TEAM (trend
 | $400 | HRB | trend_pb | 2026-11-23 | 2026-12-07 | time | $5.45 | 1.57 |
 | $400 | CUBI | trend_pb | 2026-11-23 | 2026-12-03 | stop | $-3.49 | -1.01 |
 | $400 | TD | trend_pb | 2026-11-23 | 2026-12-07 | time | $-1.86 | -0.54 |
+| $400 | PFE | trend_pb | 2026-11-24 | 2026-12-08 | time | $1.49 | 0.43 |
 | $550 | DNTH | trend_pb | 2026-10-12 | 2026-10-15 | stop | $-5.54 | -1.01 |
 | $550 | JAZZ | trend_pb | 2026-10-12 | 2026-10-23 | time | $-1.84 | -0.33 |
 | $550 | AMBQ | trend_pb | 2026-10-12 | 2026-10-14 | stop | $-5.53 | -1.01 |
@@ -217,6 +237,7 @@ Signals at today's close (bought at the next open): COLM (trend_pb), TEAM (trend
 | $550 | HRB | trend_pb | 2026-11-23 | 2026-12-07 | time | $7.49 | 1.57 |
 | $550 | CUBI | trend_pb | 2026-11-23 | 2026-12-03 | stop | $-4.8 | -1.01 |
 | $550 | TD | trend_pb | 2026-11-23 | 2026-12-07 | time | $-2.56 | -0.54 |
+| $550 | PFE | trend_pb | 2026-11-24 | 2026-12-08 | time | $2.05 | 0.43 |
 | $1000 | DNTH | trend_pb | 2026-10-12 | 2026-10-15 | stop | $-10.07 | -1.01 |
 | $1000 | JAZZ | trend_pb | 2026-10-12 | 2026-10-23 | time | $-3.35 | -0.34 |
 | $1000 | AMBQ | trend_pb | 2026-10-12 | 2026-10-14 | stop | $-10.05 | -1.01 |
@@ -253,6 +274,7 @@ Signals at today's close (bought at the next open): COLM (trend_pb), TEAM (trend
 | $1000 | CUBI | trend_pb | 2026-11-23 | 2026-12-03 | stop | $-8.72 | -1.01 |
 | $1000 | TD | trend_pb | 2026-11-23 | 2026-12-07 | time | $-4.66 | -0.54 |
 | $1000 | ACIW | trend_pb | 2026-11-23 | 2026-12-03 | stop | $-1.65 | -0.19 |
+| $1000 | PFE | trend_pb | 2026-11-24 | 2026-12-08 | time | $3.13 | 0.36 |
 | $1000 | DLTR | earn_gap | 2026-11-25 | 2026-11-27 | stop | $-0.7 | -0.08 |
 
-**Closed P&L: $-262.09**
+**Closed P&L: $-252.11**
