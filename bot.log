@@ -6458,3 +6458,6 @@
 12-09 13:00:04 status 200:done 250:done 350:pos MARA 400:pos ATEN 550:done 1000:done
 12-09 13:03:02 [$400] EXIT 3 ATEN @ 37.01 (stop) total P&L $-3.63
 12-09 13:03:07 [$400] ALPACA result ATEN: sim $-3.63 vs alpaca $-3.59 (closed)
+12-09 13:10:04 status 200:done 250:done 350:pos MARA 400:done 550:done 1000:done
+12-09 13:20:04 status 200:done 250:done 350:pos MARA 400:done 550:done 1000:done
+12-09 13:30:05 status 200:done 250:done 350:pos MARA 400:done 550:done 1000:done
