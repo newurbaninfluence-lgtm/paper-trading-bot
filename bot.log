@@ -6626,3 +6626,6 @@
 12-10 11:00:02 [$550] EXIT 7 MATW @ 20.27 (breakeven) total P&L $2.25
 12-10 11:00:12 [$550] ALPACA result MATW: sim $2.25 vs alpaca $-5.0 (closed)
 12-10 11:00:12 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-10 11:10:03 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-10 11:20:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-10 11:30:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
