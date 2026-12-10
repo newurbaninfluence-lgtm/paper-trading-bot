@@ -6521,3 +6521,72 @@
 12-10 09:31:31 scan keep BIOA +11.8% rvol 2.0 | [Google News] BIOA261218P00002500 Interactive Stock Chart | BIOA Dec 2026 2.500 
 12-10 09:31:31 scan drop DPC +4.1% rvol 13.7: no news 24h
 12-10 09:31:31 new day universe=['VRA', 'LAES', 'GLUE', 'BIOA']
+12-10 09:36:02 [$400/orb5] SIGNAL GLUE: 5-min ORB: green first 5 min, closed above range high 11.39; stop 11.26; size 100%
+12-10 09:36:03 [$400] ALPACA paper bracket x2 sent: 10 GLUE limit 11.64 (ids 2)
+12-10 09:36:02 [$1000/orb5] SIGNAL GLUE: 5-min ORB: green first 5 min, closed above range high 11.39; stop 11.26; size 100%
+12-10 09:36:03 [$1000] ALPACA paper bracket x2 sent: 26 GLUE limit 11.64 (ids 2)
+12-10 09:37:02 [$400] BUY 19 GLUE @ 11.46 stop 11.26 half@11.66 tgt 11.86 | orb5 | 5-min ORB: green first 5 min, closed above range high 11.39 | news: [Newswire] Clearwater Paper Expands Product Portfolio by Lau
+12-10 09:37:02 [$1000] BUY 49 GLUE @ 11.46 stop 11.26 half@11.66 tgt 11.86 | orb5 | 5-min ORB: green first 5 min, closed above range high 11.39 | news: [Newswire] Clearwater Paper Expands Product Portfolio by Lau
+12-10 09:38:02 [$400] HALF OFF 9 GLUE @ 11.66 (+1R), stop to breakeven
+12-10 09:38:02 [$400] ALPACA runner stop moved to 11.64
+12-10 09:38:02 [$400] EXIT 10 GLUE @ 11.4 (breakeven) total P&L $1.2
+12-10 09:38:04 [$400] ALPACA result GLUE: sim $1.2 vs alpaca $None (partially open)
+12-10 09:38:02 [$1000] HALF OFF 24 GLUE @ 11.66 (+1R), stop to breakeven
+12-10 09:38:05 [$1000] ALPACA runner stop moved to 11.64
+12-10 09:38:02 [$1000] EXIT 25 GLUE @ 11.4 (breakeven) total P&L $3.3
+12-10 09:38:07 [$1000] ALPACA result GLUE: sim $3.3 vs alpaca $None (partially open)
+12-10 09:40:03 status 200:watching 250:watching 350:watching 400:done 550:watching 1000:done
+12-10 09:45:02 scan keep BIOA +19.4% rvol 8.3 | [Google News] BIOA261218P00002500 Interactive Stock Chart | BIOA Dec 2026 2.500 
+12-10 09:45:02 scan keep LAES +19.1% rvol 29.7 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-10 09:45:02 scan keep MATW +17.8% rvol 8.2 | [Benzinga] Truist Securities Adjusts Price Target on Matthews International to $
+12-10 09:45:02 scan keep GLUE +15.0% rvol 8.9 | [Newswire] Clearwater Paper Expands Product Portfolio by Launching New CUK Brand
+12-10 09:45:02 scan keep VRA +14.7% rvol 19.0 | [Benzinga] Vera Bradley, Inc. Announces Third Quarter Fiscal 2027 Financial Resu
+12-10 09:45:03 scan keep ASYS +11.3% rvol 7.6 | [Benzinga] Amtech Systems Reports Fiscal 2026 Fourth Quarter Financial Results +
+12-10 09:45:03 scan keep SKIL +10.7% rvol 6.3 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-10 09:45:03 scan keep VATE +9.0% rvol 7.3 | [Google News] INNOVATE (VATE) Stock Chart & Technical Analysis - StockTitan
+12-10 09:45:04 scan keep ZH +8.3% rvol 43.9 | [Newswire] The agentic AI paradox: Control isn't a brake, it's an accelerator - 
+12-10 09:45:04 scan keep XPEV +7.9% rvol 7.3 | [Google News] XPEV Stock Climbs As Paris G9L Launch Fuels Global Ambitions - Tim
+12-10 09:45:04 scan keep LAB +7.2% rvol 66.1 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-10 09:45:04 scan keep IH +6.9% rvol 49.4 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-10 09:45:04 scan keep NNBR +6.5% rvol 2.2 | [Benzinga] DA Davidson Initiates Coverage of NN, Inc. with Buy Rating +8-K
+12-10 09:45:04 scan drop SILC +6.5% rvol 6.9: no news 24h
+12-10 09:45:04 scan keep XTND +6.4% rvol 2.2 | [Benzinga] XTEND AI Robotics Reports Preliminary 9M Sales Of ~$24.5-$26.5M, AI R
+12-10 09:45:04 scan keep PRT +6.1% rvol 3.3 | [Newswire] ELITEWHEELS Launches Drive Ultra 40D and 50D: Sub 1 kg Road Wheelsets
+12-10 09:45:04 scan keep RIVN +5.1% rvol 4.6 | [Benzinga] Rivian Stock Undervalued by 67%: Dan Ives Says AI & Autonomy ‘Creatin
+12-10 09:45:04 scan keep BRC +4.9% rvol 3.1 | [Newswire] NIQ and the BRC Release First Listening Figures From South Africa’s N
+12-10 09:45:04 scan keep PL +4.7% rvol 4.6 | [Newswire] Synthetic Biology Platforms Market Forecast to Grow from - GlobeNewsw
+12-10 09:45:05 scan keep MITT +4.6% rvol 2.2 | [Benzinga] Keefe, Bruyette & Woods Upgrades TPG Mortgage Investment Trust to Out
+12-10 09:50:03 status 200:watching 250:watching 350:watching 400:done 550:watching 1000:done
+12-10 09:52:02 [$250/orb15] SIGNAL XPEV: 15-min ORB: closed above 15-min high 8.60, above VWAP; stop 8.52; size 100%
+12-10 09:52:04 [$250] ALPACA paper bracket x2 sent: 20 XPEV limit 8.64 (ids 2)
+12-10 09:53:02 [$250] BUY 20 XPEV @ 8.64 stop 8.52 half@8.76 tgt 8.88 | orb15 | 15-min ORB: closed above 15-min high 8.60, above VWAP | news: [Google News] XPEV Stock Climbs As Paris G9L Launch Fuels Gl
+12-10 10:00:02 scan keep LAES +26.8% rvol 24.5 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-10 10:00:02 scan keep BIOA +26.1% rvol 11.8 | [Google News] BIOA261218P00002500 Interactive Stock Chart | BIOA Dec 2026 2.500 
+12-10 10:00:02 scan keep MATW +19.2% rvol 6.4 | [Benzinga] Truist Securities Adjusts Price Target on Matthews International to $
+12-10 10:00:02 scan keep GLUE +17.2% rvol 8.0 | [Newswire] Clearwater Paper Expands Product Portfolio by Launching New CUK Brand
+12-10 10:00:02 scan keep VRA +12.8% rvol 15.5 | [Benzinga] Vera Bradley, Inc. Announces Third Quarter Fiscal 2027 Financial Resu
+12-10 10:00:02 scan keep ASYS +12.3% rvol 8.2 | [Benzinga] Amtech Systems Reports Fiscal 2026 Fourth Quarter Financial Results +
+12-10 10:00:02 scan keep ANVS +10.0% rvol 5.9 | [SEC] 8-K filed 2026-10-30
+12-10 10:00:02 scan keep PEPG +9.0% rvol 2.0 | [Benzinga] PepGen Reports Third Quarter 2026 Financial Results and Recent Corpor
+12-10 10:00:02 scan keep VATE +9.0% rvol 5.5 | [Google News] INNOVATE (VATE) Stock Chart & Technical Analysis - StockTitan
+12-10 10:00:02 scan keep XTND +8.0% rvol 3.0 | [Benzinga] XTEND AI Robotics Reports Preliminary 9M Sales Of ~$24.5-$26.5M, AI R
+12-10 10:00:02 scan keep XPEV +7.9% rvol 6.3 | [Google News] XPEV Stock Climbs As Paris G9L Launch Fuels Global Ambitions - Tim
+12-10 10:00:02 scan keep IH +7.8% rvol 40.0 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-10 10:00:02 scan keep ZH +7.6% rvol 31.7 | [Newswire] The agentic AI paradox: Control isn't a brake, it's an accelerator - 
+12-10 10:00:02 scan keep LAB +7.2% rvol 43.0 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-10 10:00:02 scan drop SILC +6.7% rvol 5.9: no news 24h
+12-10 10:00:02 scan keep PL +6.5% rvol 5.1 | [Newswire] Synthetic Biology Platforms Market Forecast to Grow from - GlobeNewsw
+12-10 10:00:02 scan keep LCID +5.8% rvol 2.2 | [Google News] Lucid Group Advances Over Five Percent Amid Electric Vehicle Secto
+12-10 10:00:02 scan keep BRC +5.4% rvol 2.6 | [Newswire] NIQ and the BRC Release First Listening Figures From South Africa’s N
+12-10 10:00:02 scan keep NNBR +5.3% rvol 3.6 | [Benzinga] DA Davidson Initiates Coverage of NN, Inc. with Buy Rating +8-K
+12-10 10:00:03 scan keep DEI +5.2% rvol 2.3 | [Benzinga] Douglas Emmett Insider Purchases Shares Worth Approximately $1 Millio
+12-10 10:00:02 [$200/vwap_pullback] SIGNAL GLUE: VWAP pullback: +16.5%, dipped to VWAP 11.19, reclaimed with green bar; stop 11.15; size 100%
+12-10 10:00:06 [$200] ALPACA paper bracket x2 sent: 15 GLUE limit 11.28 (ids 2)
+12-10 10:00:07 status 200:pending 250:pos XPEV 350:watching 400:done 550:watching 1000:done
+12-10 10:01:02 [$200] BUY 15 GLUE @ 11.28 stop 11.15 half@11.41 tgt 11.54 | vwap_pullback | VWAP pullback: +16.5%, dipped to VWAP 11.19, reclaimed with green bar | news: [Newswire] Clearwater Paper Expands Product Portfolio by Lau
+12-10 10:01:02 [$350/bull_flag] SIGNAL MATW: Bull flag: 3.1% pole, 1.1% flag on light vol, broke 20.11; stop 19.89; size 100%
+12-10 10:01:03 [$350] ALPACA paper bracket x2 sent: 8 MATW limit 20.3 (ids 2)
+12-10 10:01:02 [$550/bull_flag] SIGNAL MATW: Bull flag: 3.1% pole, 1.1% flag on light vol, broke 20.11; stop 19.89; size 100%
+12-10 10:01:04 [$550] ALPACA paper bracket x2 sent: 13 MATW limit 20.3 (ids 2)
+12-10 10:02:02 [$350] BUY 8 MATW @ 20.3 stop 19.89 half@20.71 tgt 21.12 | bull_flag | Bull flag: 3.1% pole, 1.1% flag on light vol, broke 20.11 | news: [Benzinga] Truist Securities Adjusts Price Target on Matthew
+12-10 10:02:02 [$550] BUY 13 MATW @ 20.3 stop 19.89 half@20.71 tgt 21.12 | bull_flag | Bull flag: 3.1% pole, 1.1% flag on light vol, broke 20.11 | news: [Benzinga] Truist Securities Adjusts Price Target on Matthew

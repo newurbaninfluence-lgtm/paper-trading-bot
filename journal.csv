@@ -222,3 +222,5 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-09,1000,orb5,CRCL,6,50.86,49.23,52.49,54.12,49.16,stop,-10.2,-1.02,1.0,,1,"5-min ORB: green first 5 min, closed above range high 50.63 | news: [Google News] Circle Rises 7% As Broad-Market Rebound Lifts "
 2026-12-09,400,orb5,ATEN,3,38.22,37.11,39.33,40.44,37.01,stop,-3.63,-0.91,1.0,,1,"5-min ORB: green first 5 min, closed above range high 38.22 | news: [Benzinga] A10 Networks Reports Financial Results for the Th"
 2026-12-09,350,hod_break,MARA,15,5.4,5.17,5.63,5.86,5.43,time,0.45,0.13,1.0,,1,"Gap-and-go: +13.5%, based 20 min, broke HOD 5.32 on 1.5x vol | news: [Benzinga] Guggenheim Reiterates Neutral on MARA Holdingsto "
+2026-12-10,400,orb5,GLUE,19,11.46,11.26,11.66,11.86,11.4,breakeven,1.2,0.3,1.0,,1,"5-min ORB: green first 5 min, closed above range high 11.39 | news: [Newswire] Clearwater Paper Expands Product Portfolio by Lau"
+2026-12-10,1000,orb5,GLUE,49,11.46,11.26,11.66,11.86,11.4,breakeven,3.3,0.33,1.0,,1,"5-min ORB: green first 5 min, closed above range high 11.39 | news: [Newswire] Clearwater Paper Expands Product Portfolio by Lau"
