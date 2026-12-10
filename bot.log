@@ -6510,3 +6510,14 @@
 12-10 00:14:49 resumed state from 2026-12-09
 12-10 00:14:49 bot live start (max 5.9h)
 12-10 06:08:49 bot session end
+12-10 06:09:22 alpaca paper mirror: ON
+12-10 06:09:22 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'ema_bounce', 'bull_flag', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-10 06:09:22 resumed state from 2026-12-09
+12-10 06:09:22 bot live start (max 5.9h)
+12-10 09:31:29 market brief written: briefs/2026-12-10.md (25 Benzinga items)
+12-10 09:31:30 scan keep VRA +23.3% rvol 12.7 | [Benzinga] Vera Bradley, Inc. Announces Third Quarter Fiscal 2027 Financial Resu
+12-10 09:31:30 scan keep LAES +16.3% rvol 19.1 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-10 09:31:30 scan keep GLUE +14.2% rvol 2.3 | [Newswire] Clearwater Paper Expands Product Portfolio by Launching New CUK Brand
+12-10 09:31:31 scan keep BIOA +11.8% rvol 2.0 | [Google News] BIOA261218P00002500 Interactive Stock Chart | BIOA Dec 2026 2.500 
+12-10 09:31:31 scan drop DPC +4.1% rvol 13.7: no news 24h
+12-10 09:31:31 new day universe=['VRA', 'LAES', 'GLUE', 'BIOA']
