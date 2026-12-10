@@ -6590,3 +6590,30 @@
 12-10 10:01:04 [$550] ALPACA paper bracket x2 sent: 13 MATW limit 20.3 (ids 2)
 12-10 10:02:02 [$350] BUY 8 MATW @ 20.3 stop 19.89 half@20.71 tgt 21.12 | bull_flag | Bull flag: 3.1% pole, 1.1% flag on light vol, broke 20.11 | news: [Benzinga] Truist Securities Adjusts Price Target on Matthew
 12-10 10:02:02 [$550] BUY 13 MATW @ 20.3 stop 19.89 half@20.71 tgt 21.12 | bull_flag | Bull flag: 3.1% pole, 1.1% flag on light vol, broke 20.11 | news: [Benzinga] Truist Securities Adjusts Price Target on Matthew
+12-10 10:10:04 status 200:pos GLUE 250:pos XPEV 350:pos MATW 400:done 550:pos MATW 1000:done
+12-10 10:15:02 scan keep BIOA +35.4% rvol 15.1 | [Google News] BIOA261218P00002500 Interactive Stock Chart | BIOA Dec 2026 2.500 
+12-10 10:15:02 scan keep LAES +23.2% rvol 19.0 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-10 10:15:02 scan keep MATW +22.1% rvol 5.3 | [Benzinga] Truist Securities Adjusts Price Target on Matthews International to $
+12-10 10:15:02 scan keep GLUE +15.3% rvol 7.0 | [Newswire] Clearwater Paper Expands Product Portfolio by Launching New CUK Brand
+12-10 10:15:02 scan keep ASYS +14.2% rvol 6.9 | [Benzinga] Amtech Systems Reports Fiscal 2026 Fourth Quarter Financial Results +
+12-10 10:15:02 scan keep VRA +12.2% rvol 10.9 | [Benzinga] Vera Bradley, Inc. Announces Third Quarter Fiscal 2027 Financial Resu
+12-10 10:15:02 scan keep ZH +11.0% rvol 22.5 | [Newswire] The agentic AI paradox: Control isn't a brake, it's an accelerator - 
+12-10 10:15:02 scan keep ANVS +9.9% rvol 5.1 | [SEC] 8-K filed 2026-10-30
+12-10 10:15:02 scan keep VATE +9.7% rvol 4.7 | [Google News] INNOVATE (VATE) Stock Chart & Technical Analysis - StockTitan
+12-10 10:15:02 scan keep PL +9.3% rvol 5.0 | [Newswire] Synthetic Biology Platforms Market Forecast to Grow from - GlobeNewsw
+12-10 10:15:02 scan keep PEPG +8.7% rvol 2.2 | [Benzinga] PepGen Reports Third Quarter 2026 Financial Results and Recent Corpor
+12-10 10:15:02 scan keep IH +8.6% rvol 57.1 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-10 10:15:02 scan keep LCID +8.6% rvol 2.6 | [Google News] Lucid Group Advances Over Five Percent Amid Electric Vehicle Secto
+12-10 10:15:02 scan keep XPEV +8.1% rvol 5.5 | [Google News] XPEV Stock Climbs As Paris G9L Launch Fuels Global Ambitions - Tim
+12-10 10:15:02 scan keep LAB +7.2% rvol 28.7 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-10 10:15:02 scan keep NIO +6.9% rvol 2.7 | [Benzinga] NIO Inc. Schedules Third Quarter 2026 Earnings Release
+12-10 10:15:02 scan keep XTND +6.8% rvol 2.5 | [Benzinga] XTEND AI Robotics Reports Preliminary 9M Sales Of ~$24.5-$26.5M, AI R
+12-10 10:15:02 scan keep BRC +6.8% rvol 2.8 | [Newswire] NIQ and the BRC Release First Listening Figures From South Africa’s N
+12-10 10:15:02 scan keep MITT +6.1% rvol 2.7 | [Benzinga] Keefe, Bruyette & Woods Upgrades TPG Mortgage Investment Trust to Out
+12-10 10:15:02 scan drop SILC +6.0% rvol 4.8: no news 24h
+12-10 10:15:02 [$200] EXIT 15 GLUE @ 11.12 (stop) total P&L $-2.4
+12-10 10:15:07 [$200] ALPACA result GLUE: sim $-2.4 vs alpaca $-2.7 (closed)
+12-10 10:20:04 status 200:done 250:pos XPEV 350:pos MATW 400:done 550:pos MATW 1000:done
+12-10 10:24:02 [$250] EXIT 20 XPEV @ 8.49 (stop) total P&L $-3.0
+12-10 10:24:05 [$250] ALPACA result XPEV: sim $-3.0 vs alpaca $-1.96 (closed)
+12-10 10:30:04 status 200:done 250:done 350:pos MATW 400:done 550:pos MATW 1000:done
