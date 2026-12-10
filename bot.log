@@ -6617,3 +6617,12 @@
 12-10 10:24:02 [$250] EXIT 20 XPEV @ 8.49 (stop) total P&L $-3.0
 12-10 10:24:05 [$250] ALPACA result XPEV: sim $-3.0 vs alpaca $-1.96 (closed)
 12-10 10:30:04 status 200:done 250:done 350:pos MATW 400:done 550:pos MATW 1000:done
+12-10 10:40:04 status 200:done 250:done 350:pos MATW 400:done 550:pos MATW 1000:done
+12-10 10:44:02 [$350] HALF OFF 4 MATW @ 20.71 (+1R), stop to breakeven
+12-10 10:44:02 [$550] HALF OFF 6 MATW @ 20.71 (+1R), stop to breakeven
+12-10 10:50:03 status 200:done 250:done 350:pos MATW 400:done 550:pos MATW 1000:done
+12-10 11:00:02 [$350] EXIT 4 MATW @ 20.27 (breakeven) total P&L $1.52
+12-10 11:00:07 [$350] ALPACA result MATW: sim $1.52 vs alpaca $-3.1 (closed)
+12-10 11:00:02 [$550] EXIT 7 MATW @ 20.27 (breakeven) total P&L $2.25
+12-10 11:00:12 [$550] ALPACA result MATW: sim $2.25 vs alpaca $-5.0 (closed)
+12-10 11:00:12 status 200:done 250:done 350:done 400:done 550:done 1000:done

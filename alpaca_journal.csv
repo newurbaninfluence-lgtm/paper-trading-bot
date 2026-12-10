@@ -226,3 +226,5 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-10,1000,orb5,GLUE,3.3,26.0,13.0,11.5669,,partially open
 2026-12-10,200,vwap_pullback,GLUE,-2.4,15.0,15.0,11.28,-2.7,closed
 2026-12-10,250,orb15,XPEV,-3.0,20.0,20.0,8.62,-1.96,closed
+2026-12-10,350,bull_flag,MATW,1.52,8.0,8.0,20.28,-3.1,closed
+2026-12-10,550,bull_flag,MATW,2.25,13.0,13.0,20.28,-5.0,closed
