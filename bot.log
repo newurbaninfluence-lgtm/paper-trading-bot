@@ -6790,3 +6790,14 @@
 12-11 10:40:06 status 200:done 250:pos VLRS 350:pos ALMS 400:done 550:pos ALMS 1000:done
 12-11 10:50:06 status 200:done 250:pos VLRS 350:pos ALMS 400:done 550:pos ALMS 1000:done
 12-11 11:00:06 status 200:done 250:pos VLRS 350:pos ALMS 400:done 550:pos ALMS 1000:done
+12-11 11:10:02 [$350] HALF OFF 25 ALMS @ 3.74 (+1R), stop to breakeven
+12-11 11:10:06 [$350] ALPACA runner stop moved to 3.69
+12-11 11:10:02 [$550] HALF OFF 39 ALMS @ 3.74 (+1R), stop to breakeven
+12-11 11:10:07 [$550] ALPACA runner stop moved to 3.69
+12-11 11:10:07 status 200:done 250:pos VLRS 350:pos ALMS 400:done 550:pos ALMS 1000:done
+12-11 11:20:06 status 200:done 250:pos VLRS 350:pos ALMS 400:done 550:pos ALMS 1000:done
+12-11 11:30:02 [$350] EXIT 25 ALMS @ 3.81 (target) total P&L $5.25
+12-11 11:30:09 [$350] ALPACA result ALMS: sim $5.25 vs alpaca $None (partially open)
+12-11 11:30:02 [$550] EXIT 39 ALMS @ 3.81 (target) total P&L $8.19
+12-11 11:30:13 [$550] ALPACA result ALMS: sim $8.19 vs alpaca $None (partially open)
+12-11 11:30:13 status 200:done 250:pos VLRS 350:done 400:done 550:done 1000:done

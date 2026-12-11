@@ -231,3 +231,5 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-11,200,vwap_pullback,ALMS,3.0,33.0,16.0,3.52,,partially open
 2026-12-11,400,orb5,SKIL,1.17,0.0,0.0,,,no fill
 2026-12-11,1000,orb5,SKIL,3.1,0.0,0.0,,,no fill
+2026-12-11,350,bull_flag,ALMS,5.25,36.0,18.0,3.67,,partially open
+2026-12-11,550,bull_flag,ALMS,8.19,57.0,28.0,3.67,,partially open
