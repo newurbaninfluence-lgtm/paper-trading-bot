@@ -6750,3 +6750,40 @@
 12-11 10:00:13 [$200] ALPACA paper bracket x2 sent: 33 ALMS limit 3.55 (ids 2)
 12-11 10:00:13 status 200:pending 250:pos VLRS 350:watching 400:pos SKIL 550:watching 1000:pos SKIL
 12-11 10:01:02 [$200] BUY 40 ALMS @ 3.54 stop 3.49 half@3.59 tgt 3.64 | vwap_pullback | VWAP pullback: +7.0%, dipped to VWAP 3.51, reclaimed with green bar | news: [Google News] Alumis loses 14% amid strategic reorganization
+12-11 10:04:02 [$200] HALF OFF 20 ALMS @ 3.59 (+1R), stop to breakeven
+12-11 10:04:06 [$200] ALPACA runner stop moved to 3.55
+12-11 10:05:02 [$200] EXIT 20 ALMS @ 3.64 (target) total P&L $3.0
+12-11 10:05:08 [$200] ALPACA result ALMS: sim $3.0 vs alpaca $None (partially open)
+12-11 10:05:02 [$400] EXIT 25 SKIL @ 1.95 (breakeven) total P&L $1.17
+12-11 10:05:11 [$400] ALPACA result SKIL: sim $1.17 vs alpaca $None (no fill)
+12-11 10:05:02 [$1000] EXIT 62 SKIL @ 1.95 (breakeven) total P&L $3.1
+12-11 10:05:13 [$1000] ALPACA result SKIL: sim $3.1 vs alpaca $None (no fill)
+12-11 10:10:05 status 200:done 250:pos VLRS 350:watching 400:done 550:watching 1000:done
+12-11 10:14:02 [$350/bull_flag] SIGNAL ALMS: Bull flag: 4.6% pole, 1.1% flag on light vol, broke 3.65; stop 3.6; size 100%
+12-11 10:14:06 [$350] ALPACA paper bracket x2 sent: 36 ALMS limit 3.69 (ids 2)
+12-11 10:14:02 [$550/bull_flag] SIGNAL ALMS: Bull flag: 4.6% pole, 1.1% flag on light vol, broke 3.65; stop 3.6; size 100%
+12-11 10:14:06 [$550] ALPACA paper bracket x2 sent: 57 ALMS limit 3.69 (ids 2)
+12-11 10:15:03 scan keep CABO +40.9% rvol 16.6 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-11 10:15:03 scan keep SFIX +40.1% rvol 33.2 | [Benzinga] Stitch Fix Reports Fiscal Q1 2027 Financial Results +8-K
+12-11 10:15:03 scan keep MEI +21.4% rvol 23.7 | [Newswire] Robbins LLP Reminds YRD Investors of the December 28, 2026 - GlobeNew
+12-11 10:15:03 scan keep SKIL +16.1% rvol 11.0 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-11 10:15:03 scan keep ALK +11.3% rvol 2.6 | [Newswire] Actinium Pharmaceuticals Announces Acceptance of ATNM-400 Abstract fo
+12-11 10:15:03 scan keep VLRS +11.1% rvol 5.1 | [Benzinga] Volaris Reports Third Quarter 2026 Financial Results
+12-11 10:15:03 scan keep ALMS +11.1% rvol 2.7 | [Google News] Alumis loses 14% amid strategic reorganization and NDA submission 
+12-11 10:15:03 scan keep QFIN +10.4% rvol 3.1 | [Google News] Qfin (NASDAQ:QFIN) Shares Climb 3.5% - Here's Why - MarketBeat
+12-11 10:15:03 scan drop FNKO +9.9% rvol 2.7: no news 24h
+12-11 10:15:03 scan keep CORT +9.0% rvol 3.7 | [Benzinga] Corcept Therapeutics Announces Results From Part A Of Its Phase 2 BEL
+12-11 10:15:04 scan keep TRLV +8.7% rvol 3.2 | [Benzinga] Trulieve Applauds Updated FinCEN Guidance for Cannabis Industry Banki
+12-11 10:15:04 scan keep CAL +8.5% rvol 3.8 | [Newswire] Master in Management (MIM) Programme - INSEAD
+12-11 10:15:04 scan keep SPWH +8.0% rvol 2.5 | [Google News] Sportsman's Warehouse Q3 2027 Earnings Results and Report - Market
+12-11 10:15:04 scan keep PONY +8.0% rvol 2.1 | [Benzinga] Pony.ai Reports Third Quarter 2026 Financial Results
+12-11 10:15:04 scan keep LUV +7.8% rvol 2.0 | [Benzinga] Southwest Airlines Reaches Tentative Contract Extension With Teamster
+12-11 10:15:04 scan keep BGX +7.5% rvol 7.2 | [Newswire] Blackstone Credit & Insurance Announces Proposal to Add 2027 Term to 
+12-11 10:15:04 scan keep AAL +7.4% rvol 2.1 | [Google News] Is American Airlines Stock A Buy As Fuel Bites? - Trefis
+12-11 10:15:04 scan keep LAB +7.2% rvol 28.8 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-11 10:15:05 scan keep SUJA +7.1% rvol 4.1 | [Google News] Form 13D/A Suja Life For: 11 December By Investing.com - Investing
+12-11 10:15:06 scan keep LTM +7.0% rvol 3.7 | [Newswire] Quanex Building Products Announces Fourth Quarter and Full Year 2026 
+12-11 10:15:02 [$350] BUY 50 ALMS @ 3.67 stop 3.60 half@3.74 tgt 3.81 | bull_flag | Bull flag: 4.6% pole, 1.1% flag on light vol, broke 3.65 | news: [Google News] Alumis loses 14% amid strategic reorganization
+12-11 10:15:02 [$550] BUY 78 ALMS @ 3.67 stop 3.60 half@3.74 tgt 3.81 | bull_flag | Bull flag: 4.6% pole, 1.1% flag on light vol, broke 3.65 | news: [Google News] Alumis loses 14% amid strategic reorganization
+12-11 10:20:06 status 200:done 250:pos VLRS 350:pos ALMS 400:done 550:pos ALMS 1000:done
+12-11 10:30:05 status 200:done 250:pos VLRS 350:pos ALMS 400:done 550:pos ALMS 1000:done

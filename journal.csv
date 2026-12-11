@@ -228,3 +228,6 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-10,250,orb15,XPEV,20,8.64,8.52,8.76,8.88,8.49,stop,-3.0,-1.2,1.0,,1,"15-min ORB: closed above 15-min high 8.60, above VWAP | news: [Google News] XPEV Stock Climbs As Paris G9L Launch Fuels Gl"
 2026-12-10,350,bull_flag,MATW,8,20.3,19.89,20.71,21.12,20.27,breakeven,1.52,0.43,1.0,,1,"Bull flag: 3.1% pole, 1.1% flag on light vol, broke 20.11 | news: [Benzinga] Truist Securities Adjusts Price Target on Matthew"
 2026-12-10,550,bull_flag,MATW,13,20.3,19.89,20.71,21.12,20.27,breakeven,2.25,0.41,1.0,,1,"Bull flag: 3.1% pole, 1.1% flag on light vol, broke 20.11 | news: [Benzinga] Truist Securities Adjusts Price Target on Matthew"
+2026-12-11,200,vwap_pullback,ALMS,40,3.54,3.49,3.59,3.64,3.64,target,3.0,1.5,1.0,,1,"VWAP pullback: +7.0%, dipped to VWAP 3.51, reclaimed with green bar | news: [Google News] Alumis loses 14% amid strategic reorganization"
+2026-12-11,400,orb5,SKIL,49,1.98,1.9,2.06,2.14,1.95,breakeven,1.17,0.29,1.0,,1,"5-min ORB: green first 5 min, closed above range high 1.95 | news: [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY"
+2026-12-11,1000,orb5,SKIL,124,1.98,1.9,2.06,2.14,1.95,breakeven,3.1,0.31,1.0,,1,"5-min ORB: green first 5 min, closed above range high 1.95 | news: [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY"
