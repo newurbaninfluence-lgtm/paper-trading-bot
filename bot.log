@@ -6691,3 +6691,62 @@
 12-11 09:31:33 scan keep GFI +4.4% rvol 3.9 | [Google News] Gold Fields: The Acquisition Overhang Is Gone, But The Upside Rema
 12-11 09:31:33 scan keep XPEV +4.2% rvol 2.1 | [Google News] XPEV Stock Climbs As Paris G9L Launch Fuels Global Ambitions - Tim
 12-11 09:31:35 new day universe=['SKIL', 'CORT', 'CAL', 'BGX', 'LAB', 'GFI', 'XPEV']
+12-11 09:40:03 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:watching
+12-11 09:43:02 [$400/orb5] SIGNAL SKIL: 5-min ORB: green first 5 min, closed above range high 1.95; stop 1.9; size 100%
+12-11 09:43:04 [$400] ALPACA paper bracket x2 sent: 47 SKIL limit 1.99 (ids 2)
+12-11 09:43:02 [$1000/orb5] SIGNAL SKIL: 5-min ORB: green first 5 min, closed above range high 1.95; stop 1.9; size 100%
+12-11 09:43:04 [$1000] ALPACA paper bracket x2 sent: 117 SKIL limit 1.99 (ids 2)
+12-11 09:44:02 [$400] BUY 49 SKIL @ 1.98 stop 1.90 half@2.06 tgt 2.14 | orb5 | 5-min ORB: green first 5 min, closed above range high 1.95 | news: [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY
+12-11 09:44:02 [$1000] BUY 124 SKIL @ 1.98 stop 1.90 half@2.06 tgt 2.14 | orb5 | 5-min ORB: green first 5 min, closed above range high 1.95 | news: [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY
+12-11 09:45:03 scan keep SFIX +41.1% rvol 45.7 | [Benzinga] Stitch Fix Reports Fiscal Q1 2027 Financial Results +8-K
+12-11 09:45:03 scan keep MEI +18.5% rvol 24.4 | [Newswire] Robbins LLP Reminds YRD Investors of the December 28, 2026 - GlobeNew
+12-11 09:45:03 scan keep CABO +18.4% rvol 7.3 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-11 09:45:03 scan keep SKIL +17.1% rvol 7.8 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-11 09:45:03 scan keep CAL +9.9% rvol 4.7 | [Newswire] Master in Management (MIM) Programme - INSEAD
+12-11 09:45:03 scan keep VLRS +9.8% rvol 4.5 | [Benzinga] Volaris Reports Third Quarter 2026 Financial Results
+12-11 09:45:03 scan keep CORT +9.5% rvol 6.5 | [Benzinga] Corcept Therapeutics Announces Results From Part A Of Its Phase 2 BEL
+12-11 09:45:04 scan keep ALMS +9.4% rvol 3.5 | [Google News] Alumis loses 14% amid strategic reorganization and NDA submission 
+12-11 09:45:05 scan keep QFIN +9.3% rvol 2.9 | [Google News] Qfin (NASDAQ:QFIN) Shares Climb 3.5% - Here's Why - MarketBeat
+12-11 09:45:05 scan keep LI +8.7% rvol 7.6 | [Benzinga] Li Auto Inc. Announces Unaudited Third Quarter 2026 Financial Results
+12-11 09:45:06 scan drop FNKO +8.5% rvol 3.0: no news 24h
+12-11 09:45:07 scan keep MOLN +8.1% rvol 186.1 | [Google News] Molecular Partners (MOLN) Stock Chart & Technical Analysis - Stock
+12-11 09:45:07 scan drop STG +8.0% rvol 2.5: no news 24h
+12-11 09:45:07 scan keep ALK +7.8% rvol 3.0 | [Newswire] Actinium Pharmaceuticals Announces Acceptance of ATNM-400 Abstract fo
+12-11 09:45:07 scan keep JBLU +7.5% rvol 2.2 | [Benzinga] JetBlue Airways Reports Wider Third-Quarter Loss +8-K
+12-11 09:45:07 scan keep NIO +7.2% rvol 6.2 | [Benzinga] NIO Inc. Schedules Third Quarter 2026 Earnings Release
+12-11 09:45:07 scan keep LAB +7.2% rvol 66.4 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-11 09:45:07 scan keep BGX +7.0% rvol 8.1 | [Newswire] Blackstone Credit & Insurance Announces Proposal to Add 2027 Term to 
+12-11 09:45:07 scan keep PONY +6.9% rvol 2.5 | [Benzinga] Pony.ai Reports Third Quarter 2026 Financial Results
+12-11 09:45:08 scan keep BIDU +6.9% rvol 6.7 | [Google News] Baidu (BIDU) Stock May Be Reasonable Despite Its First Cash Divide
+12-11 09:47:06 [$400] ALPACA entry not filled within 4 min: canceled unfilled part
+12-11 09:47:07 [$1000] ALPACA entry not filled within 4 min: canceled unfilled part
+12-11 09:50:05 status 200:watching 250:watching 350:watching 400:pos SKIL 550:watching 1000:pos SKIL
+12-11 09:51:02 [$250/orb15] SIGNAL VLRS: 15-min ORB: closed above 15-min high 8.56, above VWAP; stop 8.3; size 100%
+12-11 09:51:05 [$250] ALPACA paper bracket x2 sent: 8 VLRS limit 8.59 (ids 2)
+12-11 09:52:02 [$250] BUY 10 VLRS @ 8.54 stop 8.30 half@8.78 tgt 9.02 | orb15 | 15-min ORB: closed above 15-min high 8.56, above VWAP | news: [Benzinga] Volaris Reports Third Quarter 2026 Financial Resu
+12-11 09:56:02 [$400] HALF OFF 24 SKIL @ 2.06 (+1R), stop to breakeven
+12-11 09:56:02 [$1000] HALF OFF 62 SKIL @ 2.06 (+1R), stop to breakeven
+12-11 10:00:02 scan keep SFIX +38.8% rvol 41.9 | [Benzinga] Stitch Fix Reports Fiscal Q1 2027 Financial Results +8-K
+12-11 10:00:02 scan keep SKIL +20.8% rvol 13.3 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-11 10:00:02 scan keep CABO +18.2% rvol 7.4 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-11 10:00:02 scan keep MEI +17.8% rvol 28.4 | [Newswire] Robbins LLP Reminds YRD Investors of the December 28, 2026 - GlobeNew
+12-11 10:00:02 scan keep VLRS +10.6% rvol 5.4 | [Benzinga] Volaris Reports Third Quarter 2026 Financial Results
+12-11 10:00:02 scan drop FNKO +9.6% rvol 2.9: no news 24h
+12-11 10:00:02 scan keep QFIN +9.1% rvol 3.5 | [Google News] Qfin (NASDAQ:QFIN) Shares Climb 3.5% - Here's Why - MarketBeat
+12-11 10:00:02 scan keep CAL +8.5% rvol 5.0 | [Newswire] Master in Management (MIM) Programme - INSEAD
+12-11 10:00:03 scan drop OXM: negative news ([Newswire] MetaVia Announces $5 Million Private Placement Priced At-Th)
+12-11 10:00:03 scan keep XRN +8.1% rvol 2.6 | [Benzinga] Chiron Real Estate Provides Update on Outpatient Medical Portfolio an
+12-11 10:00:03 scan keep LI +8.0% rvol 5.9 | [Benzinga] Li Auto Inc. Announces Unaudited Third Quarter 2026 Financial Results
+12-11 10:00:03 scan keep CORT +7.8% rvol 4.9 | [Benzinga] Corcept Therapeutics Announces Results From Part A Of Its Phase 2 BEL
+12-11 10:00:03 scan keep ALK +7.8% rvol 2.9 | [Newswire] Actinium Pharmaceuticals Announces Acceptance of ATNM-400 Abstract fo
+12-11 10:00:03 scan keep PONY +7.6% rvol 2.5 | [Benzinga] Pony.ai Reports Third Quarter 2026 Financial Results
+12-11 10:00:03 scan keep BGX +7.5% rvol 8.4 | [Newswire] Blackstone Credit & Insurance Announces Proposal to Add 2027 Term to 
+12-11 10:00:03 scan keep LAB +7.2% rvol 43.1 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-11 10:00:04 scan keep AAL +7.0% rvol 2.5 | [Google News] Is American Airlines Stock A Buy As Fuel Bites? - Trefis
+12-11 10:00:04 scan keep ALMS +7.0% rvol 3.5 | [Google News] Alumis loses 14% amid strategic reorganization and NDA submission 
+12-11 10:00:05 scan keep RYAAY +6.8% rvol 2.1 | [Benzinga] Ryanair implements route cuts in Greece
+12-11 10:00:05 scan keep AERO +6.5% rvol 2.4 | [Newswire] HSG Promotes Brian Goldman to Partner - Business Wire
+12-11 10:00:02 [$200/vwap_pullback] SIGNAL ALMS: VWAP pullback: +7.0%, dipped to VWAP 3.51, reclaimed with green bar; stop 3.49; size 100%
+12-11 10:00:13 [$200] ALPACA paper bracket x2 sent: 33 ALMS limit 3.55 (ids 2)
+12-11 10:00:13 status 200:pending 250:pos VLRS 350:watching 400:pos SKIL 550:watching 1000:pos SKIL
+12-11 10:01:02 [$200] BUY 40 ALMS @ 3.54 stop 3.49 half@3.59 tgt 3.64 | vwap_pullback | VWAP pullback: +7.0%, dipped to VWAP 3.51, reclaimed with green bar | news: [Google News] Alumis loses 14% amid strategic reorganization
