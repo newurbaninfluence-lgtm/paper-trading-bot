@@ -6830,3 +6830,14 @@
 12-11 15:10:05 status 200:done 250:pos VLRS 350:done 400:done 550:done 1000:done
 12-11 15:20:04 status 200:done 250:pos VLRS 350:done 400:done 550:done 1000:done
 12-11 15:30:04 status 200:done 250:pos VLRS 350:done 400:done 550:done 1000:done
+12-11 15:40:04 status 200:done 250:pos VLRS 350:done 400:done 550:done 1000:done
+12-11 15:50:04 status 200:done 250:pos VLRS 350:done 400:done 550:done 1000:done
+12-11 15:55:02 [$250] EXIT 10 VLRS @ 8.52 (time) total P&L $-0.2
+12-11 15:55:18 alpaca DELETE /orders/aa517e32-fa4e-43e6-bbb3-3e8691dc1e82 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-11 15:55:19 alpaca DELETE /orders/98b3ab17-1ee9-443d-b8e7-fbce75ad3554 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-11 15:55:20 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"11","held_for_orders":"11","message":"insufficient qty available for order (requested: 8, available: 0)","related_orders":["e6a97b5e-7181-4f6a-aa21-4e2'
+12-11 15:55:22 [$250] ALPACA result VLRS: sim $-0.2 vs alpaca $None (partially open)
+12-11 16:02:08 fill test: 42 fills, avg buy vs next-bar open +0.283%, vs simulator -0.123%
+12-11 16:02:14 labeled 40 signals with outcomes
+12-11 16:02:18 daily report written
+12-11 16:02:18 bot session end

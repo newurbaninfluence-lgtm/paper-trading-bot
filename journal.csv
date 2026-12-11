@@ -233,3 +233,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-11,1000,orb5,SKIL,124,1.98,1.9,2.06,2.14,1.95,breakeven,3.1,0.31,1.0,,1,"5-min ORB: green first 5 min, closed above range high 1.95 | news: [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY"
 2026-12-11,350,bull_flag,ALMS,50,3.67,3.6,3.74,3.81,3.81,target,5.25,1.5,1.0,,1,"Bull flag: 4.6% pole, 1.1% flag on light vol, broke 3.65 | news: [Google News] Alumis loses 14% amid strategic reorganization"
 2026-12-11,550,bull_flag,ALMS,78,3.67,3.6,3.74,3.81,3.81,target,8.19,1.49,1.0,,1,"Bull flag: 4.6% pole, 1.1% flag on light vol, broke 3.65 | news: [Google News] Alumis loses 14% amid strategic reorganization"
+2026-12-11,250,orb15,VLRS,10,8.54,8.3,8.78,9.02,8.52,time,-0.2,-0.08,1.0,,1,"15-min ORB: closed above 15-min high 8.56, above VWAP | news: [Benzinga] Volaris Reports Third Quarter 2026 Financial Resu"
