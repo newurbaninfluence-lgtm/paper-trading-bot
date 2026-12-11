@@ -6801,3 +6801,6 @@
 12-11 11:30:02 [$550] EXIT 39 ALMS @ 3.81 (target) total P&L $8.19
 12-11 11:30:13 [$550] ALPACA result ALMS: sim $8.19 vs alpaca $None (partially open)
 12-11 11:30:13 status 200:done 250:pos VLRS 350:done 400:done 550:done 1000:done
+12-11 11:40:05 status 200:done 250:pos VLRS 350:done 400:done 550:done 1000:done
+12-11 11:50:06 status 200:done 250:pos VLRS 350:done 400:done 550:done 1000:done
+12-11 12:00:06 status 200:done 250:pos VLRS 350:done 400:done 550:done 1000:done
