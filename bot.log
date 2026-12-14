@@ -6955,3 +6955,27 @@
 12-14 10:02:11 [$200] ALPACA result LAES: sim $-2.25 vs alpaca $-0.52 (closed)
 12-14 10:02:02 [$350/bull_flag] SIGNAL CSIQ: Bull flag: 7.2% pole, 1.5% flag on light vol, broke 4.11; stop 4.04; size 100%
 12-14 10:02:11 [$350] ALPACA paper bracket x2 sent: 29 CSIQ limit 4.16 (ids 2)
+12-14 10:03:02 [$350] BUY 29 CSIQ @ 4.16 stop 4.04 half@4.28 tgt 4.4 | bull_flag | Bull flag: 7.2% pole, 1.5% flag on light vol, broke 4.11 | news: [Google News] CSIQ Nov 2026 14.000 call (CSIQ261120C00014000
+12-14 10:10:07 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
+12-14 10:15:03 scan keep VATE +17.5% rvol 11.0 | [Google News] INNOVATE (VATE) Stock Chart & Technical Analysis - StockTitan
+12-14 10:15:03 scan keep TMCI +17.5% rvol 2.5 | [Google News] Treace Medical Concepts, Inc.(NasdaqGS: TMCI) added to Russell 250
+12-14 10:15:03 scan keep LAES +16.9% rvol 12.7 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-14 10:15:03 scan keep IQMX +16.7% rvol 34.2 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-14 10:15:03 scan keep PRM +14.8% rvol 8.9 | [Benzinga] Perimeter Group Set to Join S&P SmallCap 600
+12-14 10:15:03 scan keep CSIQ +14.6% rvol 2.3 | [Google News] CSIQ Nov 2026 14.000 call (CSIQ261120C00014000) interactive stock 
+12-14 10:15:03 scan keep KODK +13.2% rvol 21.6 | [Google News] Kodak (KODK) Stock Jumps 14.0% in Premarket Trading Today - GuruFo
+12-14 10:15:03 scan keep MXCT +12.1% rvol 2.2 | [Benzinga] MaxCyte Reports Preliminary Q3 Core Revenue Of ~$8.1M, Up 26% YoY; Ra
+12-14 10:15:03 scan keep ANVS +11.5% rvol 3.2 | [SEC] 8-K filed 2026-10-30
+12-14 10:15:03 scan keep XE +10.3% rvol 3.0 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-14 10:15:03 scan keep MEI +9.9% rvol 4.6 | [Newswire] Robbins LLP Reminds YRD Investors of the December 28, 2026 - GlobeNew
+12-14 10:15:03 scan keep SKYD +9.3% rvol 2.2 | [Google News] Why Did A Skydance (SKYD) Director Buy $11.0m Of Shares? - Simply 
+12-14 10:15:03 scan keep LNC +9.1% rvol 4.2 | [Benzinga] Lincoln National Corporation Appoints Max Broden as Chief Financial O
+12-14 10:15:03 scan keep BHF +8.6% rvol 4.9 | [Benzinga] Brighthouse Financial Announces CFO Transition and Reinitiation of Sa
+12-14 10:15:03 scan drop ONL: negative news ([Newswire] Simplilearn and Columbia Engineering Executive Education In)
+12-14 10:15:04 scan drop ILPT +8.1% rvol 3.3: no news 24h
+12-14 10:15:04 scan keep ADTN +8.1% rvol 2.3 | [Benzinga] Telia Estonia Trials Adtran 50G PON Technology
+12-14 10:15:05 scan keep LEE +8.0% rvol 2.7 | [Newswire] Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.
+12-14 10:15:05 scan keep SNDK +8.0% rvol 3.1 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+12-14 10:15:05 scan keep BHFAN +6.9% rvol 14.8 | [Google News] Brighthouse: Looking At Double Digit Preferred Yields As Aquarian 
+12-14 10:20:08 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
+12-14 10:30:08 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
