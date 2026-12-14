@@ -6984,3 +6984,10 @@
 12-14 10:40:09 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
 12-14 10:50:07 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
 12-14 11:00:07 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
+12-14 11:09:02 [$350] EXIT 15 CSIQ @ 4.14 (breakeven) total P&L $1.38
+12-14 11:09:10 [$350] ALPACA result CSIQ: sim $1.38 vs alpaca $2.27 (closed)
+12-14 11:10:07 status 200:done 250:done 350:done 400:done 550:pos LNC 1000:done
+12-14 11:20:07 status 200:done 250:done 350:done 400:done 550:pos LNC 1000:done
+12-14 11:30:02 [$550] EXIT 9 LNC @ 36.63 (stop) total P&L $-5.58
+12-14 11:30:11 [$550] ALPACA result LNC: sim $-5.58 vs alpaca $None (no fill)
+12-14 11:30:11 status 200:done 250:done 350:done 400:done 550:done 1000:done
