@@ -6979,3 +6979,8 @@
 12-14 10:15:05 scan keep BHFAN +6.9% rvol 14.8 | [Google News] Brighthouse: Looking At Double Digit Preferred Yields As Aquarian 
 12-14 10:20:08 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
 12-14 10:30:08 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
+12-14 10:36:02 [$350] HALF OFF 14 CSIQ @ 4.28 (+1R), stop to breakeven
+12-14 10:36:08 [$350] ALPACA runner stop moved to 4.16
+12-14 10:40:09 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
+12-14 10:50:07 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
+12-14 11:00:07 status 200:done 250:done 350:pos CSIQ 400:done 550:pos LNC 1000:done
