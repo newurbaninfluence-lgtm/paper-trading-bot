@@ -6886,3 +6886,72 @@
 12-14 09:31:34 scan keep PFSI +4.6% rvol 2.9 | [Google News] The CFPB Just Cut $2.3 Billion in Mortgage Servicing Costs. PennyM
 12-14 09:31:34 scan keep MNSO +4.2% rvol 2.2 | [Benzinga] MINISO Group Announces Unaudited Financial Results for the Third Quar
 12-14 09:31:37 new day universe=['IQMX', 'LAES', 'LAB', 'SLDP', 'SPWH', 'SKIL', 'LNC', 'PFSI', 'MNSO']
+12-14 09:37:02 [$400/orb5] SIGNAL LAES: 5-min ORB: green first 5 min, closed above range high 3.92; stop 3.83; size 100%
+12-14 09:37:04 [$400] ALPACA paper bracket x2 sent: 27 LAES limit 3.98 (ids 2)
+12-14 09:37:02 [$1000/orb5] SIGNAL LAES: 5-min ORB: green first 5 min, closed above range high 3.92; stop 3.83; size 100%
+12-14 09:37:05 [$1000] ALPACA paper bracket x2 sent: 67 LAES limit 3.98 (ids 2)
+12-14 09:38:02 [$400] BUY 28 LAES @ 3.97 stop 3.83 half@4.11 tgt 4.25 | orb5 | 5-min ORB: green first 5 min, closed above range high 3.92 | news: [Benzinga] Susquehanna Securities Files Amended Schedule 13G
+12-14 09:38:02 [$1000] BUY 71 LAES @ 3.97 stop 3.83 half@4.11 tgt 4.25 | orb5 | 5-min ORB: green first 5 min, closed above range high 3.92 | news: [Benzinga] Susquehanna Securities Files Amended Schedule 13G
+12-14 09:40:06 status 200:watching 250:watching 350:watching 400:pos LAES 550:watching 1000:pos LAES
+12-14 09:41:02 [$400] EXIT 28 LAES @ 3.81 (stop) total P&L $-4.48
+12-14 09:41:06 [$400] ALPACA result LAES: sim $-4.48 vs alpaca $-3.27 (closed)
+12-14 09:41:02 [$1000] EXIT 71 LAES @ 3.81 (stop) total P&L $-11.36
+12-14 09:41:09 [$1000] ALPACA result LAES: sim $-11.36 vs alpaca $-7.04 (closed)
+12-14 09:45:02 scan keep IQMX +19.2% rvol 46.6 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-14 09:45:02 scan keep LAES +15.4% rvol 15.2 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-14 09:45:03 scan keep PRM +13.0% rvol 7.3 | [Benzinga] Perimeter Group Set to Join S&P SmallCap 600
+12-14 09:45:03 scan keep GOTU +12.0% rvol 4.4 | [Benzinga] Gaotu Techedu Provides Profit Guidance for the Fourth Quarter of 2026
+12-14 09:45:03 scan keep XE +10.6% rvol 3.5 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-14 09:45:03 scan drop SILC +9.9% rvol 5.2: no news 24h
+12-14 09:45:04 scan keep TMCI +9.9% rvol 2.3 | [Google News] Treace Medical Concepts, Inc.(NasdaqGS: TMCI) added to Russell 250
+12-14 09:45:04 scan keep CSIQ +9.4% rvol 2.3 | [Google News] CSIQ Nov 2026 14.000 call (CSIQ261120C00014000) interactive stock 
+12-14 09:45:04 scan keep MEI +9.1% rvol 4.2 | [Newswire] Robbins LLP Reminds YRD Investors of the December 28, 2026 - GlobeNew
+12-14 09:45:04 scan keep CHPT +8.7% rvol 3.0 | [Newswire] CRIF Launches Ahmedabad Chapter of 'Credit Goes to HER' to Advance Wo
+12-14 09:45:04 scan keep CRWV +8.5% rvol 3.0 | [Benzinga] Nvidia To $200? Here Are 10 Top Analyst Forecasts For Wednesday +8-K
+12-14 09:45:04 scan keep LNC +8.5% rvol 6.1 | [Benzinga] Lincoln National Corporation Appoints Max Broden as Chief Financial O
+12-14 09:45:04 scan keep TE +8.2% rvol 2.2 | [Benzinga] Reju Expands Textile Recycling Network with A. Sampaio Partnership
+12-14 09:45:05 scan keep KODK +8.1% rvol 20.8 | [Google News] Kodak (KODK) Stock Jumps 14.0% in Premarket Trading Today - GuruFo
+12-14 09:45:05 scan keep BHF +7.8% rvol 7.4 | [Benzinga] Brighthouse Financial Announces CFO Transition and Reinitiation of Sa
+12-14 09:45:05 scan keep SNDK +7.8% rvol 3.8 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+12-14 09:45:06 scan keep SKYD +7.7% rvol 2.1 | [Google News] Why Did A Skydance (SKYD) Director Buy $11.0m Of Shares? - Simply 
+12-14 09:45:07 scan keep STDN +7.4% rvol 2.9 | [Google News] STDN Jan 2027 7.500 put (STDN270115P00007500) Interactive Stock Ch
+12-14 09:45:07 scan keep DHX +7.3% rvol 3.3 | [Google News] DHI Group, Inc.(NYSE: DHX) added to Russell Small Cap Comp Value B
+12-14 09:45:08 scan keep IMMR +7.3% rvol 11.0 | [Newswire] Immersion Corporation Reports Second Quarter of Fiscal 2027 Results -
+12-14 09:45:02 [$550/pm_high_break] SIGNAL LNC: Premarket-high break: closed above PM high 37.00, above VWAP; stop 36.69; size 100%
+12-14 09:45:16 [$550] ALPACA paper bracket x2 sent: 11 LNC limit 37.16 (ids 2)
+12-14 09:46:02 [$250/orb15] SIGNAL CHPT: 15-min ORB: closed above 15-min high 9.10, above VWAP; stop 8.8; size 100%
+12-14 09:46:08 [$250] ALPACA paper bracket x2 sent: 7 CHPT limit 9.13 (ids 2)
+12-14 09:46:02 [$550] BUY 9 LNC @ 37.25 stop 36.69 half@37.81 tgt 38.37 | pm_high_break | Premarket-high break: closed above PM high 37.00, above VWAP | news: [Benzinga] Lincoln National Corporation Appoints Max Broden 
+12-14 09:47:02 [$250] BUY 7 CHPT @ 9.12 stop 8.80 half@9.44 tgt 9.76 | orb15 | 15-min ORB: closed above 15-min high 9.10, above VWAP | news: [Newswire] CRIF Launches Ahmedabad Chapter of 'Credit Goes t
+12-14 09:50:07 [$550] ALPACA entry not filled within 4 min: canceled unfilled part
+12-14 09:50:07 status 200:watching 250:pos CHPT 350:watching 400:done 550:pos LNC 1000:done
+12-14 09:55:02 [$250] EXIT 7 CHPT @ 8.67 (stop) total P&L $-3.15
+12-14 09:55:09 [$250] ALPACA result CHPT: sim $-3.15 vs alpaca $-1.85 (closed)
+12-14 10:00:03 scan keep VATE +23.0% rvol 5.4 | [Google News] INNOVATE (VATE) Stock Chart & Technical Analysis - StockTitan
+12-14 10:00:03 scan keep TMCI +16.7% rvol 3.0 | [Google News] Treace Medical Concepts, Inc.(NasdaqGS: TMCI) added to Russell 250
+12-14 10:00:03 scan keep LAES +15.3% rvol 15.3 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-14 10:00:03 scan keep IQMX +13.7% rvol 41.1 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-14 10:00:03 scan keep PRM +13.0% rvol 8.5 | [Benzinga] Perimeter Group Set to Join S&P SmallCap 600
+12-14 10:00:03 scan keep CSIQ +13.0% rvol 2.6 | [Google News] CSIQ Nov 2026 14.000 call (CSIQ261120C00014000) interactive stock 
+12-14 10:00:03 scan keep MXCT +11.5% rvol 2.7 | [Benzinga] MaxCyte Reports Preliminary Q3 Core Revenue Of ~$8.1M, Up 26% YoY; Ra
+12-14 10:00:03 scan keep TE +10.5% rvol 2.5 | [Benzinga] Reju Expands Textile Recycling Network with A. Sampaio Partnership
+12-14 10:00:03 scan keep MEI +9.7% rvol 5.9 | [Newswire] Robbins LLP Reminds YRD Investors of the December 28, 2026 - GlobeNew
+12-14 10:00:03 scan keep DHX +9.1% rvol 3.1 | [Google News] DHI Group, Inc.(NYSE: DHX) added to Russell Small Cap Comp Value B
+12-14 10:00:03 scan keep XE +8.9% rvol 3.5 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-14 10:00:03 scan keep ANVS +8.5% rvol 2.3 | [SEC] 8-K filed 2026-10-30
+12-14 10:00:03 scan keep SKYD +8.2% rvol 2.3 | [Google News] Why Did A Skydance (SKYD) Director Buy $11.0m Of Shares? - Simply 
+12-14 10:00:04 scan drop DSGN +8.2% rvol 6.2: no news 24h
+12-14 10:00:04 scan keep LNC +8.1% rvol 5.4 | [Benzinga] Lincoln National Corporation Appoints Max Broden as Chief Financial O
+12-14 10:00:04 scan keep SNDK +7.9% rvol 3.6 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+12-14 10:00:04 scan keep NIO +7.9% rvol 5.8 | [Benzinga] NIO Inc. Schedules Third Quarter 2026 Earnings Release
+12-14 10:00:04 scan keep KODK +7.8% rvol 16.1 | [Google News] Kodak (KODK) Stock Jumps 14.0% in Premarket Trading Today - GuruFo
+12-14 10:00:04 scan keep BHF +7.7% rvol 5.8 | [Benzinga] Brighthouse Financial Announces CFO Transition and Reinitiation of Sa
+12-14 10:00:04 scan keep QVCG +7.5% rvol 2.2 | [Google News] After its August 6 Chapter 11 exit, QVC Group (QVCG) reports post-
+12-14 10:00:02 [$200/vwap_pullback] SIGNAL LAES: VWAP pullback: +16.2%, dipped to VWAP 3.88, reclaimed with green bar; stop 3.8; size 100%
+12-14 10:00:14 [$200] ALPACA paper bracket x2 sent: 13 LAES limit 3.95 (ids 2)
+12-14 10:00:14 status 200:pending 250:done 350:watching 400:done 550:pos LNC 1000:done
+12-14 10:01:02 [$200] BUY 15 LAES @ 3.93 stop 3.80 half@4.06 tgt 4.19 | vwap_pullback | VWAP pullback: +16.2%, dipped to VWAP 3.88, reclaimed with green bar | news: [Benzinga] Susquehanna Securities Files Amended Schedule 13G
+12-14 10:02:02 [$200] EXIT 15 LAES @ 3.78 (stop) total P&L $-2.25
+12-14 10:02:11 [$200] ALPACA result LAES: sim $-2.25 vs alpaca $-0.52 (closed)
+12-14 10:02:02 [$350/bull_flag] SIGNAL CSIQ: Bull flag: 7.2% pole, 1.5% flag on light vol, broke 4.11; stop 4.04; size 100%
+12-14 10:02:11 [$350] ALPACA paper bracket x2 sent: 29 CSIQ limit 4.16 (ids 2)
