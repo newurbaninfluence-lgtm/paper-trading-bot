@@ -6867,3 +6867,22 @@
 12-12 04:32:59 bot live start (max 5.9h)
 12-12 04:32:59 market closed today (holiday/weekend)
 12-12 04:32:59 bot session end
+12-14 08:38:21 alpaca paper mirror: ON
+12-14 08:38:21 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-14 08:38:21 resumed state from 2026-12-11
+12-14 08:38:21 bot live start (max 5.9h)
+12-14 09:31:31 market brief written: briefs/2026-12-14.md (25 Benzinga items)
+12-14 09:31:32 scan drop NXTC +209.3% rvol 22.3: no news 24h
+12-14 09:31:32 scan keep IQMX +21.9% rvol 19.4 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-14 09:31:32 scan keep LAES +12.0% rvol 5.2 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-14 09:31:32 scan drop NWCL +7.7% rvol 2.4: no news 24h
+12-14 09:31:32 scan keep LAB +7.2% rvol 65.8 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-14 09:31:32 scan keep SLDP +6.5% rvol 3.1 | [Benzinga] Solid Power Reports Third-Quarter 2026 Financial Results and Operatio
+12-14 09:31:32 scan keep SPWH +5.7% rvol 3.5 | [Google News] Sportsman's Warehouse Q3 2027 Earnings Results and Report - Market
+12-14 09:31:32 scan drop DPC +5.7% rvol 16.5: no news 24h
+12-14 09:31:32 scan keep SKIL +5.5% rvol 8.4 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-14 09:31:33 scan keep LNC +5.2% rvol 2.1 | [Benzinga] Lincoln National Corporation Appoints Max Broden as Chief Financial O
+12-14 09:31:33 scan drop AB: negative news ([Newswire] Conavi Medical Corp. Announces Pricing of Public Offering o)
+12-14 09:31:34 scan keep PFSI +4.6% rvol 2.9 | [Google News] The CFPB Just Cut $2.3 Billion in Mortgage Servicing Costs. PennyM
+12-14 09:31:34 scan keep MNSO +4.2% rvol 2.2 | [Benzinga] MINISO Group Announces Unaudited Financial Results for the Third Quar
+12-14 09:31:37 new day universe=['IQMX', 'LAES', 'LAB', 'SLDP', 'SPWH', 'SKIL', 'LNC', 'PFSI', 'MNSO']
