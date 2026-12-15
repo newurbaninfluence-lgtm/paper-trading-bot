@@ -7034,3 +7034,20 @@
 12-14 16:03:08 labeled 0 signals with outcomes
 12-14 16:03:13 daily report written
 12-14 16:03:13 bot session end
+12-15 05:16:35 alpaca paper mirror: ON
+12-15 05:16:35 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-15 05:16:35 resumed state from 2026-12-14
+12-15 05:16:35 bot live start (max 5.9h)
+12-15 09:31:14 market brief written: briefs/2026-12-15.md (25 Benzinga items)
+12-15 09:31:14 scan drop NXTC +209.3% rvol 22.8: no news 24h
+12-15 09:31:14 scan keep SPWH +103.6% rvol 246.0 | [Google News] Sportsman's Warehouse Q3 2027 Earnings Results and Report - Market
+12-15 09:31:15 scan keep SMHI +13.7% rvol 26.9 | [Benzinga] SEACOR Marine Holdings Inc. to be Acquired by Britoil Offshore Servic
+12-15 09:31:15 scan keep CABO +13.2% rvol 11.7 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-15 09:31:15 scan keep PLAY +11.7% rvol 5.0 | [Newswire] Parallel - Web Infrastructure for AI Agents - Parallel Web Systems
+12-15 09:31:15 scan keep LAB +7.2% rvol 54.0 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-15 09:31:15 scan keep SPCE +6.2% rvol 2.1 | [Benzinga] Virgin Galactic and Abu Dhabi Investment Office to Explore Spacefligh
+12-15 09:31:16 scan keep KYTX +5.8% rvol 5.1 | [Benzinga] Kyverna Therapeutics Announces FDA Acceptance and Priority Review of 
+12-15 09:31:16 scan keep LAES +5.3% rvol 7.4 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-15 09:31:16 scan keep HSAI +5.0% rvol 2.2 | [Newswire] Hesai Group to Report Third Quarter 2026 Financial Results on Tuesday
+12-15 09:31:16 scan keep KODK +4.9% rvol 17.8 | [Google News] Kodak (KODK) Stock Jumps 14.0% in Premarket Trading Today - GuruFo
+12-15 09:31:18 new day universe=['SPWH', 'SMHI', 'CABO', 'PLAY', 'LAB', 'SPCE', 'KYTX', 'LAES', 'HSAI', 'KODK']
