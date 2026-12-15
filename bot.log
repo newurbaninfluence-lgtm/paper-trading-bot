@@ -7152,3 +7152,10 @@
 12-15 11:00:05 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
 12-15 11:10:05 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
 12-15 11:11:02 bot session end
+12-15 11:11:23 alpaca paper mirror: ON
+12-15 11:11:23 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-15 11:11:23 resumed state from 2026-12-15
+12-15 11:11:23 bot live start (max 5.9h)
+12-15 11:20:06 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
+12-15 11:30:06 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
+12-15 11:40:05 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
