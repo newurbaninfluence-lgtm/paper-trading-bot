@@ -7186,3 +7186,7 @@
 12-15 15:16:08 [$200] ALPACA result SMHI: sim $0.48 vs alpaca $None (partially open)
 12-15 15:16:02 [$550] EXIT 30 SMHI @ 9.25 (breakeven) total P&L $1.43
 12-15 15:16:11 [$550] ALPACA result SMHI: sim $1.43 vs alpaca $None (partially open)
+12-15 15:20:06 status 200:done 250:done 350:done 400:pos HSAI 550:done 1000:pos HSAI
+12-15 15:30:05 status 200:done 250:done 350:done 400:pos HSAI 550:done 1000:pos HSAI
+12-15 15:40:06 status 200:done 250:done 350:done 400:pos HSAI 550:done 1000:pos HSAI
+12-15 15:50:06 status 200:done 250:done 350:done 400:pos HSAI 550:done 1000:pos HSAI
