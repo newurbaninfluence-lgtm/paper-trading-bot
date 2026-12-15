@@ -7143,3 +7143,10 @@
 12-15 10:15:06 scan drop GME: negative news ([Google News] GameStop: Bitcoin Is Gone And Dilution Is Starting Again)
 12-15 10:20:06 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
 12-15 10:30:04 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
+12-15 10:40:05 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
+12-15 10:42:02 [$400] HALF OFF 4 HSAI @ 14.98 (+1R), stop to breakeven
+12-15 10:42:05 [$400] ALPACA runner stop moved to 14.63
+12-15 10:42:02 [$1000] HALF OFF 12 HSAI @ 14.98 (+1R), stop to breakeven
+12-15 10:42:05 [$1000] ALPACA runner stop moved to 14.63
+12-15 10:50:04 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
+12-15 11:00:05 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
