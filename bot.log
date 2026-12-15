@@ -7113,3 +7113,33 @@
 12-15 10:01:06 [$200] ALPACA runner stop moved to 9.28
 12-15 10:01:02 [$550] HALF OFF 29 SMHI @ 9.34 (+1R), stop to breakeven
 12-15 10:01:06 [$550] ALPACA runner stop moved to 9.28
+12-15 10:03:02 [$250] HALF OFF 13 SMHI @ 9.36 (+1R), stop to breakeven
+12-15 10:03:05 [$250] ALPACA runner stop moved to 9.31
+12-15 10:03:02 [$350/bull_flag] SIGNAL RLAY: Bull flag: 4.0% pole, 1.4% flag on light vol, broke 22.74; stop 22.42; size 100%
+12-15 10:03:05 [$350] ALPACA paper bracket x2 sent: 9 RLAY limit 22.79 (ids 2)
+12-15 10:04:02 [$350] BUY 9 RLAY @ 22.8 stop 22.42 half@23.18 tgt 23.56 | bull_flag | Bull flag: 4.0% pole, 1.4% flag on light vol, broke 22.74 | news: [Benzinga] Relay Therapeutics Announces Updated Interim Clin
+12-15 10:10:05 status 200:pos SMHI 250:pos SMHI 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
+12-15 10:12:02 [$250] EXIT 13 SMHI @ 9.26 (breakeven) total P&L $0.26
+12-15 10:12:08 [$250] ALPACA result SMHI: sim $0.26 vs alpaca $None (partially open)
+12-15 10:15:02 scan drop NXTC +209.3% rvol 9.9: no news 24h
+12-15 10:15:02 scan keep SPWH +91.7% rvol 240.2 | [Google News] Sportsman's Warehouse Q3 2027 Earnings Results and Report - Market
+12-15 10:15:02 scan drop KYNB +46.0% rvol 74.1: no news 24h
+12-15 10:15:02 scan keep RLAY +16.3% rvol 7.4 | [Benzinga] Relay Therapeutics Announces Updated Interim Clinical Data for Zovega
+12-15 10:15:02 scan keep CNF +14.6% rvol 18.5 | [Newswire] Hyperscale Data Centers Market - Global Opportunity - GlobeNewswire
+12-15 10:15:02 scan keep SMHI +14.5% rvol 36.6 | [Benzinga] SEACOR Marine Holdings Inc. to be Acquired by Britoil Offshore Servic
+12-15 10:15:02 scan keep BYND +13.0% rvol 3.9 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-15 10:15:03 scan keep UP +13.0% rvol 3.3 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-15 10:15:03 scan keep XXI +8.6% rvol 2.5 | [Newswire] Terra Quantum advances $3.5 billion transaction and accelerates comme
+12-15 10:15:03 scan keep ABVX +8.2% rvol 3.6 | [Benzinga] Abivax Reports Q3 2026 Financial Results and Business Update
+12-15 10:15:03 scan keep HSAI +7.4% rvol 4.8 | [Newswire] Hesai Group to Report Third Quarter 2026 Financial Results on Tuesday
+12-15 10:15:03 scan keep LAB +7.2% rvol 23.4 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-15 10:15:04 scan keep LFT +7.1% rvol 4.3 | [Google News] Lument Finance Trust (LFT) director Keenan bought 1,760 preferred 
+12-15 10:15:05 scan drop METCB +7.0% rvol 5.4: no news 24h
+12-15 10:15:05 scan keep RAIL +6.7% rvol 5.5 | [Benzinga] Railtown AI Launches AI Partner Marketplace +8-K
+12-15 10:15:06 scan drop SDHC +6.5% rvol 2.2: no news 24h
+12-15 10:15:06 scan keep LAES +6.4% rvol 13.1 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-15 10:15:06 scan keep SYM +5.0% rvol 3.9 | [Google News] SYM Nov 2026 41.500 call (SYM261127C00041500) interactive stock ch
+12-15 10:15:06 scan keep CMTG +4.6% rvol 2.9 | [Google News] Claros Mortgage Trust Inc (CMTG) (Q3 2026) Earnings Call Highlight
+12-15 10:15:06 scan drop GME: negative news ([Google News] GameStop: Bitcoin Is Gone And Dilution Is Starting Again)
+12-15 10:20:06 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI
+12-15 10:30:04 status 200:pos SMHI 250:done 350:pos RLAY 400:pos HSAI 550:pos SMHI 1000:pos HSAI

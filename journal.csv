@@ -240,3 +240,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-14,200,vwap_pullback,LAES,15,3.93,3.8,4.06,4.19,3.78,stop,-2.25,-1.12,1.0,,1,"VWAP pullback: +16.2%, dipped to VWAP 3.88, reclaimed with green bar | news: [Benzinga] Susquehanna Securities Files Amended Schedule 13G"
 2026-12-14,350,bull_flag,CSIQ,29,4.16,4.04,4.28,4.4,4.14,breakeven,1.38,0.39,1.0,,1,"Bull flag: 7.2% pole, 1.5% flag on light vol, broke 4.11 | news: [Google News] CSIQ Nov 2026 14.000 call (CSIQ261120C00014000"
 2026-12-14,550,pm_high_break,LNC,9,37.25,36.69,37.81,38.37,36.63,stop,-5.58,-1.01,1.0,,1,"Premarket-high break: closed above PM high 37.00, above VWAP | news: [Benzinga] Lincoln National Corporation Appoints Max Broden "
+2026-12-15,250,orb15,SMHI,26,9.3,9.24,9.36,9.42,9.26,breakeven,0.26,0.1,1.0,,1,"15-min ORB: closed above 15-min high 9.28, above VWAP | news: [Benzinga] SEACOR Marine Holdings Inc. to be Acquired by Bri"
