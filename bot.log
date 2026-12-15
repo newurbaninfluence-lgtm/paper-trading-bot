@@ -7190,3 +7190,17 @@
 12-15 15:30:05 status 200:done 250:done 350:done 400:pos HSAI 550:done 1000:pos HSAI
 12-15 15:40:06 status 200:done 250:done 350:done 400:pos HSAI 550:done 1000:pos HSAI
 12-15 15:50:06 status 200:done 250:done 350:done 400:pos HSAI 550:done 1000:pos HSAI
+12-15 15:55:02 [$400] EXIT 5 HSAI @ 14.75 (time) total P&L $2.54
+12-15 15:55:31 alpaca DELETE /orders/f67f6c12-a3e5-42e8-879a-e7ce97de21b7 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-15 15:55:32 alpaca DELETE /orders/f1dd8537-c0d5-4563-b576-10771b5a6f3e -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-15 15:55:33 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"31","held_for_orders":"31","message":"insufficient qty available for order (requested: 8, available: 0)","related_orders":["fd05ed70-4bc7-44b6-801a-db3'
+12-15 15:55:35 [$400] ALPACA result HSAI: sim $2.54 vs alpaca $None (partially open)
+12-15 15:55:02 [$1000] EXIT 12 HSAI @ 14.75 (time) total P&L $7.08
+12-15 15:55:36 alpaca DELETE /orders/17a84098-5120-49e5-ade4-7eb480f59d20 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-15 15:55:37 alpaca DELETE /orders/8c7203db-bb14-446a-ab86-2b5c72826519 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-15 15:55:38 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"31","held_for_orders":"31","message":"insufficient qty available for order (requested: 21, available: 0)","related_orders":["8b7e2cdf-9385-46fb-b3ce-0d'
+12-15 15:55:41 [$1000] ALPACA result HSAI: sim $7.08 vs alpaca $None (partially open)
+12-15 16:02:20 fill test: 39 fills, avg buy vs next-bar open +0.510%, vs simulator +0.137%
+12-15 16:02:32 labeled 38 signals with outcomes
+12-15 16:02:35 daily report written
+12-15 16:02:35 bot session end

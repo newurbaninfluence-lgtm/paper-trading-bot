@@ -244,3 +244,5 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-15,350,bull_flag,RLAY,9,22.8,22.42,23.18,23.56,22.39,stop,-3.69,-1.05,1.0,,1,"Bull flag: 4.0% pole, 1.4% flag on light vol, broke 22.74 | news: [Benzinga] Relay Therapeutics Announces Updated Interim Clin"
 2026-12-15,200,pm_high_break,SMHI,21,9.27,9.2,9.34,9.41,9.25,breakeven,0.48,0.24,1.0,,1,"Premarket-high break: closed above PM high 9.24, above VWAP | news: [Benzinga] SEACOR Marine Holdings Inc. to be Acquired by Bri"
 2026-12-15,550,pm_high_break,SMHI,59,9.27,9.2,9.34,9.41,9.25,breakeven,1.43,0.26,1.0,,1,"Premarket-high break: closed above PM high 9.24, above VWAP | news: [Benzinga] SEACOR Marine Holdings Inc. to be Acquired by Bri"
+2026-12-15,400,orb5,HSAI,9,14.57,14.16,14.98,15.39,14.75,time,2.54,0.64,1.0,,1,"5-min ORB: green first 5 min, closed above range high 14.55 | news: [Newswire] Hesai Group to Report Third Quarter 2026 Financia"
+2026-12-15,1000,orb5,HSAI,24,14.57,14.16,14.98,15.39,14.75,time,7.08,0.71,1.0,,1,"5-min ORB: green first 5 min, closed above range high 14.55 | news: [Newswire] Hesai Group to Report Third Quarter 2026 Financia"
