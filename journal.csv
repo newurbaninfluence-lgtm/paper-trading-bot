@@ -242,3 +242,5 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-14,550,pm_high_break,LNC,9,37.25,36.69,37.81,38.37,36.63,stop,-5.58,-1.01,1.0,,1,"Premarket-high break: closed above PM high 37.00, above VWAP | news: [Benzinga] Lincoln National Corporation Appoints Max Broden "
 2026-12-15,250,orb15,SMHI,26,9.3,9.24,9.36,9.42,9.26,breakeven,0.26,0.1,1.0,,1,"15-min ORB: closed above 15-min high 9.28, above VWAP | news: [Benzinga] SEACOR Marine Holdings Inc. to be Acquired by Bri"
 2026-12-15,350,bull_flag,RLAY,9,22.8,22.42,23.18,23.56,22.39,stop,-3.69,-1.05,1.0,,1,"Bull flag: 4.0% pole, 1.4% flag on light vol, broke 22.74 | news: [Benzinga] Relay Therapeutics Announces Updated Interim Clin"
+2026-12-15,200,pm_high_break,SMHI,21,9.27,9.2,9.34,9.41,9.25,breakeven,0.48,0.24,1.0,,1,"Premarket-high break: closed above PM high 9.24, above VWAP | news: [Benzinga] SEACOR Marine Holdings Inc. to be Acquired by Bri"
+2026-12-15,550,pm_high_break,SMHI,59,9.27,9.2,9.34,9.41,9.25,breakeven,1.43,0.26,1.0,,1,"Premarket-high break: closed above PM high 9.24, above VWAP | news: [Benzinga] SEACOR Marine Holdings Inc. to be Acquired by Bri"

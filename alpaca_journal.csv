@@ -242,3 +242,5 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-14,550,pm_high_break,LNC,-5.58,0.0,0.0,,,no fill
 2026-12-15,250,orb15,SMHI,0.26,26.0,13.0,9.29,,partially open
 2026-12-15,350,bull_flag,RLAY,-3.69,9.0,9.0,22.79,-3.24,closed
+2026-12-15,200,pm_high_break,SMHI,0.48,21.0,11.0,9.26,,partially open
+2026-12-15,550,pm_high_break,SMHI,1.43,59.0,30.0,9.26,,partially open
