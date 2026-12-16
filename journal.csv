@@ -246,3 +246,6 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-15,550,pm_high_break,SMHI,59,9.27,9.2,9.34,9.41,9.25,breakeven,1.43,0.26,1.0,,1,"Premarket-high break: closed above PM high 9.24, above VWAP | news: [Benzinga] SEACOR Marine Holdings Inc. to be Acquired by Bri"
 2026-12-15,400,orb5,HSAI,9,14.57,14.16,14.98,15.39,14.75,time,2.54,0.64,1.0,,1,"5-min ORB: green first 5 min, closed above range high 14.55 | news: [Newswire] Hesai Group to Report Third Quarter 2026 Financia"
 2026-12-15,1000,orb5,HSAI,24,14.57,14.16,14.98,15.39,14.75,time,7.08,0.71,1.0,,1,"5-min ORB: green first 5 min, closed above range high 14.55 | news: [Newswire] Hesai Group to Report Third Quarter 2026 Financia"
+2026-12-16,550,pm_high_break,STM,7,43.76,43.04,44.48,45.2,42.98,stop,-5.46,-0.99,1.0,,1,"Premarket-high break: closed above PM high 43.54, above VWAP | news: [Benzinga] STMicroelectronics Expands AWS Partnership and Ac"
+2026-12-16,400,orb5,FRVO,7,16.11,15.58,16.64,17.17,15.56,stop,-3.85,-0.96,1.0,,1,"5-min ORB: green first 5 min, closed above range high 15.87 | news: [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & F"
+2026-12-16,1000,orb5,FRVO,18,16.11,15.58,16.64,17.17,15.56,stop,-9.9,-0.99,1.0,,1,"5-min ORB: green first 5 min, closed above range high 15.87 | news: [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & F"

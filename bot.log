@@ -7239,3 +7239,61 @@
 12-16 09:31:54 scan keep ARL +5.3% rvol 5.0 | [Google News] Qylur Intelligent Systems Enters U.S. Army DEVCOM ARL CRADA to Adv
 12-16 09:31:54 scan keep IREN +4.6% rvol 2.0 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
 12-16 09:31:57 new day universe=['SKIL', 'XENE', 'EXK', 'ALKS', 'FRVO', 'WOR', 'STM', 'GRAL', 'LAB', 'TMC', 'SNDK', 'LAR']
+12-16 09:35:02 [$550/pm_high_break] SIGNAL STM: Premarket-high break: closed above PM high 43.54, above VWAP; stop 43.04; size 100%
+12-16 09:35:07 [$550] ALPACA paper bracket x2 sent: 7 STM limit 43.75 (ids 2)
+12-16 09:36:02 [$400/orb5] SIGNAL FRVO: 5-min ORB: green first 5 min, closed above range high 15.87; stop 15.58; size 100%
+12-16 09:36:06 [$400] ALPACA paper bracket x2 sent: 7 FRVO limit 16.1 (ids 2)
+12-16 09:36:02 [$550] BUY 7 STM @ 43.76 stop 43.04 half@44.48 tgt 45.2 | pm_high_break | Premarket-high break: closed above PM high 43.54, above VWAP | news: [Benzinga] STMicroelectronics Expands AWS Partnership and Ac
+12-16 09:36:02 [$1000/orb5] SIGNAL FRVO: 5-min ORB: green first 5 min, closed above range high 15.87; stop 15.58; size 100%
+12-16 09:36:07 [$1000] ALPACA paper bracket x2 sent: 19 FRVO limit 16.1 (ids 2)
+12-16 09:37:02 [$400] BUY 7 FRVO @ 16.11 stop 15.58 half@16.64 tgt 17.17 | orb5 | 5-min ORB: green first 5 min, closed above range high 15.87 | news: [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & F
+12-16 09:37:02 [$1000] BUY 18 FRVO @ 16.11 stop 15.58 half@16.64 tgt 17.17 | orb5 | 5-min ORB: green first 5 min, closed above range high 15.87 | news: [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & F
+12-16 09:40:04 status 200:watching 250:watching 350:watching 400:pos FRVO 550:pos STM 1000:pos FRVO
+12-16 09:45:03 scan drop NXTC +209.3% rvol 23.1: no news 24h
+12-16 09:45:03 scan keep SKIL +44.5% rvol 1469.3 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-16 09:45:03 scan keep XENE +25.8% rvol 26.0 | [Benzinga] Xenon Pharmaceuticals Announces Positive Topline Results from Phase 3
+12-16 09:45:03 scan keep ALKS +19.3% rvol 12.6 | [Benzinga] Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 S
+12-16 09:45:03 scan keep FRVO +19.0% rvol 6.1 | [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & Foti Alerts - GlobeNe
+12-16 09:45:03 scan keep CANG +19.0% rvol 4.8 | [Newswire] TheEnergyMag | Energy, Compute, Markets, Stocks, Analysis, AI - TheEn
+12-16 09:45:03 scan keep HTZ +15.7% rvol 3.9 | [Google News] Why Did GME, SPCX, HTZ Stocks Plunge To 52-Week Lows? - Stocktwits
+12-16 09:45:03 scan keep WOR +14.0% rvol 8.7 | [Benzinga] Worthington Enterprises Reports Fiscal 2027 Second Quarter Results +8
+12-16 09:45:03 scan keep EXK +14.0% rvol 25.8 | [Newswire] First Majestic Announces Acquisition of Endeavour Silver to Create th
+12-16 09:45:03 scan keep ICHR +10.1% rvol 2.3 | [Google News] Results: Ichor Holdings, Ltd. Exceeded Expectations And The Consen
+12-16 09:45:03 scan keep IAM +8.6% rvol 2.6 | [Benzinga] Jefferies Initiates Coverage On Iambic Therapeutics with Buy Rating, 
+12-16 09:45:03 scan keep KLTR +8.3% rvol 6.4 | [Benzinga] Kaltura Announces Financial Results for Third Quarter 2026 +8-K
+12-16 09:45:03 scan keep STM +8.3% rvol 4.3 | [Benzinga] STMicroelectronics Expands AWS Partnership and Acquires Almae Technol
+12-16 09:45:03 scan keep SNDK +8.2% rvol 4.4 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+12-16 09:45:03 scan keep GRAL +7.5% rvol 6.2 | [Benzinga] FDA Approves GRAIL's Galleri as First Multi-Cancer Detection Test +8-
+12-16 09:45:03 scan keep LAB +7.2% rvol 64.9 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-16 09:45:03 scan drop FLEX: negative news ([Newswire] Century Complete Announces November Opening for Belle Lago,)
+12-16 09:45:04 scan keep CRDO +7.0% rvol 2.8 | [Benzinga] Piper Sandler Initiates Coverage on Credo Technology with Buy Rating
+12-16 09:45:04 scan keep AXTI +6.7% rvol 3.0 | [Benzinga] 10 Information Technology Stocks With Whale Alerts In Today’s Session
+12-16 09:45:05 scan keep AGMB +6.6% rvol 2.2 | [Google News] AgomAb (AGMB) Initiated at Buy With $35 Target as Shares Trade Nea
+12-16 09:47:02 [$550] EXIT 7 STM @ 42.98 (stop) total P&L $-5.46
+12-16 09:47:08 [$550] ALPACA result STM: sim $-5.46 vs alpaca $-3.81 (closed)
+12-16 09:50:06 status 200:watching 250:watching 350:watching 400:pos FRVO 550:done 1000:pos FRVO
+12-16 09:54:02 [$400] EXIT 7 FRVO @ 15.56 (stop) total P&L $-3.85
+12-16 09:54:08 [$400] ALPACA result FRVO: sim $-3.85 vs alpaca $-3.0 (closed)
+12-16 09:54:02 [$1000] EXIT 18 FRVO @ 15.56 (stop) total P&L $-9.9
+12-16 09:54:10 [$1000] ALPACA result FRVO: sim $-9.9 vs alpaca $-8.81 (closed)
+12-16 10:00:02 scan drop NXTC +209.3% rvol 15.0: no news 24h
+12-16 10:00:02 scan keep SKIL +54.4% rvol 2578.5 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-16 10:00:02 scan keep XENE +23.4% rvol 20.3 | [Benzinga] Xenon Pharmaceuticals Announces Positive Topline Results from Phase 3
+12-16 10:00:02 scan keep CANG +20.0% rvol 4.4 | [Newswire] TheEnergyMag | Energy, Compute, Markets, Stocks, Analysis, AI - TheEn
+12-16 10:00:02 scan keep ALKS +18.1% rvol 11.9 | [Benzinga] Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 S
+12-16 10:00:02 scan keep WOR +17.6% rvol 7.5 | [Benzinga] Worthington Enterprises Reports Fiscal 2027 Second Quarter Results +8
+12-16 10:00:02 scan keep FRVO +15.5% rvol 5.8 | [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & Foti Alerts - GlobeNe
+12-16 10:00:02 scan keep EXK +12.8% rvol 21.3 | [Newswire] First Majestic Announces Acquisition of Endeavour Silver to Create th
+12-16 10:00:03 scan keep TPB +11.6% rvol 2.3 | [Benzinga] Turning Point Brands Sets $800 Million Net Sales Target for 2029 +8-K
+12-16 10:00:03 scan keep ICHR +10.0% rvol 2.1 | [Google News] Results: Ichor Holdings, Ltd. Exceeded Expectations And The Consen
+12-16 10:00:03 scan drop NWCL +9.8% rvol 2.7: no news 24h
+12-16 10:00:03 scan keep SNDK +8.4% rvol 3.9 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+12-16 10:00:04 scan keep SRL +7.6% rvol 5.7 | [Google News] Scully Royalty Ltd. Announces Proxy Materials for Extraordinary Ge
+12-16 10:00:04 scan keep GRAL +7.5% rvol 5.1 | [Benzinga] FDA Approves GRAIL's Galleri as First Multi-Cancer Detection Test +8-
+12-16 10:00:04 scan drop FLEX: negative news ([Newswire] Century Complete Announces November Opening for Belle Lago,)
+12-16 10:00:04 scan keep FLNC +7.2% rvol 2.8 | [Benzinga] Goldman Sachs Maintains Neutral on Fluence Energy, Lowers Price Targe
+12-16 10:00:04 scan keep LAB +7.2% rvol 42.2 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-16 10:00:04 scan keep STM +6.9% rvol 3.6 | [Benzinga] STMicroelectronics Expands AWS Partnership and Acquires Almae Technol
+12-16 10:00:04 scan keep AXTI +6.8% rvol 2.7 | [Benzinga] 10 Information Technology Stocks With Whale Alerts In Today’s Session
+12-16 10:00:04 scan keep CRDO +6.5% rvol 2.4 | [Benzinga] Piper Sandler Initiates Coverage on Credo Technology with Buy Rating
+12-16 10:00:09 status 200:watching 250:watching 350:watching 400:done 550:done 1000:done
