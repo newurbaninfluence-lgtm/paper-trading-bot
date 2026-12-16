@@ -7217,3 +7217,25 @@
 12-16 01:05:24 resumed state from 2026-12-15
 12-16 01:05:24 bot live start (max 5.9h)
 12-16 06:59:24 bot session end
+12-16 06:59:54 alpaca paper mirror: ON
+12-16 06:59:54 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-16 06:59:54 resumed state from 2026-12-15
+12-16 06:59:54 bot live start (max 5.9h)
+12-16 09:31:34 market brief written: briefs/2026-12-16.md (25 Benzinga items)
+12-16 09:31:35 scan drop NXTC +209.3% rvol 23.1: no news 24h
+12-16 09:31:35 scan keep SKIL +39.6% rvol 24.2 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-16 09:31:36 scan keep XENE +26.4% rvol 14.7 | [Benzinga] Xenon Pharmaceuticals Announces Positive Topline Results from Phase 3
+12-16 09:31:37 scan keep EXK +14.7% rvol 11.6 | [Newswire] First Majestic Announces Acquisition of Endeavour Silver to Create th
+12-16 09:31:37 scan keep ALKS +13.6% rvol 5.9 | [Benzinga] Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 S
+12-16 09:31:38 scan keep FRVO +13.3% rvol 2.7 | [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & Foti Alerts - GlobeNe
+12-16 09:31:39 scan keep WOR +12.8% rvol 3.3 | [Benzinga] Worthington Enterprises Reports Fiscal 2027 Second Quarter Results +8
+12-16 09:31:40 scan keep STM +8.1% rvol 2.2 | [Benzinga] STMicroelectronics Expands AWS Partnership and Acquires Almae Technol
+12-16 09:31:43 scan keep GRAL +7.9% rvol 3.1 | [Benzinga] FDA Approves GRAIL's Galleri as First Multi-Cancer Detection Test +8-
+12-16 09:31:43 scan keep LAB +7.2% rvol 64.9 | [Benzinga] GMT Venture Partners Completes Acquisition of Standard BioTools' Mass
+12-16 09:31:43 scan keep TMC +6.7% rvol 5.0 | [Google News] TMC the metals (TMC) CEO Barron bought 20,000 shares for $33.4K at
+12-16 09:31:43 scan keep SNDK +6.6% rvol 2.4 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+12-16 09:31:43 scan keep LAR +6.2% rvol 3.6 | [Google News] Nasdaq Malaysia Industrials Lar (^NQMY50LM) Seasonal Returns Chart
+12-16 09:31:48 scan keep CRTO +5.6% rvol 90.3 | [Google News] AppLovin to acquire Criteo for $1.5B in all-cash deal (APP) - Seek
+12-16 09:31:54 scan keep ARL +5.3% rvol 5.0 | [Google News] Qylur Intelligent Systems Enters U.S. Army DEVCOM ARL CRADA to Adv
+12-16 09:31:54 scan keep IREN +4.6% rvol 2.0 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+12-16 09:31:57 new day universe=['SKIL', 'XENE', 'EXK', 'ALKS', 'FRVO', 'WOR', 'STM', 'GRAL', 'LAB', 'TMC', 'SNDK', 'LAR']
