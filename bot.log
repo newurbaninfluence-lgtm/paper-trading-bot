@@ -7336,3 +7336,6 @@
 12-16 10:25:02 [$250] EXIT 8 FRVO @ 15.57 (stop) total P&L $-2.56
 12-16 10:25:09 [$250] ALPACA result FRVO: sim $-2.56 vs alpaca $None (no fill)
 12-16 10:30:06 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
+12-16 10:40:06 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
+12-16 10:50:06 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
+12-16 11:00:05 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
