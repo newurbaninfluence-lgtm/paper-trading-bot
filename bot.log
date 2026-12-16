@@ -7297,3 +7297,42 @@
 12-16 10:00:04 scan keep AXTI +6.8% rvol 2.7 | [Benzinga] 10 Information Technology Stocks With Whale Alerts In Today’s Session
 12-16 10:00:04 scan keep CRDO +6.5% rvol 2.4 | [Benzinga] Piper Sandler Initiates Coverage on Credo Technology with Buy Rating
 12-16 10:00:09 status 200:watching 250:watching 350:watching 400:done 550:done 1000:done
+12-16 10:04:02 [$200/vwap_pullback] SIGNAL FRVO: VWAP pullback: +16.3%, dipped to VWAP 15.67, reclaimed with green bar; stop 15.44; size 100%
+12-16 10:04:05 [$200] ALPACA paper bracket x2 sent: 7 FRVO limit 15.72 (ids 2)
+12-16 10:05:02 [$200] BUY 12 FRVO @ 15.59 stop 15.44 half@15.74 tgt 15.89 | vwap_pullback | VWAP pullback: +16.3%, dipped to VWAP 15.67, reclaimed with green bar | news: [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & F
+12-16 10:06:02 [$200] HALF OFF 6 FRVO @ 15.74 (+1R), stop to breakeven
+12-16 10:06:06 [$200] ALPACA runner stop moved to 15.72
+12-16 10:08:02 [$350/bull_flag] SIGNAL KLTR: Bull flag: 8.3% pole, 1.4% flag on light vol, broke 1.11; stop 1.09; size 100%
+12-16 10:08:07 [$350] ALPACA paper bracket x2 sent: 50 KLTR limit 1.16 (ids 2)
+12-16 10:09:02 [$200] EXIT 6 FRVO @ 15.57 (breakeven) total P&L $0.78
+12-16 10:09:08 [$200] ALPACA result FRVO: sim $0.78 vs alpaca $None (partially open)
+12-16 10:09:02 [$350] BUY 50 KLTR @ 1.16 stop 1.09 half@1.23 tgt 1.3 | bull_flag | Bull flag: 8.3% pole, 1.4% flag on light vol, broke 1.11 | news: [Benzinga] Kaltura Announces Financial Results for Third Qua
+12-16 10:10:07 status 200:done 250:watching 350:pos KLTR 400:done 550:done 1000:done
+12-16 10:12:02 [$250/ema_bounce] SIGNAL FRVO: 9/21 EMA bounce: tagged 21 EMA 15.72, closed back over 9 EMA; stop 15.59; size 100%
+12-16 10:12:06 [$250] ALPACA paper bracket x2 sent: 8 FRVO limit 15.89 (ids 2)
+12-16 10:13:02 [$250] BUY 8 FRVO @ 15.89 stop 15.59 half@16.19 tgt 16.49 | ema_bounce | 9/21 EMA bounce: tagged 21 EMA 15.72, closed back over 9 EMA | news: [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & F
+12-16 10:15:02 scan drop NXTC +209.3% rvol 10.0: no news 24h
+12-16 10:15:02 scan keep SKIL +58.5% rvol 2176.1 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-16 10:15:02 scan keep XENE +27.0% rvol 16.0 | [Benzinga] Xenon Pharmaceuticals Announces Positive Topline Results from Phase 3
+12-16 10:15:02 scan keep CANG +22.4% rvol 3.3 | [Newswire] TheEnergyMag | Energy, Compute, Markets, Stocks, Analysis, AI - TheEn
+12-16 10:15:02 scan keep WOR +18.9% rvol 6.8 | [Benzinga] Worthington Enterprises Reports Fiscal 2027 Second Quarter Results +8
+12-16 10:15:02 scan keep FRVO +18.3% rvol 4.6 | [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & Foti Alerts - GlobeNe
+12-16 10:15:02 scan keep ALKS +16.7% rvol 9.5 | [Benzinga] Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 S
+12-16 10:15:02 scan keep SRL +13.9% rvol 7.7 | [Google News] Scully Royalty Ltd. Announces Proxy Materials for Extraordinary Ge
+12-16 10:15:02 scan keep EXK +13.4% rvol 16.0 | [Newswire] First Majestic Announces Acquisition of Endeavour Silver to Create th
+12-16 10:15:02 scan keep FLNC +12.6% rvol 3.1 | [Benzinga] Goldman Sachs Maintains Neutral on Fluence Energy, Lowers Price Targe
+12-16 10:15:02 scan keep TPB +12.3% rvol 2.0 | [Benzinga] Turning Point Brands Sets $800 Million Net Sales Target for 2029 +8-K
+12-16 10:15:02 scan drop NWCL +11.6% rvol 3.5: no news 24h
+12-16 10:15:02 scan keep SNDK +10.5% rvol 3.4 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+12-16 10:15:02 scan keep CRWV +9.8% rvol 2.8 | [Benzinga] Nvidia To $200? Here Are 10 Top Analyst Forecasts For Wednesday +8-K
+12-16 10:15:03 scan keep YQ +9.7% rvol 4.6 | [Google News] 17 Education & Technology Group (YQ) CEO Liu bought 1,033 American
+12-16 10:15:04 scan keep TRMB +8.0% rvol 3.7 | [Benzinga] Trimble to Divest Transportation & Logistics Segment for $2.2 Billion
+12-16 10:15:04 scan keep KLTR +8.0% rvol 5.6 | [Benzinga] Kaltura Announces Financial Results for Third Quarter 2026 +8-K
+12-16 10:15:04 scan keep AXTI +7.9% rvol 2.1 | [Benzinga] 10 Information Technology Stocks With Whale Alerts In Today’s Session
+12-16 10:15:04 scan keep STM +7.8% rvol 3.0 | [Benzinga] STMicroelectronics Expands AWS Partnership and Acquires Almae Technol
+12-16 10:15:05 scan drop SSTK +7.4% rvol 2.1: no news 24h
+12-16 10:16:08 [$250] ALPACA entry not filled within 4 min: canceled unfilled part
+12-16 10:20:06 status 200:done 250:pos FRVO 350:pos KLTR 400:done 550:done 1000:done
+12-16 10:25:02 [$250] EXIT 8 FRVO @ 15.57 (stop) total P&L $-2.56
+12-16 10:25:09 [$250] ALPACA result FRVO: sim $-2.56 vs alpaca $None (no fill)
+12-16 10:30:06 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
