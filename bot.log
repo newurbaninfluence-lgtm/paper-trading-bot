@@ -7339,3 +7339,8 @@
 12-16 10:40:06 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
 12-16 10:50:06 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
 12-16 11:00:05 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
+12-16 11:08:02 [$350] HALF OFF 25 KLTR @ 1.23 (+1R), stop to breakeven
+12-16 11:08:05 [$350] ALPACA runner stop moved to 1.16
+12-16 11:10:06 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
+12-16 11:20:05 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
+12-16 11:30:05 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
