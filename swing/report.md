@@ -1,61 +1,61 @@
 # Swing paper books (2026-12-15)
 
-Signals at today's close (bought at the next open): EPAM (trend_pb), HHH (trend_pb), HPQ (trend_pb), PAYX (trend_pb), BBY (trend_pb), FTCS (trend_pb), GILD (trend_pb), SDY (trend_pb), AFG (trend_pb), CGON (trend_pb), HDV (trend_pb), NOBL (trend_pb), ERIE (trend_pb), EG (trend_pb), ACWV (trend_pb), COST (trend_pb), CPAY (trend_pb), EXR (trend_pb), CALF (trend_pb), ROP (trend_pb), PSA (trend_pb), SCHD (trend_pb), WRB (trend_pb), IXJ (trend_pb), CB (trend_pb), CINF (trend_pb), DIVB (trend_pb), WKC (trend_pb), IYH (trend_pb), TYL (trend_pb), ALL (trend_pb), DUK (trend_pb), SEIC (trend_pb), TRV (trend_pb), RPRX (trend_pb), EHC (trend_pb), XLV (trend_pb), TTEK (trend_pb), VONV (trend_pb), VHT (trend_pb), IWX (trend_pb), VDC (trend_pb), FHLC (trend_pb), IHE (trend_pb), ED (trend_pb), KIM (trend_pb), XLP (trend_pb), VLO (trend_pb), PPH (trend_pb), RS (trend_pb), USMV (trend_pb), MRK (trend_pb), WMT (trend_pb), SDGR (trend_pb), HST (trend_pb), CTSH (trend_pb), RSG (trend_pb), ADP (trend_pb), IHF (trend_pb), ABM (trend_pb), SIRI (trend_pb), MRNA (trend_pb), BSY (trend_pb), KYMR (trend_pb), TGT (trend_pb), GWW (trend_pb), CHE (trend_pb), G (trend_pb), RYAN (trend_pb), APPF (trend_pb), MA (trend_pb), OMC (trend_pb), MPC (trend_pb), CAKE (trend_pb), PSX (trend_pb), SJM (trend_pb), PCOR (trend_pb), IYK (trend_pb), SPGI (trend_pb), MSCI (trend_pb), BRO (trend_pb), TDC (trend_pb), AGYS (trend_pb), EXLS (trend_pb), LTH (trend_pb), PCTY (trend_pb), PEB (trend_pb), MAR (trend_pb), IT (trend_pb), AAPL (trend_pb), INSW (trend_pb), HLT (trend_pb), VCTR (trend_pb), DAC (trend_pb), LAMR (trend_pb), ACN (trend_pb), TNK (trend_pb), KDP (trend_pb), BNO (trend_pb), BJ (trend_pb), FDS (trend_pb), IHG (trend_pb), TRI (trend_pb), ULTA (trend_pb), LMT (trend_pb), RRC (trend_pb), PAG (trend_pb), SMMT (trend_pb), TTC (trend_pb), IHAK (trend_pb), AJG (trend_pb), SPOT (trend_pb), FTV (trend_pb), BOX (trend_pb), MTD (trend_pb), GPN (trend_pb), IBB (trend_pb), XMHQ (trend_pb), LGND (trend_pb), SIGI (trend_pb), EXPD (trend_pb), PG (trend_pb), CUBE (trend_pb), FTDR (trend_pb), DEO (trend_pb), V (trend_pb), NUE (trend_pb), WDAY (trend_pb), THG (trend_pb), HD (trend_pb), CL (trend_pb), MANH (trend_pb), CHD (trend_pb), AMG (trend_pb), MAS (trend_pb), SPNT (trend_pb), GEN (trend_pb), CSX (trend_pb), ABBV (trend_pb), KO (trend_pb), SGRY (trend_pb), CNI (trend_pb), JQUA (trend_pb), GIB (trend_pb), PTRN (trend_pb), DOCU (trend_pb), EXEL (trend_pb), LPG (trend_pb), PVH (trend_pb), CAH (trend_pb), BWET (trend_pb), GTLB (trend_pb), IBM (trend_pb), UPS (trend_pb), QTWO (trend_pb), CBRL (trend_pb), CON (trend_pb), BIO (trend_pb), JAZZ (trend_pb), HRB (trend_pb), ACGL (trend_pb), POOL (trend_pb), PGR (trend_pb), WEC (trend_pb), MHK (trend_pb), TMO (trend_pb), TGTX (trend_pb), H (trend_pb), SAP (trend_pb), AIZ (trend_pb), DORM (trend_pb), U (trend_pb), SAIC (trend_pb), LLY (trend_pb), J (trend_pb), CME (trend_pb), WM (trend_pb), CRAI (trend_pb), MORN (trend_pb), ICE (trend_pb), WWW (trend_pb), TW (trend_pb), MDLZ (trend_pb), RELX (trend_pb), SWK (trend_pb), GEHC (trend_pb), GLOB (trend_pb), NSIT (trend_pb), CNC (trend_pb), FCN (trend_pb), ASO (trend_pb), MOAT (trend_pb), TNL (trend_pb), ZBRA (trend_pb), MGRC (trend_pb), AOS (trend_pb), AAMI (trend_pb), EPR (trend_pb), MMM (trend_pb), JLL (trend_pb), PAYC (trend_pb), GRDN (trend_pb), WTW (trend_pb), PAR (trend_pb), CWST (trend_pb), TXRH (trend_pb), AVY (trend_pb), GFF (trend_pb), USFD (trend_pb), PKG (trend_pb), CHKP (trend_pb), TOST (trend_pb), TPC (trend_pb), SUNB (trend_pb), UNP (trend_pb)
+Signals at today's close (bought at the next open): EPAM (trend_pb), ERIE (trend_pb), SDY (trend_pb), FTCS (trend_pb), BBY (trend_pb), GILD (trend_pb), PAYX (trend_pb), NOBL (trend_pb), HDV (trend_pb), AFG (trend_pb), HPQ (trend_pb), COST (trend_pb), ROP (trend_pb), CALF (trend_pb), ACWV (trend_pb), EXR (trend_pb), DUK (trend_pb), TTEK (trend_pb), PSA (trend_pb), CGON (trend_pb), CROX (trend_pb), TYL (trend_pb), EHC (trend_pb), VDC (trend_pb), CINF (trend_pb), EG (trend_pb), XLP (trend_pb), IXJ (trend_pb), KIM (trend_pb), CPAY (trend_pb), CB (trend_pb), DIVB (trend_pb), IYH (trend_pb), SEIC (trend_pb), RSG (trend_pb), GRAL (trend_pb), ED (trend_pb), WMT (trend_pb), WRB (trend_pb), TGT (trend_pb), ALL (trend_pb), XLV (trend_pb), BSY (trend_pb), TRV (trend_pb), VHT (trend_pb), RPRX (trend_pb), FHLC (trend_pb), WCN (trend_pb), IHE (trend_pb), ADP (trend_pb), PPH (trend_pb), CHD (trend_pb), SIRI (trend_pb), SMA (trend_pb), HST (trend_pb), IHF (trend_pb), MA (trend_pb), HOG (trend_pb), SJM (trend_pb), WKC (trend_pb), CAKE (trend_pb), GWW (trend_pb), MRNA (trend_pb), LMT (trend_pb), G (trend_pb), MRK (trend_pb), DAC (trend_pb), PCTY (trend_pb), CTSH (trend_pb), PGNY (trend_pb), AGYS (trend_pb), LTH (trend_pb), PAG (trend_pb), PCOR (trend_pb), CRL (trend_pb), VLO (trend_pb), IYK (trend_pb), HLT (trend_pb), MAR (trend_pb), WM (trend_pb), OMC (trend_pb), ABM (trend_pb), VCTR (trend_pb), TRI (trend_pb), EXLS (trend_pb), RYAN (trend_pb), XMHQ (trend_pb), CHE (trend_pb), SPGI (trend_pb), ULTA (trend_pb), RRC (trend_pb), MPC (trend_pb), LAMR (trend_pb), TDC (trend_pb), KYMR (trend_pb), AAPL (trend_pb), LGND (trend_pb), KDP (trend_pb), AMRX (trend_pb), IBB (trend_pb), PSX (trend_pb), MSCI (trend_pb), GRMN (trend_pb), PEB (trend_pb), CL (trend_pb), APPF (trend_pb), MTD (trend_pb), PG (trend_pb), CUBE (trend_pb), FDS (trend_pb), V (trend_pb), FTV (trend_pb), EXPD (trend_pb), ACN (trend_pb), BNO (trend_pb), IHG (trend_pb), SMMT (trend_pb), MANH (trend_pb), SIGI (trend_pb), HD (trend_pb), MAS (trend_pb), NUE (trend_pb), BJ (trend_pb), ECO (trend_pb), WEC (trend_pb), AMG (trend_pb), PVH (trend_pb), SPNT (trend_pb), IHAK (trend_pb), J (trend_pb), SPOT (trend_pb), BRO (trend_pb), FTDR (trend_pb), FLS (trend_pb), POOL (trend_pb), SAIC (trend_pb), PAYC (trend_pb), AAMI (trend_pb), CBRL (trend_pb), ABBV (trend_pb), DEO (trend_pb), TTC (trend_pb), BOX (trend_pb), GPN (trend_pb), USFD (trend_pb), MHK (trend_pb), EXEL (trend_pb), MORN (trend_pb), AVNT (trend_pb), DOCU (trend_pb), EPR (trend_pb), COLM (trend_pb), UPS (trend_pb), THG (trend_pb), HRB (trend_pb), CAH (trend_pb), ACGL (trend_pb), KO (trend_pb), AIZ (trend_pb), H (trend_pb), JAZZ (trend_pb), HZN (trend_pb), WDAY (trend_pb), CHDN (trend_pb), TPC (trend_pb), TNL (trend_pb), QTWO (trend_pb), SAP (trend_pb), WWW (trend_pb), R (trend_pb), CACI (trend_pb), MGRC (trend_pb), BIO (trend_pb), NDAQ (trend_pb), FCN (trend_pb), LLY (trend_pb), DRI (trend_pb), RELX (trend_pb), TMO (trend_pb), GD (trend_pb), TGTX (trend_pb), MCK (trend_pb), PAR (trend_pb), BAM (trend_pb), LW (trend_pb), U (trend_pb), MOAT (trend_pb), NSIT (trend_pb), PACS (trend_pb), SPG (trend_pb), GEN (trend_pb), ELF (trend_pb), REYN (trend_pb), TXRH (trend_pb), GXO (trend_pb), GIB (trend_pb), OUT (trend_pb), LH (trend_pb), RNG (trend_pb), DSGX (trend_pb), UNP (trend_pb), CON (trend_pb), SWK (trend_pb), ZBRA (trend_pb), ATR (trend_pb), TX (trend_pb), AVY (trend_pb), JLL (trend_pb), IBM (trend_pb), CRAI (trend_pb), FOX (trend_pb), ASO (trend_pb), GEHC (trend_pb), IDXX (trend_pb), GFF (trend_pb), EMR (trend_pb), TW (trend_pb), ICE (trend_pb), TXNM (trend_pb), RTX (trend_pb), ARKG (trend_pb), ECL (trend_pb), ENR (trend_pb), BALL (trend_pb), BIIB (trend_pb), PKG (trend_pb), GRDN (trend_pb), REGN (trend_pb), HURN (trend_pb), FOXA (trend_pb), ICLR (trend_pb), VIK (trend_pb), ELAN (trend_pb), MO (trend_pb), ALRM (trend_pb), MMM (trend_pb), CME (trend_pb), RGLD (trend_pb), MAN (trend_pb), VEEV (trend_pb), FSV (trend_pb), CHKP (trend_pb), PGR (trend_pb), SDGR (trend_pb), PBA (trend_pb), OSW (trend_pb), WTW (trend_pb), AWI (trend_pb), TOST (trend_pb), FWONK (trend_pb), VNT (trend_pb), AWK (trend_pb), PYPL (trend_pb), XBI (trend_pb), BMI (trend_pb)
 
 ## Open positions
 
 | Account | Ticker | Strategy | Entry date | Entry | Stop | Shares | Last | Unrealized |
 |---|---|---|---|---|---|---|---|---|
-| $200 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.1035 | 25.16 | $0.72 |
-| $200 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.3831 | 33.64 | $-0.96 |
-| $200 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.3837 | 68.07 | $-0.63 |
-| $200 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.1067 | 122.525 | $-1.17 |
-| $200 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 0.9423 | 28.19 | $-0.37 |
-| $200 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 0.8475 | 30.28 | $-0.47 |
-| $200 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 0.204 | 57.16 | $-0.33 |
-| $200 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.0834 | 385.15 | $-0.39 |
-| $250 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.3795 | 25.16 | $0.9 |
-| $250 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.4789 | 33.64 | $-1.2 |
-| $250 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.4797 | 68.07 | $-0.78 |
-| $250 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.1334 | 122.525 | $-1.47 |
-| $250 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 1.1784 | 28.19 | $-0.46 |
-| $250 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 1.0594 | 30.28 | $-0.58 |
-| $250 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 0.2548 | 57.16 | $-0.41 |
-| $250 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.1043 | 385.15 | $-0.49 |
-| $350 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.9215 | 25.16 | $1.25 |
-| $350 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.6672 | 33.64 | $-1.67 |
-| $350 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.6678 | 68.07 | $-1.09 |
-| $350 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.1857 | 122.525 | $-2.04 |
-| $350 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 1.0738 | 28.19 | $-0.42 |
-| $350 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 1.4688 | 30.28 | $-0.81 |
-| $350 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 0.6035 | 57.16 | $-0.98 |
-| $350 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.1463 | 385.15 | $-0.69 |
-| $400 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 2.1962 | 25.16 | $1.43 |
-| $400 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.7626 | 33.64 | $-1.91 |
-| $400 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.7632 | 68.07 | $-1.24 |
-| $400 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.2122 | 122.525 | $-2.33 |
-| $400 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 1.2274 | 28.19 | $-0.48 |
-| $400 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 1.6787 | 30.28 | $-0.92 |
-| $400 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 0.6897 | 57.16 | $-1.12 |
-| $400 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.1671 | 385.15 | $-0.79 |
-| $550 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 3.0196 | 25.16 | $1.96 |
-| $550 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.0484 | 33.64 | $-2.62 |
-| $550 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.0351 | 296.18 | $-0.41 |
-| $550 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 1.0494 | 68.07 | $-1.71 |
-| $550 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.2918 | 122.525 | $-3.21 |
-| $550 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 1.6868 | 28.19 | $-0.66 |
-| $550 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 2.3114 | 30.28 | $-1.27 |
-| $550 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 0.7865 | 57.16 | $-1.27 |
-| $550 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.2281 | 385.15 | $-1.07 |
-| $1000 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 5.4902 | 25.16 | $3.57 |
-| $1000 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.9013 | 33.64 | $-4.75 |
-| $1000 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.1032 | 296.18 | $-1.22 |
-| $1000 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 1.9031 | 68.07 | $-3.1 |
-| $1000 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.5291 | 122.525 | $-5.82 |
-| $1000 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 2.5707 | 28.19 | $-1.0 |
-| $1000 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 4.1919 | 30.28 | $-2.31 |
-| $1000 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 1.2166 | 57.16 | $-1.97 |
-| $1000 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.4499 | 385.15 | $-2.12 |
+| $200 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.1035 | 24.5 | $-0.01 |
+| $200 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.3831 | 34.05 | $-0.8 |
+| $200 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.3837 | 65.89 | $-1.46 |
+| $200 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.1067 | 123.56 | $-1.06 |
+| $200 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 0.9423 | 28.59 | $0.01 |
+| $200 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 0.8475 | 30.18 | $-0.55 |
+| $200 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 0.204 | 57.04 | $-0.35 |
+| $200 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.0834 | 386.92 | $-0.25 |
+| $250 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.3795 | 24.5 | $-0.01 |
+| $250 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.4789 | 34.05 | $-1.0 |
+| $250 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.4797 | 65.89 | $-1.83 |
+| $250 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.1334 | 123.56 | $-1.33 |
+| $250 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 1.1784 | 28.59 | $0.01 |
+| $250 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 1.0594 | 30.18 | $-0.69 |
+| $250 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 0.2548 | 57.04 | $-0.44 |
+| $250 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.1043 | 386.92 | $-0.31 |
+| $350 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 1.9215 | 24.5 | $-0.02 |
+| $350 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.6672 | 34.05 | $-1.39 |
+| $350 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.6678 | 65.89 | $-2.54 |
+| $350 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.1857 | 123.56 | $-1.85 |
+| $350 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 1.0738 | 28.59 | $0.01 |
+| $350 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 1.4688 | 30.18 | $-0.95 |
+| $350 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 0.6035 | 57.04 | $-1.05 |
+| $350 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.1463 | 386.92 | $-0.43 |
+| $400 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 2.1962 | 24.5 | $-0.02 |
+| $400 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.7626 | 34.05 | $-1.59 |
+| $400 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 0.7632 | 65.89 | $-2.91 |
+| $400 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.2122 | 123.56 | $-2.11 |
+| $400 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 1.2274 | 28.59 | $0.01 |
+| $400 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 1.6787 | 30.18 | $-1.09 |
+| $400 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 0.6897 | 57.04 | $-1.2 |
+| $400 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.1671 | 386.92 | $-0.49 |
+| $550 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 3.0196 | 24.5 | $-0.03 |
+| $550 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.0484 | 34.05 | $-2.19 |
+| $550 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.0351 | 294.4 | $-0.48 |
+| $550 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 1.0494 | 65.89 | $-4.0 |
+| $550 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.2918 | 123.56 | $-2.91 |
+| $550 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 1.6868 | 28.59 | $0.02 |
+| $550 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 2.3114 | 30.18 | $-1.5 |
+| $550 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 0.7865 | 57.04 | $-1.37 |
+| $550 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.2281 | 386.92 | $-0.67 |
+| $1000 | AMTM | earn_gap | 2026-11-25 | 24.51 | 22.91 | 5.4902 | 24.5 | $-0.05 |
+| $1000 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.9013 | 34.05 | $-3.97 |
+| $1000 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.1032 | 294.4 | $-1.4 |
+| $1000 | COLM | trend_pb | 2026-12-08 | 69.7 | 64.96 | 1.9031 | 65.89 | $-7.25 |
+| $1000 | TEAM | trend_pb | 2026-12-08 | 133.52 | 116.46 | 0.5291 | 123.56 | $-5.27 |
+| $1000 | HIW | trend_pb | 2026-12-09 | 28.58 | 27.25 | 2.5707 | 28.59 | $0.03 |
+| $1000 | CRBG | trend_pb | 2026-12-11 | 30.83 | 28.69 | 4.1919 | 30.18 | $-2.72 |
+| $1000 | QTWO | trend_pb | 2026-12-11 | 58.78 | 53.57 | 1.2166 | 57.04 | $-2.12 |
+| $1000 | EG | trend_pb | 2026-12-14 | 389.86 | 370.18 | 0.4499 | 386.92 | $-1.32 |
 
 ## Closed trades
 
