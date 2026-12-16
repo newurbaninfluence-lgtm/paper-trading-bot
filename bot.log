@@ -7379,3 +7379,7 @@
 12-16 15:55:35 alpaca DELETE /orders/5161c066-aec2-44ee-b16f-759c0f9c5922 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
 12-16 15:55:36 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"25","held_for_orders":"25","message":"insufficient qty available for order (requested: 25, available: 0)","related_orders":["30f0de93-5393-450a-baa2-9b'
 12-16 15:55:38 [$350] ALPACA result KLTR: sim $3.5 vs alpaca $None (partially open)
+12-16 16:02:22 fill test: 67 fills, avg buy vs next-bar open +0.171%, vs simulator -0.176%
+12-16 16:02:38 labeled 59 signals with outcomes
+12-16 16:02:41 daily report written
+12-16 16:02:41 bot session end
