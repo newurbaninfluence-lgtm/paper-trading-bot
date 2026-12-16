@@ -7372,3 +7372,10 @@
 12-16 15:00:05 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
 12-16 15:10:06 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
 12-16 15:20:06 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
+12-16 15:30:12 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
+12-16 15:40:05 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
+12-16 15:50:05 status 200:done 250:done 350:pos KLTR 400:done 550:done 1000:done
+12-16 15:55:02 [$350] EXIT 25 KLTR @ 1.23 (time) total P&L $3.5
+12-16 15:55:35 alpaca DELETE /orders/5161c066-aec2-44ee-b16f-759c0f9c5922 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-16 15:55:36 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"25","held_for_orders":"25","message":"insufficient qty available for order (requested: 25, available: 0)","related_orders":["30f0de93-5393-450a-baa2-9b'
+12-16 15:55:38 [$350] ALPACA result KLTR: sim $3.5 vs alpaca $None (partially open)
