@@ -7399,3 +7399,11 @@
 12-16 16:21:31 labeled 0 signals with outcomes
 12-16 16:21:34 daily report written
 12-16 16:21:34 bot session end
+12-16 17:21:43 alpaca paper mirror: ON
+12-16 17:21:43 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-16 17:21:43 resumed state from 2026-12-16
+12-16 17:21:43 bot live start (max 5.9h)
+12-16 17:22:03 fill test: 67 fills, avg buy vs next-bar open +0.171%, vs simulator -0.176%
+12-16 17:22:05 labeled 0 signals with outcomes
+12-16 17:22:09 daily report written
+12-16 17:22:09 bot session end
