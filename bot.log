@@ -7212,3 +7212,8 @@
 12-15 16:03:23 labeled 0 signals with outcomes
 12-15 16:03:28 daily report written
 12-15 16:03:28 bot session end
+12-16 01:05:24 alpaca paper mirror: ON
+12-16 01:05:24 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-16 01:05:24 resumed state from 2026-12-15
+12-16 01:05:24 bot live start (max 5.9h)
+12-16 06:59:24 bot session end
