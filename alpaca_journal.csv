@@ -252,3 +252,6 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-16,200,vwap_pullback,FRVO,0.78,7.0,4.0,15.7,,partially open
 2026-12-16,250,ema_bounce,FRVO,-2.56,0.0,0.0,,,no fill
 2026-12-16,350,bull_flag,KLTR,3.5,50.0,25.0,1.15,,partially open
+2026-12-17,200,pm_high_break,BMNR,2.88,11.0,11.0,11.58,3.27,closed
+2026-12-17,550,pm_high_break,BMNR,8.16,32.0,27.0,11.58,,partially open
+2026-12-17,250,orb15,BMNR,1.08,11.0,5.0,11.6755,,partially open

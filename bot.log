@@ -7437,3 +7437,76 @@
 12-17 09:31:35 scan keep SNDK +6.1% rvol 3.0 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
 12-17 09:31:35 scan drop VCX +5.4% rvol 4.0: no news 24h
 12-17 09:31:36 new day universe=['MEI', 'WOLF', 'ICHR', 'IREN', 'APLD', 'CIFR', 'GLXY', 'TEM', 'BMNR', 'VSH', 'MSTR', 'SNDK']
+12-17 09:36:02 [$400/orb5] SIGNAL ICHR: 5-min ORB: green first 5 min, closed above range high 33.93; stop 33.07; size 100%
+12-17 09:36:05 [$400] ALPACA paper bracket x2 sent: 3 ICHR limit 34.13 (ids 2)
+12-17 09:36:02 [$1000/orb5] SIGNAL ICHR: 5-min ORB: green first 5 min, closed above range high 33.93; stop 33.07; size 100%
+12-17 09:36:06 [$1000] ALPACA paper bracket x2 sent: 9 ICHR limit 34.13 (ids 2)
+12-17 09:37:02 [$400] BUY 3 ICHR @ 34.28 stop 33.07 half@35.49 tgt 36.7 | orb5 | 5-min ORB: green first 5 min, closed above range high 33.93 | news: [Google News] Results: Ichor Holdings, Ltd. Exceeded Expecta
+12-17 09:37:02 [$1000] BUY 8 ICHR @ 34.28 stop 33.07 half@35.49 tgt 36.7 | orb5 | 5-min ORB: green first 5 min, closed above range high 33.93 | news: [Google News] Results: Ichor Holdings, Ltd. Exceeded Expecta
+12-17 09:40:03 status 200:watching 250:watching 350:watching 400:pos ICHR 550:watching 1000:pos ICHR
+12-17 09:43:02 [$200/pm_high_break] SIGNAL BMNR: Premarket-high break: closed above PM high 11.57, above VWAP; stop 11.44; size 100%
+12-17 09:43:04 [$200] ALPACA paper bracket x2 sent: 11 BMNR limit 11.61 (ids 2)
+12-17 09:43:02 [$550/pm_high_break] SIGNAL BMNR: Premarket-high break: closed above PM high 11.57, above VWAP; stop 11.44; size 100%
+12-17 09:43:04 [$550] ALPACA paper bracket x2 sent: 32 BMNR limit 11.61 (ids 2)
+12-17 09:44:02 [$200] BUY 12 BMNR @ 11.6 stop 11.44 half@11.76 tgt 11.92 | pm_high_break | Premarket-high break: closed above PM high 11.57, above VWAP | news: [Benzinga] Bitmine Immersion Technologies Announces Halt to 
+12-17 09:44:02 [$550] BUY 34 BMNR @ 11.6 stop 11.44 half@11.76 tgt 11.92 | pm_high_break | Premarket-high break: closed above PM high 11.57, above VWAP | news: [Benzinga] Bitmine Immersion Technologies Announces Halt to 
+12-17 09:45:02 scan keep WOLF +31.3% rvol 31.0 | [Newswire] Dr. Squatch (@drsquatch) - Instagram +8-K
+12-17 09:45:02 scan keep CIFR +18.1% rvol 8.1 | [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000) Interactive Stock C
+12-17 09:45:02 scan keep KYTX +11.9% rvol 4.2 | [Benzinga] Kyverna Therapeutics Announces FDA Acceptance and Priority Review of 
+12-17 09:45:02 scan keep RXT +11.7% rvol 2.4 | [Benzinga] Rackspace Tech Q3 2026 Earnings Call Transcript +8-K
+12-17 09:45:02 scan keep ASTS +10.9% rvol 3.3 | [Benzinga] Deutsche Bank Upgrades AST SpaceMobile to Buy, Maintains Price Target
+12-17 09:45:02 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-17 09:45:02 scan keep NVTS +10.4% rvol 2.9 | [Google News] Navitas Semiconductor (NVTS) Stock Price, Chart & Analysis - www.d
+12-17 09:45:02 scan keep IREN +10.3% rvol 6.7 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+12-17 09:45:02 scan keep GLXY +10.0% rvol 4.4 | [Newswire] Galaxy Gaming Appoints Distinguished Gaming Industry Pioneer John M. 
+12-17 09:45:02 scan keep APLD +9.4% rvol 4.1 | [Benzinga] Soluna Holdings and Applied Digital Form Strategic Partnership for Te
+12-17 09:45:03 scan keep PS +9.3% rvol 2.2 | [Newswire] Public Storage Announces Hiring of Karl Sanft as Chief Operating Offi
+12-17 09:45:03 scan keep BMNR +9.1% rvol 3.8 | [Benzinga] Bitmine Immersion Technologies Announces Halt to Weekly Ethereum Purc
+12-17 09:45:03 scan keep CRWV +9.0% rvol 3.7 | [Benzinga] Nvidia To $200? Here Are 10 Top Analyst Forecasts For Wednesday +8-K
+12-17 09:45:03 scan drop HUT: negative news ([Newswire] Jiko Expands Access to T-Bill Offering - GlobeNewswire)
+12-17 09:45:03 scan keep TTMI +8.6% rvol 2.3 | [Benzinga] TTM Technologies Analysts Cut Their Forecasts Following Q3 Results +8
+12-17 09:45:03 scan keep CSIQ +8.3% rvol 2.6 | [Google News] CSIQ Nov 2026 14.000 call (CSIQ261120C00014000) interactive stock 
+12-17 09:45:04 scan keep ONDS +8.3% rvol 2.4 | [Benzinga] Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Operat
+12-17 09:45:04 scan keep IEP +8.2% rvol 4.7 | [Benzinga] S&P Downgrades Icahn Enterprises Due to Portfolio Performance +8-K
+12-17 09:45:04 scan keep RGTI +7.8% rvol 3.8 | [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF Including Rigetti C
+12-17 09:45:04 scan keep FRVO +7.8% rvol 3.5 | [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & Foti Alerts - GlobeNe
+12-17 09:47:02 [$250/orb15] SIGNAL BMNR: 15-min ORB: closed above 15-min high 11.63, above VWAP; stop 11.48; size 100%
+12-17 09:47:05 [$250] ALPACA paper bracket x2 sent: 11 BMNR limit 11.69 (ids 2)
+12-17 09:48:02 [$250] BUY 12 BMNR @ 11.68 stop 11.48 half@11.88 tgt 12.08 | orb15 | 15-min ORB: closed above 15-min high 11.63, above VWAP | news: [Benzinga] Bitmine Immersion Technologies Announces Halt to 
+12-17 09:50:04 status 200:pos BMNR 250:pos BMNR 350:watching 400:pos ICHR 550:pos BMNR 1000:pos ICHR
+12-17 09:54:02 [$200] HALF OFF 6 BMNR @ 11.76 (+1R), stop to breakeven
+12-17 09:54:04 [$200] ALPACA runner stop moved to 11.61
+12-17 09:54:02 [$550] HALF OFF 17 BMNR @ 11.76 (+1R), stop to breakeven
+12-17 09:54:05 [$550] ALPACA runner stop moved to 11.61
+12-17 09:55:02 [$200] EXIT 6 BMNR @ 11.92 (target) total P&L $2.88
+12-17 09:55:08 [$200] ALPACA result BMNR: sim $2.88 vs alpaca $3.27 (closed)
+12-17 09:55:02 [$250] HALF OFF 6 BMNR @ 11.88 (+1R), stop to breakeven
+12-17 09:55:08 [$250] ALPACA runner stop moved to 11.69
+12-17 09:55:02 [$550] EXIT 17 BMNR @ 11.92 (target) total P&L $8.16
+12-17 09:55:11 [$550] ALPACA result BMNR: sim $8.16 vs alpaca $None (partially open)
+12-17 09:56:02 [$350/hod_break] SIGNAL NVTS: Gap-and-go: +12.5%, based 17 min, broke HOD 7.71 on 1.5x vol; stop 7.6; size 100%
+12-17 09:56:05 [$350] ALPACA paper bracket x2 sent: 16 NVTS limit 7.81 (ids 2)
+12-17 09:57:02 [$350] BUY 17 NVTS @ 7.8 stop 7.60 half@8.0 tgt 8.2 | hod_break | Gap-and-go: +12.5%, based 17 min, broke HOD 7.71 on 1.5x vol | news: [Google News] Navitas Semiconductor (NVTS) Stock Price, Char
+12-17 10:00:03 scan keep WOLF +30.6% rvol 23.1 | [Newswire] Dr. Squatch (@drsquatch) - Instagram +8-K
+12-17 10:00:03 scan keep CIFR +21.9% rvol 8.5 | [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000) Interactive Stock C
+12-17 10:00:03 scan keep RXT +19.0% rvol 2.7 | [Benzinga] Rackspace Tech Q3 2026 Earnings Call Transcript +8-K
+12-17 10:00:03 scan keep ASTS +12.8% rvol 3.0 | [Benzinga] Deutsche Bank Upgrades AST SpaceMobile to Buy, Maintains Price Target
+12-17 10:00:03 scan keep NVTS +12.6% rvol 2.9 | [Google News] Navitas Semiconductor (NVTS) Stock Price, Chart & Analysis - www.d
+12-17 10:00:03 scan keep KMX +12.2% rvol 6.2 | [Benzinga] CarMax Sells $200 Million of Non-Prime Auto Loans to Single Investor 
+12-17 10:00:03 scan keep IREN +11.5% rvol 5.7 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+12-17 10:00:03 scan keep OPEN +11.4% rvol 2.6 | [Newswire] Foot Locker (@footlocker) - Instagram +8-K
+12-17 10:00:03 scan keep GLXY +11.1% rvol 3.7 | [Newswire] Galaxy Gaming Appoints Distinguished Gaming Industry Pioneer John M. 
+12-17 10:00:03 scan drop GEMI +10.1% rvol 3.5: no news 24h
+12-17 10:00:03 scan keep INFQ +9.8% rvol 2.5 | [Benzinga] Infleqtion to Install Sqale Quantum Computer at NVIDIA Accelerated Qu
+12-17 10:00:03 scan keep PS +9.5% rvol 2.2 | [Newswire] Public Storage Announces Hiring of Karl Sanft as Chief Operating Offi
+12-17 10:00:03 scan keep CRWV +9.4% rvol 3.3 | [Benzinga] Nvidia To $200? Here Are 10 Top Analyst Forecasts For Wednesday +8-K
+12-17 10:00:03 scan keep TTMI +9.1% rvol 2.0 | [Benzinga] TTM Technologies Analysts Cut Their Forecasts Following Q3 Results +8
+12-17 10:00:03 scan keep APLD +9.1% rvol 4.0 | [Benzinga] Soluna Holdings and Applied Digital Form Strategic Partnership for Te
+12-17 10:00:03 scan keep ONDS +9.1% rvol 2.1 | [Benzinga] Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Operat
+12-17 10:00:03 scan keep ADTN +9.1% rvol 4.3 | [Benzinga] Telia Estonia Trials Adtran 50G PON Technology
+12-17 10:00:03 scan keep TEM +9.0% rvol 3.7 | [Benzinga] Tempus AI Reports Third Quarter 2026 Financial Results +8-K
+12-17 10:00:03 scan keep BMNR +8.9% rvol 3.7 | [Benzinga] Bitmine Immersion Technologies Announces Halt to Weekly Ethereum Purc
+12-17 10:00:03 scan keep TMC +8.8% rvol 4.8 | [Google News] TMC the metals (TMC) CEO Barron bought 20,000 shares for $33.4K at
+12-17 10:00:09 status 200:done 250:pos BMNR 350:pos NVTS 400:pos ICHR 550:done 1000:pos ICHR
+12-17 10:01:02 [$250] EXIT 6 BMNR @ 11.66 (breakeven) total P&L $1.08
+12-17 10:01:07 [$250] ALPACA result BMNR: sim $1.08 vs alpaca $None (partially open)
