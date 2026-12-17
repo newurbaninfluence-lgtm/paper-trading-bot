@@ -7415,3 +7415,25 @@
 12-16 19:03:48 labeled 0 signals with outcomes
 12-16 19:03:54 daily report written
 12-16 19:03:54 bot session end
+12-17 08:38:21 alpaca paper mirror: ON
+12-17 08:38:21 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-17 08:38:21 resumed state from 2026-12-16
+12-17 08:38:21 bot live start (max 5.9h)
+12-17 09:31:33 market brief written: briefs/2026-12-17.md (25 Benzinga items)
+12-17 09:31:33 scan keep MEI +29.7% rvol 4.3 | [Newswire] Robbins LLP Reminds YRD Investors of the December 28, 2026 - GlobeNew
+12-17 09:31:34 scan keep WOLF +24.0% rvol 16.0 | [Newswire] Dr. Squatch (@drsquatch) - Instagram +8-K
+12-17 09:31:34 scan drop NWCL +12.4% rvol 3.0: no news 24h
+12-17 09:31:34 scan keep ICHR +12.1% rvol 2.2 | [Google News] Results: Ichor Holdings, Ltd. Exceeded Expectations And The Consen
+12-17 09:31:34 scan keep IREN +10.2% rvol 4.1 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+12-17 09:31:34 scan keep APLD +10.1% rvol 2.2 | [Benzinga] Soluna Holdings and Applied Digital Form Strategic Partnership for Te
+12-17 09:31:34 scan keep CIFR +9.6% rvol 2.2 | [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000) Interactive Stock C
+12-17 09:31:34 scan keep GLXY +8.9% rvol 3.3 | [Newswire] Galaxy Gaming Appoints Distinguished Gaming Industry Pioneer John M. 
+12-17 09:31:34 scan keep TEM +8.5% rvol 2.6 | [Benzinga] Tempus AI Reports Third Quarter 2026 Financial Results +8-K
+12-17 09:31:34 scan drop ABSI +8.4% rvol 4.2: no news 24h
+12-17 09:31:34 scan keep BMNR +7.8% rvol 2.3 | [Benzinga] Bitmine Immersion Technologies Announces Halt to Weekly Ethereum Purc
+12-17 09:31:35 scan keep VSH +7.6% rvol 18.2 | [Google News] Vishay Intertechnology climbs 7% amid a broad move higher in chip 
+12-17 09:31:35 scan drop GEMI +6.6% rvol 2.1: no news 24h
+12-17 09:31:35 scan keep MSTR +6.3% rvol 3.4 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
+12-17 09:31:35 scan keep SNDK +6.1% rvol 3.0 | [Benzinga] Morgan Stanley Adjusts Price Target on Sandisk to $218 From $218.75
+12-17 09:31:35 scan drop VCX +5.4% rvol 4.0: no news 24h
+12-17 09:31:36 new day universe=['MEI', 'WOLF', 'ICHR', 'IREN', 'APLD', 'CIFR', 'GLXY', 'TEM', 'BMNR', 'VSH', 'MSTR', 'SNDK']
