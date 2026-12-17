@@ -7510,3 +7510,30 @@
 12-17 10:00:09 status 200:done 250:pos BMNR 350:pos NVTS 400:pos ICHR 550:done 1000:pos ICHR
 12-17 10:01:02 [$250] EXIT 6 BMNR @ 11.66 (breakeven) total P&L $1.08
 12-17 10:01:07 [$250] ALPACA result BMNR: sim $1.08 vs alpaca $None (partially open)
+12-17 10:05:02 [$400] EXIT 3 ICHR @ 33.0 (stop) total P&L $-3.84
+12-17 10:05:07 [$400] ALPACA result ICHR: sim $-3.84 vs alpaca $-3.18 (closed)
+12-17 10:05:02 [$1000] EXIT 8 ICHR @ 33.0 (stop) total P&L $-10.24
+12-17 10:05:10 [$1000] ALPACA result ICHR: sim $-10.24 vs alpaca $-9.54 (closed)
+12-17 10:10:06 status 200:done 250:done 350:pos NVTS 400:done 550:done 1000:done
+12-17 10:15:02 scan keep WOLF +29.9% rvol 16.7 | [Newswire] Dr. Squatch (@drsquatch) - Instagram +8-K
+12-17 10:15:02 scan keep RXT +26.0% rvol 3.0 | [Benzinga] Rackspace Tech Q3 2026 Earnings Call Transcript +8-K
+12-17 10:15:02 scan keep CIFR +19.2% rvol 6.6 | [Google News] CIFR Nov 2026 12.000 put (CIFR261127P00012000) Interactive Stock C
+12-17 10:15:02 scan keep ASTS +13.9% rvol 2.5 | [Benzinga] Deutsche Bank Upgrades AST SpaceMobile to Buy, Maintains Price Target
+12-17 10:15:02 scan keep GLXY +12.7% rvol 3.1 | [Newswire] Galaxy Gaming Appoints Distinguished Gaming Industry Pioneer John M. 
+12-17 10:15:02 scan keep NVTS +12.7% rvol 2.3 | [Google News] Navitas Semiconductor (NVTS) Stock Price, Chart & Analysis - www.d
+12-17 10:15:02 scan keep TEM +12.3% rvol 3.1 | [Benzinga] Tempus AI Reports Third Quarter 2026 Financial Results +8-K
+12-17 10:15:02 scan keep BMNR +11.7% rvol 2.9 | [Benzinga] Bitmine Immersion Technologies Announces Halt to Weekly Ethereum Purc
+12-17 10:15:02 scan drop GEMI +11.5% rvol 3.2: no news 24h
+12-17 10:15:02 scan keep IREN +11.4% rvol 4.3 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+12-17 10:15:02 scan keep KMX +10.9% rvol 5.0 | [Benzinga] CarMax Sells $200 Million of Non-Prime Auto Loans to Single Investor 
+12-17 10:15:03 scan keep LEGN +10.7% rvol 2.6 | [Google News] LEGN Jan 2029 12.500 call (LEGN290119C00012500) interactive stock 
+12-17 10:15:03 scan keep INFQ +10.6% rvol 2.1 | [Benzinga] Infleqtion to Install Sqale Quantum Computer at NVIDIA Accelerated Qu
+12-17 10:15:03 scan keep OPEN +10.3% rvol 2.1 | [Newswire] Foot Locker (@footlocker) - Instagram +8-K
+12-17 10:15:03 scan keep APLD +10.3% rvol 3.2 | [Benzinga] Soluna Holdings and Applied Digital Form Strategic Partnership for Te
+12-17 10:15:03 scan keep PS +10.3% rvol 2.0 | [Newswire] Public Storage Announces Hiring of Karl Sanft as Chief Operating Offi
+12-17 10:15:03 scan keep CRWV +9.6% rvol 2.6 | [Benzinga] Nvidia To $200? Here Are 10 Top Analyst Forecasts For Wednesday +8-K
+12-17 10:15:03 scan keep AGLT +9.3% rvol 3.0 | [Google News] Total debt per share of Agility Robotics, Inc. – NASDAQ:AGLT - Tra
+12-17 10:15:03 scan keep FRVO +9.1% rvol 2.8 | [Newswire] Fervo Energy (FRVO) IPO Investors: Kahn Swick & Foti Alerts - GlobeNe
+12-17 10:15:03 scan drop BKV: negative news (SEC 424B2 filed 2026-12-07 (possible share offering))
+12-17 10:20:05 status 200:done 250:done 350:pos NVTS 400:done 550:done 1000:done
+12-17 10:30:08 status 200:done 250:done 350:pos NVTS 400:done 550:done 1000:done

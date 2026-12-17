@@ -255,3 +255,5 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-17,200,pm_high_break,BMNR,12,11.6,11.44,11.76,11.92,11.92,target,2.88,1.44,1.0,,1,"Premarket-high break: closed above PM high 11.57, above VWAP | news: [Benzinga] Bitmine Immersion Technologies Announces Halt to "
 2026-12-17,550,pm_high_break,BMNR,34,11.6,11.44,11.76,11.92,11.92,target,8.16,1.48,1.0,,1,"Premarket-high break: closed above PM high 11.57, above VWAP | news: [Benzinga] Bitmine Immersion Technologies Announces Halt to "
 2026-12-17,250,orb15,BMNR,12,11.68,11.48,11.88,12.08,11.66,breakeven,1.08,0.43,1.0,,1,"15-min ORB: closed above 15-min high 11.63, above VWAP | news: [Benzinga] Bitmine Immersion Technologies Announces Halt to "
+2026-12-17,400,orb5,ICHR,3,34.28,33.07,35.49,36.7,33.0,stop,-3.84,-0.96,1.0,,1,"5-min ORB: green first 5 min, closed above range high 33.93 | news: [Google News] Results: Ichor Holdings, Ltd. Exceeded Expecta"
+2026-12-17,1000,orb5,ICHR,8,34.28,33.07,35.49,36.7,33.0,stop,-10.24,-1.02,1.0,,1,"5-min ORB: green first 5 min, closed above range high 33.93 | news: [Google News] Results: Ichor Holdings, Ltd. Exceeded Expecta"
