@@ -7596,3 +7596,18 @@
 12-17 17:04:00 labeled 0 signals with outcomes
 12-17 17:04:04 daily report written
 12-17 17:04:04 bot session end
+12-18 08:38:32 alpaca paper mirror: ON
+12-18 08:38:32 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-18 08:38:32 resumed state from 2026-12-17
+12-18 08:38:32 bot live start (max 5.9h)
+12-18 09:31:09 monthly opex day: no new trades (playbook rule)
+12-18 09:31:15 market brief written: briefs/2026-12-18.md (25 Benzinga items)
+12-18 09:31:17 scan keep TRVG +10.1% rvol 5.3 | [Google News] TRVG Breaks Below $3.99 Support - Stock Traders Daily
+12-18 09:31:17 scan keep MEI +9.2% rvol 2.4 | [Newswire] Robbins LLP Reminds YRD Investors of the December 28, 2026 - GlobeNew
+12-18 09:31:17 scan keep NTSK +6.4% rvol 2.9 | [Google News] Netskope (NTSK) is Gaining Serious Wall Street Attention - Yahoo F
+12-18 09:31:18 scan keep CCL +5.6% rvol 4.8 | [Benzinga] Barclays Adjusts Carnival Price Target to $34 From $33 +8-K
+12-18 09:31:19 scan keep HSTM +5.3% rvol 3.2 | [Google News] HSTM Upgraded by Freedom Capital Markets, PT Lowered to $35 - Guru
+12-18 09:31:19 scan keep AA +4.3% rvol 23.3 | [Benzinga] Nasdaq 100 Slides As Micron, SanDisk, CoreWeave Sink: Stock Market To
+12-18 09:31:19 scan keep SKIL +4.3% rvol 6.5 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-18 09:31:19 scan keep NP +4.1% rvol 10.6 | [Newswire] The Resurrection of Zambia's Lower Zambezi National Park - ACCESS New
+12-18 09:31:20 new day universe=['TRVG', 'MEI', 'NTSK', 'CCL', 'HSTM', 'AA', 'SKIL', 'NP']
