@@ -1,6 +1,6 @@
-# Options pattern finder (2026-12-13)
+# Options pattern finder (2026-12-19)
 
-Underlyings: SPY, QQQ, AAPL, NVDA, TSLA, AMZN, META, MSFT, AMD. Period 2024-03-01 to 2026-12-12. **Hunt** before 2025-07-01, **exam** from 2025-07-01 (never seen while hunting).
+Underlyings: SPY, QQQ, AAPL, NVDA, TSLA, AMZN, META, MSFT, AMD. Period 2024-03-01 to 2026-12-18. **Hunt** before 2025-07-01, **exam** from 2025-07-01 (never seen while hunting).
 Every signal buys the nearest at-the-money call (up) or put (down), at real Alpaca historical option prices, entry the next minute.
 Costs: assumed half-spread + fees each side (ETFs 1% of premium, min $0.01; stocks 2.5%, min $0.025). Day trades only: out by 3:50 PM.
 Return = % gained or lost on the premium paid, after costs.
@@ -12,36 +12,36 @@ Engine check: on fake random-walk prices (fairly priced options) the average tra
 
 | # | ETF/stock | Pattern | Expiry | Exit | Hunt trades | Hunt avg | Hunt t | Exam trades | Exam avg | Exam win % | Exam t | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | etf | orb15 | 0dte | stop50_tgt100 | 657 | +1.6% | +0.6 | 726 | -3.8% | 32% | -1.5 | lost on exam |
-| 2 | stock | orb30 | 0dte | stop50_tgt100 | 388 | +1.6% | +0.5 | 874 | -6.1% | 31% | -2.7 | lost on exam |
-| 3 | etf | orb15 | 0dte | stop30_tgt60 | 657 | +0.5% | +0.3 | 726 | -3.9% | 30% | -2.5 | lost on exam |
+| 1 | etf | orb15 | 0dte | stop50_tgt100 | 657 | +1.6% | +0.6 | 736 | -3.5% | 33% | -1.4 | lost on exam |
+| 2 | stock | orb30 | 0dte | stop50_tgt100 | 388 | +1.6% | +0.5 | 891 | -5.6% | 32% | -2.5 | lost on exam |
+| 3 | etf | orb15 | 0dte | stop30_tgt60 | 657 | +0.5% | +0.3 | 736 | -3.7% | 31% | -2.5 | lost on exam |
 | 4 | etf | gap_fade | 0dte | stop50_tgt100 | 85 | +1.2% | +0.2 | 147 | -13.4% | 26% | -2.5 | lost on exam |
-| 5 | etf | orb30 | 0dte | stop50_tgt100 | 639 | +0.2% | +0.1 | 691 | -2.3% | 33% | -0.9 | lost on exam |
-| 6 | etf | orb30 | 0dte | stop50_hold_to_close | 639 | +0.2% | +0.1 | 691 | +4.9% | 24% | +0.9 | weak on hunt |
+| 5 | etf | orb30 | 0dte | stop50_tgt100 | 639 | +0.2% | +0.1 | 699 | -1.8% | 33% | -0.7 | lost on exam |
+| 6 | etf | orb30 | 0dte | stop50_hold_to_close | 639 | +0.2% | +0.1 | 699 | +6.1% | 24% | +1.1 | weak on hunt |
 | 7 | etf | gap_fade | weekly | stop25_tgt50 | 79 | -0.0% | -0.0 | 133 | -3.4% | 40% | -1.5 | lost on exam |
-| 8 | etf | orb15 | 0dte | stop50_hold_to_close | 657 | -0.1% | -0.0 | 726 | -1.5% | 23% | -0.4 | lost on exam |
-| 9 | stock | orb30 | 0dte | stop50_hold_to_close | 388 | -0.3% | -0.1 | 874 | -5.6% | 20% | -1.5 | lost on exam |
+| 8 | etf | orb15 | 0dte | stop50_hold_to_close | 657 | -0.1% | -0.0 | 736 | -0.3% | 24% | -0.1 | lost on exam |
+| 9 | stock | orb30 | 0dte | stop50_hold_to_close | 388 | -0.3% | -0.1 | 891 | -4.3% | 21% | -1.1 | lost on exam |
 | 10 | etf | gap_fade | weekly | stop50_tgt100 | 79 | -0.3% | -0.1 | 133 | -4.8% | 39% | -1.9 | lost on exam |
 | 11 | etf | gap_fade | 0dte | stop50_hold_to_close | 85 | -1.4% | -0.1 | 147 | -14.6% | 16% | -1.7 | lost on exam |
 | 12 | etf | gap_fade | weekly | stop50_hold_to_close | 79 | -0.5% | -0.1 | 133 | -2.9% | 39% | -0.8 | lost on exam |
 | 13 | etf | gap_fade | weekly | stop30_tgt60 | 79 | -0.8% | -0.3 | 133 | -3.9% | 40% | -1.7 | lost on exam |
 | 14 | etf | orb30 | weekly | stop50_hold_to_close | 604 | -0.6% | -0.4 | 652 | -0.4% | 46% | -0.3 | lost on exam |
-| 15 | etf | trend_at_2pm | 0dte | stop50_hold_to_close | 544 | -2.7% | -0.5 | 588 | -10.3% | 26% | -2.7 | lost on exam |
+| 15 | etf | trend_at_2pm | 0dte | stop50_hold_to_close | 544 | -2.7% | -0.5 | 598 | -10.0% | 26% | -2.7 | lost on exam |
 
 ## 0DTE vs weekly (all patterns, exam period)
 
 | Expiry | Trades | Avg return | Win % |
 |---|---|---|---|
-| 0dte | 31456 | -6.9% | 28% |
+| 0dte | 32000 | -6.6% | 28% |
 | weekly | 47604 | -4.2% | 34% |
 
 ## Earnings-size gaps (like Oct 30: Intel, Amazon)
 
 | Pattern | Expiry | Trades | Avg return | Win % |
 |---|---|---|---|---|
-| big_gap_bounce | 0dte | 65 | -16.1% | 14% |
+| big_gap_bounce | 0dte | 66 | -16.6% | 14% |
 | big_gap_bounce | weekly | 90 | +4.0% | 41% |
-| big_gap_follow | 0dte | 49 | -6.5% | 18% |
+| big_gap_follow | 0dte | 50 | +0.5% | 20% |
 | big_gap_follow | weekly | 77 | -11.0% | 34% |
 
 Best exam result of ANY combo (hindsight only, not a pick): +72.5%.
