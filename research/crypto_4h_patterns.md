@@ -1,6 +1,6 @@
-# Crypto pattern finder, 4h bars (2026-12-13)
+# Crypto pattern finder, 4h bars (2026-12-19)
 
-Data: 4h bars, 2022-02-19 to 2026-12-13, 8 markets (AVAXUSD, BTCUSD, DOGEUSD, ETHUSD, LINKUSD, LTCUSD, SOLUSD, XRPUSD).
+Data: 4h bars, 2022-02-19 to 2026-12-19, 8 markets (AVAXUSD, BTCUSD, DOGEUSD, ETHUSD, LINKUSD, LTCUSD, SOLUSD, XRPUSD).
 **Hunt** period: before 2025-01-01. **Exam** period: 2025-01-01 on (never seen while hunting).
 Costs: 0.30% per side (Alpaca crypto fee + slippage), long only (Alpaca can't short crypto).
 Rules tested: 306. R = profit in units of the risk per trade (1R = the stop distance). Net = after costs.
@@ -14,24 +14,24 @@ Luck check: on fake random-walk data this finder still lets roughly 1 rule in 20
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | breakout_12bars | with_trend | long | stop3_trail_exit_below_ema50 | 477 | +0.355 | +1.9 | 360 | +0.171 | +0.036 | 24% | +0.3 | 5/8 | weak on hunt |
 | 2 | big_move_4bars_3.0atr_follow | with_trend | long | stop3_trail_exit_below_ema50 | 184 | +0.997 | +1.8 | 144 | +0.325 | +0.201 | 33% | +1.1 | 5/8 | weak on hunt |
-| 3 | big_move_4bars_3.0atr_follow | any | long | stop3_trail_exit_below_ema50 | 249 | +0.767 | +1.8 | 213 | +0.141 | +0.020 | 27% | +0.1 | 4/8 | weak on hunt |
+| 3 | big_move_4bars_3.0atr_follow | any | long | stop3_trail_exit_below_ema50 | 249 | +0.767 | +1.8 | 214 | +0.141 | +0.019 | 27% | +0.1 | 4/8 | weak on hunt |
 | 4 | big_move_4bars_1.5atr_follow | with_trend | long | stop3_trail_exit_below_ema50 | 551 | +0.334 | +1.8 | 426 | +0.136 | +0.007 | 24% | +0.1 | 5/8 | weak on hunt |
 | 5 | breakout_96bars | with_trend | long | stop3_trail_exit_below_ema50 | 213 | +0.675 | +1.7 | 137 | +0.200 | +0.082 | 33% | +0.5 | 6/8 | weak on hunt |
 | 6 | breakout_24bars | with_trend | long | stop3_trail_exit_below_ema50 | 366 | +0.403 | +1.7 | 260 | +0.224 | +0.096 | 28% | +0.7 | 6/8 | weak on hunt |
 | 7 | big_move_12bars_1.5atr_follow | with_trend | long | stop3_trail_exit_below_ema50 | 396 | +0.375 | +1.7 | 276 | +0.186 | +0.054 | 27% | +0.5 | 6/8 | weak on hunt |
-| 8 | breakout_96bars | any | long | stop3_trail_exit_below_ema50 | 227 | +0.660 | +1.7 | 147 | +0.181 | +0.062 | 32% | +0.4 | 6/8 | weak on hunt |
+| 8 | breakout_96bars | any | long | stop3_trail_exit_below_ema50 | 227 | +0.660 | +1.7 | 148 | +0.181 | +0.063 | 32% | +0.4 | 6/8 | weak on hunt |
 | 9 | big_move_24bars_1.5atr_follow | with_trend | long | stop3_trail_exit_below_ema50 | 317 | +0.415 | +1.6 | 198 | +0.197 | +0.068 | 30% | +0.5 | 7/8 | weak on hunt |
 | 10 | breakout_48bars | with_trend | long | stop3_trail_exit_below_ema50 | 269 | +0.496 | +1.6 | 190 | +0.183 | +0.063 | 31% | +0.5 | 4/8 | weak on hunt |
-| 11 | big_move_12bars_1.5atr_follow | any | long | stop3_trail_exit_below_ema50 | 635 | +0.261 | +1.5 | 532 | +0.011 | -0.109 | 21% | -1.7 | 1/8 | lost on exam |
-| 12 | big_move_24bars_1.5atr_follow | any | long | stop3_trail_exit_below_ema50 | 465 | +0.259 | +1.5 | 331 | +0.029 | -0.093 | 23% | -1.1 | 2/8 | lost on exam |
-| 13 | breakout_24bars | any | long | stop3_trail_exit_below_ema50 | 548 | +0.298 | +1.4 | 453 | +0.013 | -0.109 | 21% | -1.3 | 1/8 | lost on exam |
-| 14 | breakout_48bars | any | long | stop3_trail_exit_below_ema50 | 345 | +0.448 | +1.4 | 244 | +0.094 | -0.025 | 27% | -0.2 | 4/8 | lost on exam |
+| 11 | big_move_12bars_1.5atr_follow | any | long | stop3_trail_exit_below_ema50 | 635 | +0.261 | +1.5 | 540 | +0.011 | -0.108 | 21% | -1.7 | 1/8 | lost on exam |
+| 12 | big_move_24bars_1.5atr_follow | any | long | stop3_trail_exit_below_ema50 | 465 | +0.259 | +1.5 | 336 | +0.026 | -0.096 | 23% | -1.1 | 2/8 | lost on exam |
+| 13 | breakout_24bars | any | long | stop3_trail_exit_below_ema50 | 548 | +0.298 | +1.4 | 461 | +0.013 | -0.108 | 22% | -1.3 | 1/8 | lost on exam |
+| 14 | breakout_48bars | any | long | stop3_trail_exit_below_ema50 | 345 | +0.448 | +1.4 | 249 | +0.091 | -0.027 | 28% | -0.2 | 4/8 | lost on exam |
 | 15 | breakout_96bars | with_trend | long | stop2_hold24bars | 299 | +0.579 | +1.4 | 175 | +0.384 | +0.208 | 34% | +1.2 | 6/8 | weak on hunt |
 
 ## Reality check
 
 - Rules positive on the hunt (after costs): 61 of 261.
-- Of those, still positive on the exam: 26.
+- Of those, still positive on the exam: 25.
 - Best exam result of ANY rule (pure hindsight, for comparison only): +0.993R (big_move_12bars_3.0atr_follow). Picking from the exam itself is the curve-fitting trap.
-- Average rule before costs on the exam: +0.030R; after costs: -0.141R.
-- Buy and hold over the exam period: AVAXUSD -84%, BTCUSD -48%, DOGEUSD -85%, ETHUSD -55%, LINKUSD -64%, LTCUSD -62%, SOLUSD -69%, XRPUSD -62%.
+- Average rule before costs on the exam: +0.031R; after costs: -0.140R.
+- Buy and hold over the exam period: AVAXUSD -83%, BTCUSD -50%, DOGEUSD -84%, ETHUSD -54%, LINKUSD -61%, LTCUSD -58%, SOLUSD -68%, XRPUSD -62%.

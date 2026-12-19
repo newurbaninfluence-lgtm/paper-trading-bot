@@ -1,4 +1,4 @@
-# Forex pattern finder, 4h bars (2026-12-13)
+# Forex pattern finder, 4h bars (2026-12-19)
 
 Data: 4h bars, 2023-03-09 to 2026-11-13, 5 markets (AUDUSD, EURUSD, GBPUSD, USDCAD, USDJPY).
 **Hunt** period: before 2025-11-01. **Exam** period: 2025-11-01 on (never seen while hunting).
