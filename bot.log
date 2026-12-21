@@ -7765,3 +7765,36 @@
 12-21 10:00:02 [$350] BUY 69 PETS @ 1.04 stop 0.99 half@1.09 tgt 1.14 | bull_flag | Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01 | news: [Benzinga] SilverCape Investments Proposes $1.50 Per Share B
 12-21 10:00:02 [$550] BUY 109 PETS @ 1.04 stop 0.99 half@1.09 tgt 1.14 | bull_flag | Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01 | news: [Benzinga] SilverCape Investments Proposes $1.50 Per Share B
 12-21 10:00:04 status 200:watching 250:watching 350:pos PETS 400:done 550:pos PETS 1000:done
+12-21 10:09:02 [$200/vwap_pullback] SIGNAL CARS: VWAP pullback: +32.7%, dipped to VWAP 17.01, reclaimed with green bar; stop 17.0; size 100%
+12-21 10:09:05 [$200] ALPACA paper bracket x2 sent: 11 CARS limit 17.05 (ids 2)
+12-21 10:10:02 [$200] BUY 11 CARS @ 17.05 stop 17.00 half@17.1 tgt 17.15 | vwap_pullback | VWAP pullback: +32.7%, dipped to VWAP 17.01, reclaimed with green bar | news: [Benzinga] Capital One to Acquire Cars.com for $993 Million 
+12-21 10:10:03 status 200:pos CARS 250:watching 350:pos PETS 400:done 550:pos PETS 1000:done
+12-21 10:12:02 [$250/ema_bounce] SIGNAL ANGX: 9/21 EMA bounce: tagged 21 EMA 5.10, closed back over 9 EMA; stop 5.06; size 100%
+12-21 10:12:05 [$250] ALPACA paper bracket x2 sent: 27 ANGX limit 5.15 (ids 2)
+12-21 10:13:02 [$250] BUY 35 ANGX @ 5.13 stop 5.06 half@5.2 tgt 5.27 | ema_bounce | 9/21 EMA bounce: tagged 21 EMA 5.10, closed back over 9 EMA | news: [Benzinga] Angel Studios Q3 2026 Earnings Call Transcript +8
+12-21 10:15:02 scan keep CARS +32.9% rvol 24.8 | [Benzinga] Capital One to Acquire Cars.com for $993 Million +8-K
+12-21 10:15:02 scan keep SKIL +29.4% rvol 6.9 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-21 10:15:02 scan keep ASTS +25.5% rvol 10.9 | [Benzinga] Deutsche Bank Upgrades AST SpaceMobile to Buy, Maintains Price Target
+12-21 10:15:02 scan keep SANA +18.6% rvol 9.2 | [Google News] A type 1 diabetes graft kept working without immune suppression in
+12-21 10:15:02 scan keep KNOP +18.4% rvol 29.4 | [Newswire] KNOT Offshore Partners LP Receives Buyout Offer from Knutsen NYK Offs
+12-21 10:15:02 scan keep PETS +14.2% rvol 161.7 | [Benzinga] SilverCape Investments Proposes $1.50 Per Share Buyout of PetMed Expr
+12-21 10:15:02 scan keep BYND +13.1% rvol 6.6 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-21 10:15:02 scan keep ONDS +12.4% rvol 4.2 | [Benzinga] Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Operat
+12-21 10:15:02 scan drop SND +11.6% rvol 2.4: no news 24h
+12-21 10:15:02 scan keep XE +10.8% rvol 12.7 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-21 10:15:03 scan keep LX +10.6% rvol 5.4 | [Newswire] Nominations Announced for the 14th Annual Make-Up Artists & Hair Styl
+12-21 10:15:03 scan keep AGLT +9.9% rvol 7.6 | [Google News] Total debt per share of Agility Robotics, Inc. – NASDAQ:AGLT - Tra
+12-21 10:15:03 scan keep BIOA +9.9% rvol 2.7 | [Google News] BIOA261218P00002500 Interactive Stock Chart | BIOA Dec 2026 2.500 
+12-21 10:15:03 scan keep PONY +9.6% rvol 3.5 | [Benzinga] Pony.ai Reports Third Quarter 2026 Financial Results
+12-21 10:15:03 scan keep ANGX +8.8% rvol 6.2 | [Benzinga] Angel Studios Q3 2026 Earnings Call Transcript +8-K
+12-21 10:15:03 scan keep SRL +8.8% rvol 11.1 | [Google News] Scully Royalty Ltd. Announces Proxy Materials for Extraordinary Ge
+12-21 10:15:03 scan keep HSAI +8.6% rvol 4.3 | [Newswire] Hesai Group to Report Third Quarter 2026 Financial Results on Tuesday
+12-21 10:15:03 scan keep XPEV +8.4% rvol 5.6 | [Google News] XPEV Stock Climbs As Paris G9L Launch Fuels Global Ambitions - Tim
+12-21 10:15:03 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-21 10:15:03 scan keep SLDP +7.2% rvol 4.2 | [Benzinga] Solid Power Reports Third-Quarter 2026 Financial Results and Operatio
+12-21 10:16:02 [$250] EXIT 35 ANGX @ 5.03 (stop) total P&L $-3.5
+12-21 10:16:07 [$250] ALPACA result ANGX: sim $-3.5 vs alpaca $-1.89 (closed)
+12-21 10:20:04 status 200:pos CARS 250:done 350:pos PETS 400:done 550:pos PETS 1000:done
+12-21 10:30:05 status 200:pos CARS 250:done 350:pos PETS 400:done 550:pos PETS 1000:done
+12-21 10:32:02 [$200] HALF OFF 5 CARS @ 17.1 (+1R), stop to breakeven
+12-21 10:32:05 [$200] ALPACA runner stop moved to 17.05
