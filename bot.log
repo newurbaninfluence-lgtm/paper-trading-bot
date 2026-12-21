@@ -7700,3 +7700,68 @@
 12-21 09:31:38 scan keep RDW +6.9% rvol 2.4 | [Benzinga] Redwire Subsidiary SpaceMD Achieves Vascular Tissue Bioprint in Micro
 12-21 09:31:38 scan keep TMC +6.9% rvol 2.5 | [Google News] TMC the metals (TMC) CEO Barron bought 20,000 shares for $33.4K at
 12-21 09:31:39 new day universe=['CARS', 'ASTS', 'SKIL', 'PETS', 'AUTL', 'XE', 'SANA', 'BYND', 'ONDS', 'MLYS', 'SMR', 'SLDP']
+12-21 09:37:02 [$400/orb5] SIGNAL SANA: 5-min ORB: green first 5 min, closed above range high 2.72; stop 2.66; size 100%
+12-21 09:37:05 [$400] ALPACA paper bracket x2 sent: 36 SANA limit 2.77 (ids 2)
+12-21 09:37:02 [$1000/orb5] SIGNAL SANA: 5-min ORB: green first 5 min, closed above range high 2.72; stop 2.66; size 100%
+12-21 09:37:06 [$1000] ALPACA paper bracket x2 sent: 90 SANA limit 2.77 (ids 2)
+12-21 09:38:02 [$400] BUY 36 SANA @ 2.77 stop 2.66 half@2.88 tgt 2.99 | orb5 | 5-min ORB: green first 5 min, closed above range high 2.72 | news: [Google News] A type 1 diabetes graft kept working without i
+12-21 09:38:02 [$1000] BUY 90 SANA @ 2.77 stop 2.66 half@2.88 tgt 2.99 | orb5 | 5-min ORB: green first 5 min, closed above range high 2.72 | news: [Google News] A type 1 diabetes graft kept working without i
+12-21 09:39:02 [$400] HALF OFF 18 SANA @ 2.88 (+1R), stop to breakeven
+12-21 09:39:04 alpaca PATCH /orders/c0f6869d-fb94-4cbb-aba4-fc7566b56209 -> 422 b'{"base_price":"2.77","code":42210000,"message":"stop_loss.stop_price must be \\u003c= base_price - 0.01"}'
+12-21 09:39:04 [$400] ALPACA runner stop moved to 2.77
+12-21 09:39:02 [$1000] HALF OFF 45 SANA @ 2.88 (+1R), stop to breakeven
+12-21 09:39:05 alpaca PATCH /orders/d511b6b7-8974-435f-acfc-308adb2d4d35 -> 422 b'{"base_price":"2.77","code":42210000,"message":"stop_loss.stop_price must be \\u003c= base_price - 0.01"}'
+12-21 09:39:05 [$1000] ALPACA runner stop moved to 2.77
+12-21 09:40:06 status 200:watching 250:watching 350:watching 400:pos SANA 550:watching 1000:pos SANA
+12-21 09:42:02 [$400] EXIT 18 SANA @ 2.75 (breakeven) total P&L $1.62
+12-21 09:42:06 [$400] ALPACA result SANA: sim $1.62 vs alpaca $None (partially open)
+12-21 09:42:02 [$1000] EXIT 45 SANA @ 2.75 (breakeven) total P&L $4.05
+12-21 09:42:09 [$1000] ALPACA result SANA: sim $4.05 vs alpaca $None (partially open)
+12-21 09:45:02 scan keep CARS +32.9% rvol 41.1 | [Benzinga] Capital One to Acquire Cars.com for $993 Million +8-K
+12-21 09:45:02 scan keep SKIL +27.9% rvol 8.4 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-21 09:45:02 scan keep ASTS +22.0% rvol 15.3 | [Benzinga] Deutsche Bank Upgrades AST SpaceMobile to Buy, Maintains Price Target
+12-21 09:45:02 scan keep SANA +21.0% rvol 10.6 | [Google News] A type 1 diabetes graft kept working without immune suppression in
+12-21 09:45:03 scan keep KNOP +17.5% rvol 46.5 | [Newswire] KNOT Offshore Partners LP Receives Buyout Offer from Knutsen NYK Offs
+12-21 09:45:03 scan keep BYND +16.7% rvol 9.5 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-21 09:45:03 scan keep XE +14.8% rvol 19.3 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-21 09:45:03 scan keep ONDS +13.8% rvol 6.6 | [Benzinga] Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Operat
+12-21 09:45:03 scan keep PETS +13.8% rvol 361.1 | [Benzinga] SilverCape Investments Proposes $1.50 Per Share Buyout of PetMed Expr
+12-21 09:45:03 scan keep CANG +12.7% rvol 6.1 | [Newswire] TheEnergyMag | Energy, Compute, Markets, Stocks, Analysis, AI - TheEn
+12-21 09:45:03 scan keep CABO +11.7% rvol 4.4 | [Newswire] Intelligence For You: Phemex Celebrates 7th Anniversary with the Laun
+12-21 09:45:03 scan keep AGLT +10.3% rvol 10.1 | [Google News] Total debt per share of Agility Robotics, Inc. – NASDAQ:AGLT - Tra
+12-21 09:45:03 scan keep ANGX +9.6% rvol 8.6 | [Benzinga] Angel Studios Q3 2026 Earnings Call Transcript +8-K
+12-21 09:45:03 scan keep TRVG +9.4% rvol 6.2 | [Google News] TRVG Breaks Below $3.99 Support - Stock Traders Daily
+12-21 09:45:03 scan keep XPEV +8.0% rvol 8.8 | [Google News] XPEV Stock Climbs As Paris G9L Launch Fuels Global Ambitions - Tim
+12-21 09:45:03 scan keep SLDP +7.9% rvol 7.0 | [Benzinga] Solid Power Reports Third-Quarter 2026 Financial Results and Operatio
+12-21 09:45:04 scan drop SND +7.5% rvol 2.3: no news 24h
+12-21 09:45:04 scan keep HSAI +7.5% rvol 5.3 | [Newswire] Hesai Group to Report Third Quarter 2026 Financial Results on Tuesday
+12-21 09:45:04 scan keep ALM +7.2% rvol 2.6 | [Benzinga] Almonty Industries Announces Sangdong Tungsten Plant Reaches Steady-S
+12-21 09:45:04 scan keep TEM +7.1% rvol 2.7 | [Benzinga] Tempus AI Reports Third Quarter 2026 Financial Results +8-K
+12-21 09:50:04 status 200:watching 250:watching 350:watching 400:done 550:watching 1000:done
+12-21 09:59:02 [$350/bull_flag] SIGNAL PETS: Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01; stop 0.99; size 100%
+12-21 09:59:04 [$350] ALPACA paper bracket x2 sent: 50 PETS limit 1.06 (ids 2)
+12-21 09:59:02 [$550/bull_flag] SIGNAL PETS: Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01; stop 0.99; size 100%
+12-21 09:59:05 [$550] ALPACA paper bracket x2 sent: 78 PETS limit 1.06 (ids 2)
+12-21 10:00:02 scan keep SKIL +35.4% rvol 7.7 | [Google News] SKIL Infrastructure posts ₹2,59,684.19 lakh FY26 loss, audit quali
+12-21 10:00:02 scan keep CARS +32.7% rvol 33.8 | [Benzinga] Capital One to Acquire Cars.com for $993 Million +8-K
+12-21 10:00:02 scan keep SANA +19.7% rvol 11.3 | [Google News] A type 1 diabetes graft kept working without immune suppression in
+12-21 10:00:02 scan keep ASTS +19.5% rvol 12.9 | [Benzinga] Deutsche Bank Upgrades AST SpaceMobile to Buy, Maintains Price Target
+12-21 10:00:02 scan keep KNOP +17.7% rvol 39.0 | [Newswire] KNOT Offshore Partners LP Receives Buyout Offer from Knutsen NYK Offs
+12-21 10:00:02 scan keep PETS +14.3% rvol 239.3 | [Benzinga] SilverCape Investments Proposes $1.50 Per Share Buyout of PetMed Expr
+12-21 10:00:02 scan keep CANG +11.5% rvol 4.7 | [Newswire] TheEnergyMag | Energy, Compute, Markets, Stocks, Analysis, AI - TheEn
+12-21 10:00:02 scan keep BYND +10.6% rvol 8.8 | [Google News] BYND Nov 2026 11.500 put (BYND261127P00011500) Interactive Stock C
+12-21 10:00:02 scan drop SND +10.1% rvol 2.3: no news 24h
+12-21 10:00:02 scan keep ONDS +10.0% rvol 5.5 | [Benzinga] Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Operat
+12-21 10:00:02 scan keep TRVG +9.3% rvol 4.7 | [Google News] TRVG Breaks Below $3.99 Support - Stock Traders Daily
+12-21 10:00:02 scan keep ANGX +9.2% rvol 7.8 | [Benzinga] Angel Studios Q3 2026 Earnings Call Transcript +8-K
+12-21 10:00:02 scan keep HSAI +8.0% rvol 5.2 | [Newswire] Hesai Group to Report Third Quarter 2026 Financial Results on Tuesday
+12-21 10:00:02 scan keep XE +7.9% rvol 16.5 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-21 10:00:02 scan keep XPEV +7.8% rvol 7.3 | [Google News] XPEV Stock Climbs As Paris G9L Launch Fuels Global Ambitions - Tim
+12-21 10:00:02 scan keep TEM +7.6% rvol 2.6 | [Benzinga] Tempus AI Reports Third Quarter 2026 Financial Results +8-K
+12-21 10:00:02 scan keep SLDP +7.2% rvol 5.3 | [Benzinga] Solid Power Reports Third-Quarter 2026 Financial Results and Operatio
+12-21 10:00:02 scan keep DNA +7.2% rvol 2.4 | [Newswire] MyHeritage Establishes Scientific Advisory Board to Support the Expan
+12-21 10:00:02 scan keep RBLX +6.9% rvol 2.2 | [Benzinga] BofA and Morgan Stanley Update Roblox Ratings and Price Targets
+12-21 10:00:02 scan drop SLQT +6.8% rvol 2.3: no news 24h
+12-21 10:00:02 [$350] BUY 69 PETS @ 1.04 stop 0.99 half@1.09 tgt 1.14 | bull_flag | Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01 | news: [Benzinga] SilverCape Investments Proposes $1.50 Per Share B
+12-21 10:00:02 [$550] BUY 109 PETS @ 1.04 stop 0.99 half@1.09 tgt 1.14 | bull_flag | Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01 | news: [Benzinga] SilverCape Investments Proposes $1.50 Per Share B
+12-21 10:00:04 status 200:watching 250:watching 350:pos PETS 400:done 550:pos PETS 1000:done

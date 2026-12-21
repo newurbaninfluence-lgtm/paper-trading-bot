@@ -258,3 +258,5 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-17,400,orb5,ICHR,-3.84,3.0,3.0,34.11,-3.18,closed
 2026-12-17,1000,orb5,ICHR,-10.24,9.0,9.0,34.11,-9.54,closed
 2026-12-17,350,hod_break,NVTS,-4.25,16.0,16.0,7.79,-3.2,closed
+2026-12-21,400,orb5,SANA,1.62,36.0,0.0,2.77,,partially open
+2026-12-21,1000,orb5,SANA,4.05,90.0,0.0,2.7662,,partially open
