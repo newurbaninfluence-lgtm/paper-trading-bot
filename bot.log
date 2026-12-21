@@ -7807,3 +7807,6 @@
 12-21 10:51:02 [$550] EXIT 109 PETS @ 0.97 (stop) total P&L $-7.63
 12-21 10:51:09 [$550] ALPACA result PETS: sim $-7.63 vs alpaca $-3.81 (closed)
 12-21 11:00:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-21 11:10:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-21 11:20:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-21 11:30:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
