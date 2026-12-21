@@ -261,3 +261,6 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-21,400,orb5,SANA,36,2.77,2.66,2.88,2.99,2.75,breakeven,1.62,0.4,1.0,,1,"5-min ORB: green first 5 min, closed above range high 2.72 | news: [Google News] A type 1 diabetes graft kept working without i"
 2026-12-21,1000,orb5,SANA,90,2.77,2.66,2.88,2.99,2.75,breakeven,4.05,0.4,1.0,,1,"5-min ORB: green first 5 min, closed above range high 2.72 | news: [Google News] A type 1 diabetes graft kept working without i"
 2026-12-21,250,ema_bounce,ANGX,35,5.13,5.06,5.2,5.27,5.03,stop,-3.5,-1.4,1.0,,1,"9/21 EMA bounce: tagged 21 EMA 5.10, closed back over 9 EMA | news: [Benzinga] Angel Studios Q3 2026 Earnings Call Transcript +8"
+2026-12-21,200,vwap_pullback,CARS,11,17.05,17.0,17.1,17.15,17.02,breakeven,0.07,0.04,1.0,,1,"VWAP pullback: +32.7%, dipped to VWAP 17.01, reclaimed with green bar | news: [Benzinga] Capital One to Acquire Cars.com for $993 Million "
+2026-12-21,350,bull_flag,PETS,69,1.04,0.99,1.09,1.14,0.97,stop,-4.83,-1.38,1.0,,1,"Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01 | news: [Benzinga] SilverCape Investments Proposes $1.50 Per Share B"
+2026-12-21,550,bull_flag,PETS,109,1.04,0.99,1.09,1.14,0.97,stop,-7.63,-1.39,1.0,,1,"Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01 | news: [Benzinga] SilverCape Investments Proposes $1.50 Per Share B"

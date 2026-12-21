@@ -7798,3 +7798,12 @@
 12-21 10:30:05 status 200:pos CARS 250:done 350:pos PETS 400:done 550:pos PETS 1000:done
 12-21 10:32:02 [$200] HALF OFF 5 CARS @ 17.1 (+1R), stop to breakeven
 12-21 10:32:05 [$200] ALPACA runner stop moved to 17.05
+12-21 10:40:02 [$200] EXIT 6 CARS @ 17.02 (breakeven) total P&L $0.07
+12-21 10:40:06 [$200] ALPACA result CARS: sim $0.07 vs alpaca $None (partially open)
+12-21 10:40:06 status 200:done 250:done 350:pos PETS 400:done 550:pos PETS 1000:done
+12-21 10:50:05 status 200:done 250:done 350:pos PETS 400:done 550:pos PETS 1000:done
+12-21 10:51:02 [$350] EXIT 69 PETS @ 0.97 (stop) total P&L $-4.83
+12-21 10:51:06 [$350] ALPACA result PETS: sim $-4.83 vs alpaca $-2.44 (closed)
+12-21 10:51:02 [$550] EXIT 109 PETS @ 0.97 (stop) total P&L $-7.63
+12-21 10:51:09 [$550] ALPACA result PETS: sim $-7.63 vs alpaca $-3.81 (closed)
+12-21 11:00:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
