@@ -7877,3 +7877,20 @@
 12-21 19:35:08 labeled 0 signals with outcomes
 12-21 19:35:12 daily report written
 12-21 19:35:12 bot session end
+12-22 08:38:19 alpaca paper mirror: ON
+12-22 08:38:19 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-22 08:38:19 resumed state from 2026-12-21
+12-22 08:38:19 bot live start (max 5.9h)
+12-22 09:31:29 market brief written: briefs/2026-12-22.md (25 Benzinga items)
+12-22 09:31:29 scan keep PEPG +19.8% rvol 3.3 | [Benzinga] PepGen Reports Third Quarter 2026 Financial Results and Recent Corpor
+12-22 09:31:30 scan keep XRX +15.0% rvol 19.1 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-22 09:31:30 scan keep FLO +11.0% rvol 2.6 | [Benzinga] Flowers Foods Announces Amendments to Credit Agreements
+12-22 09:31:30 scan keep UAMY +8.3% rvol 3.6 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-22 09:31:30 scan keep DAVA +7.1% rvol 6.4 | [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors Encouraged - GlobeNew
+12-22 09:31:31 scan drop NOVTU +5.9% rvol 5.5: no news 24h
+12-22 09:31:31 scan drop MP: negative news ([Newswire] Ardagh Metal Packaging S.A. Launches €1,250 Million Senior )
+12-22 09:31:32 scan keep BTGO +5.6% rvol 2.2 | [Benzinga] BitGo Announces Post-Quantum Security Roadmap
+12-22 09:31:32 scan keep FOA +5.5% rvol 2.5 | [Google News] Understanding Momentum Shifts in (FOA) - Stock Traders Daily +8-K
+12-22 09:31:33 scan drop VALN +5.1% rvol 3.4: no news 24h
+12-22 09:31:33 scan keep AMRZ +4.8% rvol 4.5 | [Benzinga] Elliott Investment Management Discloses 3.26% Stake in Amrize Ltd
+12-22 09:31:35 new day universe=['PEPG', 'XRX', 'FLO', 'UAMY', 'DAVA', 'BTGO', 'FOA', 'AMRZ']
