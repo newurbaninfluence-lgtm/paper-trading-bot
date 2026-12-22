@@ -264,3 +264,5 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-21,200,vwap_pullback,CARS,11,17.05,17.0,17.1,17.15,17.02,breakeven,0.07,0.04,1.0,,1,"VWAP pullback: +32.7%, dipped to VWAP 17.01, reclaimed with green bar | news: [Benzinga] Capital One to Acquire Cars.com for $993 Million "
 2026-12-21,350,bull_flag,PETS,69,1.04,0.99,1.09,1.14,0.97,stop,-4.83,-1.38,1.0,,1,"Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01 | news: [Benzinga] SilverCape Investments Proposes $1.50 Per Share B"
 2026-12-21,550,bull_flag,PETS,109,1.04,0.99,1.09,1.14,0.97,stop,-7.63,-1.39,1.0,,1,"Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01 | news: [Benzinga] SilverCape Investments Proposes $1.50 Per Share B"
+2026-12-22,400,orb5,UAMY,44,2.47,2.38,2.56,2.65,2.36,stop,-4.84,-1.21,1.0,,1,"5-min ORB: green first 5 min, closed above range high 2.43 | news: [Benzinga] United States Antimony Corporation Announces Thir"
+2026-12-22,1000,orb5,UAMY,111,2.47,2.38,2.56,2.65,2.36,stop,-12.21,-1.22,1.0,,1,"5-min ORB: green first 5 min, closed above range high 2.43 | news: [Benzinga] United States Antimony Corporation Announces Thir"

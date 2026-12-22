@@ -7894,3 +7894,51 @@
 12-22 09:31:33 scan drop VALN +5.1% rvol 3.4: no news 24h
 12-22 09:31:33 scan keep AMRZ +4.8% rvol 4.5 | [Benzinga] Elliott Investment Management Discloses 3.26% Stake in Amrize Ltd
 12-22 09:31:35 new day universe=['PEPG', 'XRX', 'FLO', 'UAMY', 'DAVA', 'BTGO', 'FOA', 'AMRZ']
+12-22 09:37:02 [$400/orb5] SIGNAL UAMY: 5-min ORB: green first 5 min, closed above range high 2.43; stop 2.38; size 100%
+12-22 09:37:04 [$400] ALPACA paper bracket x2 sent: 38 UAMY limit 2.48 (ids 2)
+12-22 09:37:02 [$1000/orb5] SIGNAL UAMY: 5-min ORB: green first 5 min, closed above range high 2.43; stop 2.38; size 100%
+12-22 09:37:04 [$1000] ALPACA paper bracket x2 sent: 95 UAMY limit 2.48 (ids 2)
+12-22 09:38:02 [$400] BUY 44 UAMY @ 2.47 stop 2.38 half@2.56 tgt 2.65 | orb5 | 5-min ORB: green first 5 min, closed above range high 2.43 | news: [Benzinga] United States Antimony Corporation Announces Thir
+12-22 09:38:02 [$1000] BUY 111 UAMY @ 2.47 stop 2.38 half@2.56 tgt 2.65 | orb5 | 5-min ORB: green first 5 min, closed above range high 2.43 | news: [Benzinga] United States Antimony Corporation Announces Thir
+12-22 09:40:04 status 200:watching 250:watching 350:watching 400:pos UAMY 550:watching 1000:pos UAMY
+12-22 09:45:03 scan keep KLXE +28.0% rvol 115.3 | [Benzinga] KLX Energy Services Announces $10.0 Million Share Repurchase Program 
+12-22 09:45:03 scan keep DAVA +27.1% rvol 20.6 | [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors Encouraged - GlobeNew
+12-22 09:45:03 scan keep PEPG +15.5% rvol 5.2 | [Benzinga] PepGen Reports Third Quarter 2026 Financial Results and Recent Corpor
+12-22 09:45:03 scan keep XRX +15.0% rvol 32.7 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-22 09:45:03 scan keep UAMY +13.4% rvol 7.9 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-22 09:45:03 scan keep FLO +10.6% rvol 6.1 | [Benzinga] Flowers Foods Announces Amendments to Credit Agreements
+12-22 09:45:03 scan drop MP: negative news ([Newswire] Ardagh Metal Packaging S.A. Launches €1,250 Million Senior )
+12-22 09:45:03 scan keep XTND +7.3% rvol 2.7 | [Benzinga] XTEND AI Robotics Reports Preliminary 9M Sales Of ~$24.5-$26.5M, AI R
+12-22 09:45:03 scan keep BGSF +7.1% rvol 4.5 | [Google News] BGSF Earnings Call Highlights Cost Cuts Amid Uneven Demand - The G
+12-22 09:45:03 scan drop METCB +6.9% rvol 2.4: no news 24h
+12-22 09:45:03 scan keep AMRZ +5.1% rvol 8.7 | [Benzinga] Elliott Investment Management Discloses 3.26% Stake in Amrize Ltd
+12-22 09:45:03 scan drop VALN +5.1% rvol 4.7: no news 24h
+12-22 09:47:02 [$400] EXIT 44 UAMY @ 2.36 (stop) total P&L $-4.84
+12-22 09:47:07 [$400] ALPACA result UAMY: sim $-4.84 vs alpaca $-2.65 (closed)
+12-22 09:47:02 [$1000] EXIT 111 UAMY @ 2.36 (stop) total P&L $-12.21
+12-22 09:47:09 [$1000] ALPACA result UAMY: sim $-12.21 vs alpaca $-7.94 (closed)
+12-22 09:50:02 [$250/orb15] SIGNAL FLO: 15-min ORB: closed above 15-min high 5.12, above VWAP; stop 5.0; size 100%
+12-22 09:50:05 [$250] ALPACA paper bracket x2 sent: 16 FLO limit 5.16 (ids 2)
+12-22 09:50:05 status 200:watching 250:pending 350:watching 400:done 550:watching 1000:done
+12-22 09:51:02 [$250] BUY 20 FLO @ 5.12 stop 5.00 half@5.24 tgt 5.36 | orb15 | 15-min ORB: closed above 15-min high 5.12, above VWAP | news: [Benzinga] Flowers Foods Announces Amendments to Credit Agre
+12-22 09:54:02 [$200/pm_high_break] SIGNAL FLO: Premarket-high break: closed above PM high 5.14, above VWAP; stop 5.07; size 100%
+12-22 09:54:05 [$200] ALPACA paper bracket x2 sent: 18 FLO limit 5.18 (ids 2)
+12-22 09:54:02 [$550/pm_high_break] SIGNAL FLO: Premarket-high break: closed above PM high 5.14, above VWAP; stop 5.07; size 100%
+12-22 09:54:05 [$550] ALPACA paper bracket x2 sent: 50 FLO limit 5.18 (ids 2)
+12-22 09:55:02 [$200] BUY 20 FLO @ 5.17 stop 5.07 half@5.27 tgt 5.37 | pm_high_break | Premarket-high break: closed above PM high 5.14, above VWAP | news: [Benzinga] Flowers Foods Announces Amendments to Credit Agre
+12-22 09:55:02 [$550] BUY 55 FLO @ 5.17 stop 5.07 half@5.27 tgt 5.37 | pm_high_break | Premarket-high break: closed above PM high 5.14, above VWAP | news: [Benzinga] Flowers Foods Announces Amendments to Credit Agre
+12-22 10:00:02 scan keep DAVA +27.3% rvol 25.3 | [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors Encouraged - GlobeNew
+12-22 10:00:02 scan keep KLXE +26.9% rvol 83.6 | [Benzinga] KLX Energy Services Announces $10.0 Million Share Repurchase Program 
+12-22 10:00:02 scan keep FLO +12.1% rvol 6.2 | [Benzinga] Flowers Foods Announces Amendments to Credit Agreements
+12-22 10:00:02 scan keep PEPG +11.8% rvol 5.1 | [Benzinga] PepGen Reports Third Quarter 2026 Financial Results and Recent Corpor
+12-22 10:00:02 scan drop MP: negative news ([Newswire] Ardagh Metal Packaging S.A. Launches €1,250 Million Senior )
+12-22 10:00:02 scan keep UAMY +11.5% rvol 6.6 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-22 10:00:02 scan keep XRX +10.7% rvol 28.2 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-22 10:00:02 scan keep ZVIA +6.9% rvol 5.8 | [Benzinga] Zevia Reports Q3 2026 Financial Results +8-K
+12-22 10:00:02 scan keep SMWB +5.7% rvol 6.4 | [Benzinga] Similarweb Scheduled to Report Q3 2026 Financial Results
+12-22 10:00:02 scan keep KODK +5.6% rvol 7.1 | [Google News] Kodak (KODK) Stock Jumps 14.0% in Premarket Trading Today - GuruFo
+12-22 10:00:02 scan keep USAR +5.2% rvol 7.8 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-22 10:00:02 scan drop DDL +4.8% rvol 9.0: no news 24h
+12-22 10:00:02 scan keep IQMX +4.6% rvol 6.8 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-22 10:00:02 scan keep AMRZ +4.2% rvol 7.0 | [Benzinga] Elliott Investment Management Discloses 3.26% Stake in Amrize Ltd
+12-22 10:00:06 status 200:pos FLO 250:pos FLO 350:watching 400:done 550:pos FLO 1000:done
