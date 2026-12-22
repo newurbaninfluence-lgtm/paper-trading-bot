@@ -266,3 +266,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-21,550,bull_flag,PETS,109,1.04,0.99,1.09,1.14,0.97,stop,-7.63,-1.39,1.0,,1,"Bull flag: 4.0% pole, 1.0% flag on light vol, broke 1.01 | news: [Benzinga] SilverCape Investments Proposes $1.50 Per Share B"
 2026-12-22,400,orb5,UAMY,44,2.47,2.38,2.56,2.65,2.36,stop,-4.84,-1.21,1.0,,1,"5-min ORB: green first 5 min, closed above range high 2.43 | news: [Benzinga] United States Antimony Corporation Announces Thir"
 2026-12-22,1000,orb5,UAMY,111,2.47,2.38,2.56,2.65,2.36,stop,-12.21,-1.22,1.0,,1,"5-min ORB: green first 5 min, closed above range high 2.43 | news: [Benzinga] United States Antimony Corporation Announces Thir"
+2026-12-22,350,bull_flag,METC,18,7.06,6.87,7.25,7.44,6.85,stop,-3.78,-1.08,1.0,,1,"Bull flag: 6.6% pole, 1.5% flag on light vol, broke 6.98 | news: [Google News] (METC) Movement as an Input in Quant Signal Se"

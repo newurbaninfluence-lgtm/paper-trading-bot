@@ -7966,3 +7966,14 @@
 12-22 10:22:06 [$350] ALPACA paper bracket x2 sent: 24 METC limit 7.02 (ids 2)
 12-22 10:23:02 [$350] BUY 18 METC @ 7.06 stop 6.87 half@7.25 tgt 7.44 | bull_flag | Bull flag: 6.6% pole, 1.5% flag on light vol, broke 6.98 | news: [Google News] (METC) Movement as an Input in Quant Signal Se
 12-22 10:30:05 status 200:pos FLO 250:pos FLO 350:pos METC 400:done 550:pos FLO 1000:done
+12-22 10:35:02 [$350] EXIT 18 METC @ 6.85 (stop) total P&L $-3.78
+12-22 10:35:07 [$350] ALPACA result METC: sim $-3.78 vs alpaca $-3.84 (closed)
+12-22 10:40:05 status 200:pos FLO 250:pos FLO 350:done 400:done 550:pos FLO 1000:done
+12-22 10:48:02 [$250] HALF OFF 10 FLO @ 5.24 (+1R), stop to breakeven
+12-22 10:48:05 [$250] ALPACA runner stop moved to 5.16
+12-22 10:50:05 status 200:pos FLO 250:pos FLO 350:done 400:done 550:pos FLO 1000:done
+12-22 10:56:02 [$200] HALF OFF 10 FLO @ 5.27 (+1R), stop to breakeven
+12-22 10:56:05 [$200] ALPACA runner stop moved to 5.18
+12-22 10:56:02 [$550] HALF OFF 27 FLO @ 5.27 (+1R), stop to breakeven
+12-22 10:56:05 [$550] ALPACA runner stop moved to 5.18
+12-22 11:00:05 status 200:pos FLO 250:pos FLO 350:done 400:done 550:pos FLO 1000:done
