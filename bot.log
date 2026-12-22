@@ -7942,3 +7942,27 @@
 12-22 10:00:02 scan keep IQMX +4.6% rvol 6.8 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
 12-22 10:00:02 scan keep AMRZ +4.2% rvol 7.0 | [Benzinga] Elliott Investment Management Discloses 3.26% Stake in Amrize Ltd
 12-22 10:00:06 status 200:pos FLO 250:pos FLO 350:watching 400:done 550:pos FLO 1000:done
+12-22 10:10:05 status 200:pos FLO 250:pos FLO 350:watching 400:done 550:pos FLO 1000:done
+12-22 10:15:03 scan keep DAVA +39.3% rvol 23.7 | [Newswire] DAVA 4-DAY DEADLINE ALERT: Endava plc Investors Encouraged - GlobeNew
+12-22 10:15:03 scan keep KLXE +29.3% rvol 62.8 | [Benzinga] KLX Energy Services Announces $10.0 Million Share Repurchase Program 
+12-22 10:15:03 scan keep UAMY +24.5% rvol 9.0 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-22 10:15:03 scan keep XRX +17.8% rvol 22.3 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-22 10:15:03 scan drop MP: negative news ([Newswire] Ardagh Metal Packaging S.A. Launches €1,250 Million Senior )
+12-22 10:15:03 scan keep FLO +12.6% rvol 4.8 | [Benzinga] Flowers Foods Announces Amendments to Credit Agreements
+12-22 10:15:03 scan keep PEPG +11.6% rvol 4.1 | [Benzinga] PepGen Reports Third Quarter 2026 Financial Results and Recent Corpor
+12-22 10:15:03 scan keep USAR +11.2% rvol 8.0 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-22 10:15:03 scan drop DDL +10.8% rvol 9.7: no news 24h
+12-22 10:15:03 scan keep METC +10.4% rvol 2.1 | [Google News] (METC) Movement as an Input in Quant Signal Sets - Stock Traders D
+12-22 10:15:03 scan keep KODK +7.3% rvol 8.4 | [Google News] Kodak (KODK) Stock Jumps 14.0% in Premarket Trading Today - GuruFo
+12-22 10:15:03 scan keep BGSF +7.1% rvol 16.9 | [Google News] BGSF Earnings Call Highlights Cost Cuts Amid Uneven Demand - The G
+12-22 10:15:03 scan keep SMWB +6.7% rvol 5.0 | [Benzinga] Similarweb Scheduled to Report Q3 2026 Financial Results
+12-22 10:15:03 scan keep ZVIA +5.9% rvol 5.2 | [Benzinga] Zevia Reports Q3 2026 Financial Results +8-K
+12-22 10:15:03 scan keep UA +5.6% rvol 3.5 | [Benzinga] Under Armour and Dodge Announce New 'All-America' Collection
+12-22 10:15:03 scan drop VALN +5.5% rvol 6.7: no news 24h
+12-22 10:15:03 scan keep AMRZ +5.1% rvol 5.4 | [Benzinga] Elliott Investment Management Discloses 3.26% Stake in Amrize Ltd
+12-22 10:15:03 scan keep ALM +4.9% rvol 2.4 | [Benzinga] Almonty Industries Announces Sangdong Tungsten Plant Reaches Steady-S
+12-22 10:20:06 status 200:pos FLO 250:pos FLO 350:watching 400:done 550:pos FLO 1000:done
+12-22 10:22:02 [$350/bull_flag] SIGNAL METC: Bull flag: 6.6% pole, 1.5% flag on light vol, broke 6.98; stop 6.87; size 100%
+12-22 10:22:06 [$350] ALPACA paper bracket x2 sent: 24 METC limit 7.02 (ids 2)
+12-22 10:23:02 [$350] BUY 18 METC @ 7.06 stop 6.87 half@7.25 tgt 7.44 | bull_flag | Bull flag: 6.6% pole, 1.5% flag on light vol, broke 6.98 | news: [Google News] (METC) Movement as an Input in Quant Signal Se
+12-22 10:30:05 status 200:pos FLO 250:pos FLO 350:pos METC 400:done 550:pos FLO 1000:done
