@@ -270,3 +270,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-22,200,pm_high_break,FLO,20,5.17,5.07,5.27,5.37,5.37,target,3.0,1.5,1.0,,1,"Premarket-high break: closed above PM high 5.14, above VWAP | news: [Benzinga] Flowers Foods Announces Amendments to Credit Agre"
 2026-12-22,250,orb15,FLO,20,5.12,5.0,5.24,5.36,5.36,target,3.6,1.44,1.0,,1,"15-min ORB: closed above 15-min high 5.12, above VWAP | news: [Benzinga] Flowers Foods Announces Amendments to Credit Agre"
 2026-12-22,550,pm_high_break,FLO,55,5.17,5.07,5.27,5.37,5.37,target,8.3,1.51,1.0,,1,"Premarket-high break: closed above PM high 5.14, above VWAP | news: [Benzinga] Flowers Foods Announces Amendments to Credit Agre"
+2026-12-23,350,bull_flag,SA,10,23.79,23.47,24.11,24.43,23.43,stop,-3.6,-1.03,1.0,,1,"Bull flag: 3.2% pole, 0.9% flag on light vol, broke 23.68 | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag"
