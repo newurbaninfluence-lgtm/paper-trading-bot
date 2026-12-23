@@ -8144,3 +8144,6 @@
 12-23 10:19:09 [$550] ALPACA result METC: sim $-6.3 vs alpaca $-4.17 (closed)
 12-23 10:20:04 status 200:done 250:pos ALM 350:done 400:done 550:done 1000:done
 12-23 10:30:04 status 200:done 250:pos ALM 350:done 400:done 550:done 1000:done
+12-23 10:40:05 status 200:done 250:pos ALM 350:done 400:done 550:done 1000:done
+12-23 10:50:04 status 200:done 250:pos ALM 350:done 400:done 550:done 1000:done
+12-23 11:00:04 status 200:done 250:pos ALM 350:done 400:done 550:done 1000:done
