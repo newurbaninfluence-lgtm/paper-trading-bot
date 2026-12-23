@@ -275,3 +275,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-23,1000,orb5,USAR,49,6.33,6.13,6.53,6.73,6.31,breakeven,4.3,0.43,1.0,,1,"5-min ORB: green first 5 min, closed above range high 6.31 | news: [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,'"
 2026-12-23,200,pm_high_break,METC,16,7.31,7.19,7.43,7.55,7.17,stop,-2.24,-1.12,1.0,,1,"Premarket-high break: closed above PM high 7.28, above VWAP | news: [Google News] (METC) Movement as an Input in Quant Signal Se"
 2026-12-23,550,pm_high_break,METC,45,7.31,7.19,7.43,7.55,7.17,stop,-6.3,-1.15,1.0,,1,"Premarket-high break: closed above PM high 7.28, above VWAP | news: [Google News] (METC) Movement as an Input in Quant Signal Se"
+2026-12-23,250,orb15,ALM,8,9.37,9.07,9.67,9.97,9.35,breakeven,1.12,0.45,1.0,,1,"15-min ORB: closed above 15-min high 9.33, above VWAP | news: [Benzinga] Almonty Industries Announces Sangdong Tungsten Pl"
