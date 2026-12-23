@@ -271,3 +271,7 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-22,250,orb15,FLO,20,5.12,5.0,5.24,5.36,5.36,target,3.6,1.44,1.0,,1,"15-min ORB: closed above 15-min high 5.12, above VWAP | news: [Benzinga] Flowers Foods Announces Amendments to Credit Agre"
 2026-12-22,550,pm_high_break,FLO,55,5.17,5.07,5.27,5.37,5.37,target,8.3,1.51,1.0,,1,"Premarket-high break: closed above PM high 5.14, above VWAP | news: [Benzinga] Flowers Foods Announces Amendments to Credit Agre"
 2026-12-23,350,bull_flag,SA,10,23.79,23.47,24.11,24.43,23.43,stop,-3.6,-1.03,1.0,,1,"Bull flag: 3.2% pole, 0.9% flag on light vol, broke 23.68 | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag"
+2026-12-23,400,orb5,USAR,19,6.33,6.13,6.53,6.73,6.31,breakeven,1.6,0.4,1.0,,1,"5-min ORB: green first 5 min, closed above range high 6.31 | news: [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,'"
+2026-12-23,1000,orb5,USAR,49,6.33,6.13,6.53,6.73,6.31,breakeven,4.3,0.43,1.0,,1,"5-min ORB: green first 5 min, closed above range high 6.31 | news: [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,'"
+2026-12-23,200,pm_high_break,METC,16,7.31,7.19,7.43,7.55,7.17,stop,-2.24,-1.12,1.0,,1,"Premarket-high break: closed above PM high 7.28, above VWAP | news: [Google News] (METC) Movement as an Input in Quant Signal Se"
+2026-12-23,550,pm_high_break,METC,45,7.31,7.19,7.43,7.55,7.17,stop,-6.3,-1.15,1.0,,1,"Premarket-high break: closed above PM high 7.28, above VWAP | news: [Google News] (METC) Movement as an Input in Quant Signal Se"

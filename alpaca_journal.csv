@@ -271,3 +271,7 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-22,250,orb15,FLO,3.6,16.0,8.0,5.11,,partially open
 2026-12-22,550,pm_high_break,FLO,8.3,50.0,25.0,5.15,,partially open
 2026-12-23,350,bull_flag,SA,-3.6,13.0,0.0,23.72,,partially open
+2026-12-23,400,orb5,USAR,1.6,18.0,18.0,6.31,2.43,closed
+2026-12-23,1000,orb5,USAR,4.3,45.0,45.0,6.3089,6.16,closed
+2026-12-23,200,pm_high_break,METC,-2.24,14.0,14.0,7.31,-1.5,closed
+2026-12-23,550,pm_high_break,METC,-6.3,39.0,39.0,7.31,-4.17,closed

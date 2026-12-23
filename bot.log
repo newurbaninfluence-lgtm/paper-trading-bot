@@ -8116,3 +8116,31 @@
 12-23 10:00:07 status 200:pos METC 250:pos ALM 350:pos SA 400:pos USAR 550:pos METC 1000:pos USAR
 12-23 10:01:02 [$350] EXIT 10 SA @ 23.43 (stop) total P&L $-3.6
 12-23 10:01:09 [$350] ALPACA result SA: sim $-3.6 vs alpaca $None (partially open)
+12-23 10:10:03 status 200:pos METC 250:pos ALM 350:done 400:pos USAR 550:pos METC 1000:pos USAR
+12-23 10:11:02 [$400] EXIT 10 USAR @ 6.31 (breakeven) total P&L $1.6
+12-23 10:11:06 [$400] ALPACA result USAR: sim $1.6 vs alpaca $2.43 (closed)
+12-23 10:11:02 [$1000] EXIT 25 USAR @ 6.31 (breakeven) total P&L $4.3
+12-23 10:11:08 [$1000] ALPACA result USAR: sim $4.3 vs alpaca $6.16 (closed)
+12-23 10:15:03 scan keep UP +16.5% rvol 4.6 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-23 10:15:03 scan keep USAR +13.7% rvol 21.3 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-23 10:15:03 scan drop NWCL +13.2% rvol 2.2: no news 24h
+12-23 10:15:03 scan keep LX +12.5% rvol 5.2 | [Newswire] Nominations Announced for the 14th Annual Make-Up Artists & Hair Styl
+12-23 10:15:03 scan keep ALM +12.1% rvol 5.9 | [Benzinga] Almonty Industries Announces Sangdong Tungsten Plant Reaches Steady-S
+12-23 10:15:03 scan keep SA +10.8% rvol 5.3 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-23 10:15:03 scan keep EVGO +9.8% rvol 2.1 | [Benzinga] Dow Jumps Over 400 Points; Marriott Posts Upbeat Q3 Earnings
+12-23 10:15:03 scan keep DBI +9.5% rvol 2.0 | [Benzinga] Designer Brands Inc. Reports Fiscal Third-Quarter 2026 Financial Resu
+12-23 10:15:03 scan keep METC +9.4% rvol 2.0 | [Google News] (METC) Movement as an Input in Quant Signal Sets - Stock Traders D
+12-23 10:15:03 scan drop MOGU +9.1% rvol 5.4: no news 24h
+12-23 10:15:03 scan drop METCB +8.3% rvol 2.1: no news 24h
+12-23 10:15:03 scan keep TMC +8.3% rvol 5.9 | [Google News] TMC the metals (TMC) CEO Barron bought 20,000 shares for $33.4K at
+12-23 10:15:03 scan keep BGSF +8.0% rvol 7.3 | [Google News] BGSF Earnings Call Highlights Cost Cuts Amid Uneven Demand - The G
+12-23 10:15:03 scan drop MP: negative news ([Newswire] Ardagh Metal Packaging S.A. Launches €1,250 Million Senior )
+12-23 10:15:03 scan keep CNF +6.2% rvol 6.0 | [Newswire] Hyperscale Data Centers Market - Global Opportunity - GlobeNewswire
+12-23 10:15:03 scan keep MITT +6.2% rvol 2.7 | [Benzinga] Keefe, Bruyette & Woods Upgrades TPG Mortgage Investment Trust to Out
+12-23 10:15:03 scan keep ANVS +6.2% rvol 2.5 | [SEC] 8-K filed 2026-10-30
+12-23 10:19:02 [$200] EXIT 16 METC @ 7.17 (stop) total P&L $-2.24
+12-23 10:19:07 [$200] ALPACA result METC: sim $-2.24 vs alpaca $-1.5 (closed)
+12-23 10:19:02 [$550] EXIT 45 METC @ 7.17 (stop) total P&L $-6.3
+12-23 10:19:09 [$550] ALPACA result METC: sim $-6.3 vs alpaca $-4.17 (closed)
+12-23 10:20:04 status 200:done 250:pos ALM 350:done 400:done 550:done 1000:done
+12-23 10:30:04 status 200:done 250:pos ALM 350:done 400:done 550:done 1000:done
