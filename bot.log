@@ -8037,3 +8037,17 @@
 12-22 18:05:11 labeled 0 signals with outcomes
 12-22 18:05:17 daily report written
 12-22 18:05:17 bot session end
+12-23 08:38:20 alpaca paper mirror: ON
+12-23 08:38:20 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-23 08:38:20 resumed state from 2026-12-22
+12-23 08:38:20 bot live start (max 5.9h)
+12-23 09:31:29 market brief written: briefs/2026-12-23.md (25 Benzinga items)
+12-23 09:31:29 scan drop DDL +12.9% rvol 18.6: no news 24h
+12-23 09:31:29 scan keep USAR +8.8% rvol 13.3 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-23 09:31:29 scan keep XRX +8.0% rvol 13.0 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-23 09:31:29 scan drop TNXP +7.7% rvol 2.1: no news 24h
+12-23 09:31:29 scan drop MP: negative news ([Newswire] Ardagh Metal Packaging S.A. Launches €1,250 Million Senior )
+12-23 09:31:29 scan keep BGSF +6.8% rvol 4.0 | [Google News] BGSF Earnings Call Highlights Cost Cuts Amid Uneven Demand - The G
+12-23 09:31:29 scan keep IH +6.2% rvol 54.2 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-23 09:31:29 scan drop WEGZY +4.2% rvol 2.7: no news 24h
+12-23 09:31:30 new day universe=['USAR', 'XRX', 'BGSF', 'IH']
