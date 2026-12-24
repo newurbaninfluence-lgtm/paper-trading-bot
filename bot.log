@@ -8266,3 +8266,38 @@
 12-24 10:00:04 scan keep SRG +5.2% rvol 3.5 | [Google News] SRG Housing Finance SRGHFL Trading Window Closure Jan 2027 - Kalki
 12-24 10:00:04 scan keep IREN +5.1% rvol 2.1 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
 12-24 10:00:06 status 200:pos HSAI 250:pos CMPS 350:pos HSAI 400:watching 550:pos HSAI 1000:pos MSTR
+12-24 10:06:02 [$350] EXIT 17 HSAI @ 17.96 (stop) total P&L $-3.91
+12-24 10:06:07 [$350] ALPACA result HSAI: sim $-3.91 vs alpaca $-3.24 (closed)
+12-24 10:07:02 [$1000] HALF OFF 5 MSTR @ 65.18 (+1R), stop to breakeven
+12-24 10:07:04 [$1000] ALPACA runner stop moved to 64.18
+12-24 10:10:03 status 200:pos HSAI 250:pos CMPS 350:done 400:watching 550:pos HSAI 1000:pos MSTR
+12-24 10:12:02 [$400/vwap_pullback] SIGNAL XRX: VWAP pullback: +24.9%, dipped to VWAP 1.45, reclaimed with green bar; stop 1.43; size 100%
+12-24 10:12:04 [$400] ALPACA paper bracket x2 sent: 65 XRX limit 1.49 (ids 2)
+12-24 10:13:02 [$400] BUY 66 XRX @ 1.49 stop 1.43 half@1.55 tgt 1.61 | vwap_pullback | VWAP pullback: +24.9%, dipped to VWAP 1.45, reclaimed with green bar | news: [Newswire] Xerox Investor News: If You Have Suffered Losses 
+12-24 10:13:02 [$1000] EXIT 5 MSTR @ 66.11 (target) total P&L $13.95
+12-24 10:13:07 [$1000] ALPACA result MSTR: sim $13.95 vs alpaca $15.11 (closed)
+12-24 10:15:02 scan keep XIFR +95.6% rvol 74.1 | [Benzinga] XPLR Infrastructure, LP Enters Definitive Merger Agreement with Ares 
+12-24 10:15:02 scan keep RGP +34.2% rvol 97.8 | [Benzinga] Resources Connection, Inc. Announces Agreement to Sell Countsy Busine
+12-24 10:15:02 scan keep XRX +28.8% rvol 15.2 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-24 10:15:02 scan keep AGLT +21.3% rvol 10.6 | [Google News] Total debt per share of Agility Robotics, Inc. – NASDAQ:AGLT - Tra
+12-24 10:15:02 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-24 10:15:02 scan drop GEMI +10.2% rvol 4.0: no news 24h
+12-24 10:15:02 scan keep BTGO +9.0% rvol 2.1 | [Benzinga] BitGo Announces Post-Quantum Security Roadmap
+12-24 10:15:02 scan keep PLAY +8.9% rvol 2.0 | [Newswire] Parallel - Web Infrastructure for AI Agents - Parallel Web Systems
+12-24 10:15:02 scan keep XE +8.0% rvol 2.4 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-24 10:15:02 scan keep MSTR +7.4% rvol 3.8 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
+12-24 10:15:02 scan keep CURV +7.4% rvol 2.4 | [Newswire] Bloom's Curv 2g Sells Out in New Mexico, Expands Preview to Illinois 
+12-24 10:15:02 scan keep HSAI +7.4% rvol 8.3 | [Newswire] Hesai Group to Report Third Quarter 2026 Financial Results on Tuesday
+12-24 10:15:02 scan keep BIOA +7.3% rvol 2.5 | [Google News] BIOA261218P00002500 Interactive Stock Chart | BIOA Dec 2026 2.500 
+12-24 10:15:02 scan keep IREN +7.3% rvol 2.2 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+12-24 10:15:02 scan drop UEIC +7.2% rvol 8.1: no news 24h
+12-24 10:15:02 scan drop MMLP +6.9% rvol 2.6: no news 24h
+12-24 10:15:02 scan drop MCHX +6.4% rvol 2.1: no news 24h
+12-24 10:15:02 scan keep GMRS +5.8% rvol 3.6 | [Benzinga] GMR Solutions Inc. Announces $75 Million Share Repurchase Authorizati
+12-24 10:15:02 scan keep BMNR +4.9% rvol 2.3 | [Benzinga] Bitmine Immersion Technologies Announces Halt to Weekly Ethereum Purc
+12-24 10:20:03 status 200:pos HSAI 250:pos CMPS 350:done 400:pos XRX 550:pos HSAI 1000:done
+12-24 10:25:02 [$400] HALF OFF 33 XRX @ 1.55 (+1R), stop to breakeven
+12-24 10:25:05 [$400] ALPACA runner stop moved to 1.49
+12-24 10:30:03 status 200:pos HSAI 250:pos CMPS 350:done 400:pos XRX 550:pos HSAI 1000:done
+12-24 10:33:02 [$400] EXIT 33 XRX @ 1.47 (breakeven) total P&L $1.32
+12-24 10:33:07 [$400] ALPACA result XRX: sim $1.32 vs alpaca $2.89 (closed)

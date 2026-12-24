@@ -276,3 +276,6 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-23,200,pm_high_break,METC,16,7.31,7.19,7.43,7.55,7.17,stop,-2.24,-1.12,1.0,,1,"Premarket-high break: closed above PM high 7.28, above VWAP | news: [Google News] (METC) Movement as an Input in Quant Signal Se"
 2026-12-23,550,pm_high_break,METC,45,7.31,7.19,7.43,7.55,7.17,stop,-6.3,-1.15,1.0,,1,"Premarket-high break: closed above PM high 7.28, above VWAP | news: [Google News] (METC) Movement as an Input in Quant Signal Se"
 2026-12-23,250,orb15,ALM,8,9.37,9.07,9.67,9.97,9.35,breakeven,1.12,0.45,1.0,,1,"15-min ORB: closed above 15-min high 9.33, above VWAP | news: [Benzinga] Almonty Industries Announces Sangdong Tungsten Pl"
+2026-12-24,350,bull_flag,HSAI,17,18.19,17.99,18.39,18.59,17.96,stop,-3.91,-1.12,1.0,,1,"Bull flag: 3.5% pole, 0.6% flag on light vol, broke 18.10 | news: [Newswire] Hesai Group to Report Third Quarter 2026 Financia"
+2026-12-24,1000,orb15,MSTR,10,64.25,63.32,65.18,66.11,66.11,target,13.95,1.4,1.0,,1,"15-min ORB: closed above 15-min high 64.13, above VWAP | news: [Google News] MSTR Stock Jumps In Premarket As Bitcoin Recla"
+2026-12-24,400,vwap_pullback,XRX,66,1.49,1.43,1.55,1.61,1.47,breakeven,1.32,0.33,1.0,,1,"VWAP pullback: +24.9%, dipped to VWAP 1.45, reclaimed with green bar | news: [Newswire] Xerox Investor News: If You Have Suffered Losses "
