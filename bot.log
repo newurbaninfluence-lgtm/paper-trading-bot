@@ -8301,3 +8301,6 @@
 12-24 10:30:03 status 200:pos HSAI 250:pos CMPS 350:done 400:pos XRX 550:pos HSAI 1000:done
 12-24 10:33:02 [$400] EXIT 33 XRX @ 1.47 (breakeven) total P&L $1.32
 12-24 10:33:07 [$400] ALPACA result XRX: sim $1.32 vs alpaca $2.89 (closed)
+12-24 10:40:03 status 200:pos HSAI 250:pos CMPS 350:done 400:done 550:pos HSAI 1000:done
+12-24 10:50:04 status 200:pos HSAI 250:pos CMPS 350:done 400:done 550:pos HSAI 1000:done
+12-24 11:00:04 status 200:pos HSAI 250:pos CMPS 350:done 400:done 550:pos HSAI 1000:done
