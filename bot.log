@@ -8205,3 +8205,11 @@
 12-23 17:55:32 labeled 0 signals with outcomes
 12-23 17:55:38 daily report written
 12-23 17:55:38 bot session end
+12-24 08:38:30 alpaca paper mirror: ON
+12-24 08:38:30 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-24 08:38:30 resumed state from 2026-12-23
+12-24 08:38:30 bot live start (max 5.9h)
+12-24 09:31:01 early close today: exits at 12:55:00
+12-24 09:31:09 market brief written: briefs/2026-12-24.md (25 Benzinga items)
+12-24 09:31:10 scan keep HSAI +4.9% rvol 2.6 | [Newswire] Hesai Group to Report Third Quarter 2026 Financial Results on Tuesday
+12-24 09:31:10 new day universe=['HSAI']
