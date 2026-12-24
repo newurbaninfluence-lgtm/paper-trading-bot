@@ -8317,3 +8317,13 @@
 12-24 12:10:04 status 200:done 250:pos CMPS 350:done 400:done 550:done 1000:done
 12-24 12:20:04 status 200:done 250:pos CMPS 350:done 400:done 550:done 1000:done
 12-24 12:30:05 status 200:done 250:pos CMPS 350:done 400:done 550:done 1000:done
+12-24 12:40:04 status 200:done 250:pos CMPS 350:done 400:done 550:done 1000:done
+12-24 12:46:02 [$250] EXIT 8 CMPS @ 11.46 (stop) total P&L $-2.56
+12-24 12:46:06 [$250] ALPACA result CMPS: sim $-2.56 vs alpaca $-2.31 (closed)
+12-24 12:50:03 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-24 13:02:20 fill test: 35 fills, avg buy vs next-bar open +0.177%, vs simulator -0.290%
+12-24 13:02:32 spread XE error HTTP Error 403: Forbidden
+12-24 13:02:32 spread SRG error HTTP Error 403: Forbidden
+12-24 13:02:33 labeled 35 signals with outcomes
+12-24 13:02:39 daily report written
+12-24 13:02:39 bot session end

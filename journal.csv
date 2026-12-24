@@ -281,3 +281,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-24,400,vwap_pullback,XRX,66,1.49,1.43,1.55,1.61,1.47,breakeven,1.32,0.33,1.0,,1,"VWAP pullback: +24.9%, dipped to VWAP 1.45, reclaimed with green bar | news: [Newswire] Xerox Investor News: If You Have Suffered Losses "
 2026-12-24,200,pm_high_break,HSAI,5,18.15,17.77,18.53,18.91,17.73,stop,-2.1,-1.05,1.0,,1,"Premarket-high break: closed above PM high 17.97, above VWAP | news: [Newswire] Hesai Group to Report Third Quarter 2026 Financia"
 2026-12-24,550,pm_high_break,HSAI,14,18.15,17.77,18.53,18.91,17.73,stop,-5.88,-1.07,1.0,,1,"Premarket-high break: closed above PM high 17.97, above VWAP | news: [Newswire] Hesai Group to Report Third Quarter 2026 Financia"
+2026-12-24,250,orb15,CMPS,8,11.78,11.48,12.08,12.38,11.46,stop,-2.56,-1.02,1.0,,1,"15-min ORB: closed above 15-min high 11.78, above VWAP | news: [Benzinga] Compass Pathways Q3 EPS $(0.31) Beats $(0.43) Est"
