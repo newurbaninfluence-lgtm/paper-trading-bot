@@ -279,3 +279,5 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-24,350,bull_flag,HSAI,-3.91,18.0,18.0,18.16,-3.24,closed
 2026-12-24,1000,orb15,MSTR,13.95,11.0,11.0,64.1636,15.11,closed
 2026-12-24,400,vwap_pullback,XRX,1.32,65.0,65.0,1.47,2.89,closed
+2026-12-24,200,pm_high_break,HSAI,-2.1,5.0,5.0,18.1,-1.75,closed
+2026-12-24,550,pm_high_break,HSAI,-5.88,16.0,16.0,18.1,-5.6,closed
