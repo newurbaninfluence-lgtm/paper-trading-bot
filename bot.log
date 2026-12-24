@@ -8213,3 +8213,56 @@
 12-24 09:31:09 market brief written: briefs/2026-12-24.md (25 Benzinga items)
 12-24 09:31:10 scan keep HSAI +4.9% rvol 2.6 | [Newswire] Hesai Group to Report Third Quarter 2026 Financial Results on Tuesday
 12-24 09:31:10 new day universe=['HSAI']
+12-24 09:40:02 [$200/pm_high_break] SIGNAL HSAI: Premarket-high break: closed above PM high 17.97, above VWAP; stop 17.77; size 100%
+12-24 09:40:05 [$200] ALPACA paper bracket x2 sent: 5 HSAI limit 18.11 (ids 2)
+12-24 09:40:02 [$550/pm_high_break] SIGNAL HSAI: Premarket-high break: closed above PM high 17.97, above VWAP; stop 17.77; size 100%
+12-24 09:40:06 [$550] ALPACA paper bracket x2 sent: 16 HSAI limit 18.11 (ids 2)
+12-24 09:40:06 status 200:pending 250:watching 350:watching 400:watching 550:pending 1000:watching
+12-24 09:41:02 [$200] BUY 5 HSAI @ 18.15 stop 17.77 half@18.53 tgt 18.91 | pm_high_break | Premarket-high break: closed above PM high 17.97, above VWAP | news: [Newswire] Hesai Group to Report Third Quarter 2026 Financia
+12-24 09:41:02 [$550] BUY 14 HSAI @ 18.15 stop 17.77 half@18.53 tgt 18.91 | pm_high_break | Premarket-high break: closed above PM high 17.97, above VWAP | news: [Newswire] Hesai Group to Report Third Quarter 2026 Financia
+12-24 09:45:03 scan keep XIFR +95.7% rvol 142.7 | [Benzinga] XPLR Infrastructure, LP Enters Definitive Merger Agreement with Ares 
+12-24 09:45:04 scan keep RGP +36.6% rvol 182.0 | [Benzinga] Resources Connection, Inc. Announces Agreement to Sell Countsy Busine
+12-24 09:45:04 scan keep XRX +26.2% rvol 17.8 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-24 09:45:04 scan keep UP +16.3% rvol 4.1 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-24 09:45:04 scan keep AGLT +15.8% rvol 8.3 | [Google News] Total debt per share of Agility Robotics, Inc. – NASDAQ:AGLT - Tra
+12-24 09:45:04 scan keep MTR +15.3% rvol 9.2 | [Newswire] Cooper Standard (@cooperstandard_official) - Instagram +8-K
+12-24 09:45:05 scan drop MCHX +9.8% rvol 2.1: no news 24h
+12-24 09:45:05 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-24 09:45:05 scan keep HSAI +7.6% rvol 8.5 | [Newswire] Hesai Group to Report Third Quarter 2026 Financial Results on Tuesday
+12-24 09:45:06 scan drop UEIC +6.5% rvol 17.1: no news 24h
+12-24 09:45:07 scan keep CWEN +6.3% rvol 2.3 | [Google News] CWEN Jan 2027 17.500 call (CWEN270115C00017500) Interactive Stock 
+12-24 09:45:08 scan keep SRG +6.1% rvol 4.6 | [Google News] SRG Housing Finance SRGHFL Trading Window Closure Jan 2027 - Kalki
+12-24 09:45:08 scan keep CMPS +5.2% rvol 2.4 | [Benzinga] Compass Pathways Q3 EPS $(0.31) Beats $(0.43) Estimate +8-K
+12-24 09:45:08 scan drop NWCL +4.8% rvol 2.2: no news 24h
+12-24 09:45:08 scan keep MSTR +4.2% rvol 4.2 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
+12-24 09:46:02 [$1000/orb15] SIGNAL MSTR: 15-min ORB: closed above 15-min high 64.13, above VWAP; stop 63.32; size 100%
+12-24 09:46:04 [$1000] ALPACA paper bracket x2 sent: 11 MSTR limit 64.18 (ids 2)
+12-24 09:47:02 [$250/orb15] SIGNAL CMPS: 15-min ORB: closed above 15-min high 11.78, above VWAP; stop 11.48; size 100%
+12-24 09:47:04 [$250] ALPACA paper bracket x2 sent: 7 CMPS limit 11.83 (ids 2)
+12-24 09:47:02 [$1000] BUY 10 MSTR @ 64.25 stop 63.32 half@65.18 tgt 66.11 | orb15 | 15-min ORB: closed above 15-min high 64.13, above VWAP | news: [Google News] MSTR Stock Jumps In Premarket As Bitcoin Recla
+12-24 09:48:02 [$250] BUY 8 CMPS @ 11.78 stop 11.48 half@12.08 tgt 12.38 | orb15 | 15-min ORB: closed above 15-min high 11.78, above VWAP | news: [Benzinga] Compass Pathways Q3 EPS $(0.31) Beats $(0.43) Est
+12-24 09:50:03 status 200:pos HSAI 250:pos CMPS 350:watching 400:watching 550:pos HSAI 1000:pos MSTR
+12-24 09:55:02 [$350/bull_flag] SIGNAL HSAI: Bull flag: 3.5% pole, 0.6% flag on light vol, broke 18.10; stop 17.99; size 100%
+12-24 09:55:05 [$350] ALPACA paper bracket x2 sent: 18 HSAI limit 18.18 (ids 2)
+12-24 09:56:02 [$350] BUY 17 HSAI @ 18.19 stop 17.99 half@18.39 tgt 18.59 | bull_flag | Bull flag: 3.5% pole, 0.6% flag on light vol, broke 18.10 | news: [Newswire] Hesai Group to Report Third Quarter 2026 Financia
+12-24 10:00:02 scan keep XIFR +96.2% rvol 100.8 | [Benzinga] XPLR Infrastructure, LP Enters Definitive Merger Agreement with Ares 
+12-24 10:00:02 scan keep RGP +34.2% rvol 136.1 | [Benzinga] Resources Connection, Inc. Announces Agreement to Sell Countsy Busine
+12-24 10:00:02 scan keep XRX +27.5% rvol 18.8 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-24 10:00:02 scan keep AGLT +20.8% rvol 10.9 | [Google News] Total debt per share of Agility Robotics, Inc. – NASDAQ:AGLT - Tra
+12-24 10:00:02 scan keep MTR +14.0% rvol 6.2 | [Newswire] Cooper Standard (@cooperstandard_official) - Instagram +8-K
+12-24 10:00:02 scan keep CURV +10.2% rvol 2.0 | [Newswire] Bloom's Curv 2g Sells Out in New Mexico, Expands Preview to Illinois 
+12-24 10:00:02 scan drop BKKT: negative news ([Newswire] Thredd Partners with Creditstar Group to Power Monefit Cred)
+12-24 10:00:02 scan keep UP +8.3% rvol 7.8 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-24 10:00:02 scan keep HSAI +8.3% rvol 10.3 | [Newswire] Hesai Group to Report Third Quarter 2026 Financial Results on Tuesday
+12-24 10:00:02 scan keep BIOA +7.9% rvol 3.0 | [Google News] BIOA261218P00002500 Interactive Stock Chart | BIOA Dec 2026 2.500 
+12-24 10:00:02 scan keep CMPS +7.1% rvol 2.3 | [Benzinga] Compass Pathways Q3 EPS $(0.31) Beats $(0.43) Estimate +8-K
+12-24 10:00:03 scan drop MMLP +6.9% rvol 3.9: no news 24h
+12-24 10:00:03 scan keep PLAY +6.6% rvol 2.2 | [Newswire] Parallel - Web Infrastructure for AI Agents - Parallel Web Systems
+12-24 10:00:03 scan drop GEMI +6.1% rvol 4.2: no news 24h
+12-24 10:00:03 scan keep XE +5.9% rvol 2.2 | [Google News] X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St
+12-24 10:00:04 scan keep CGEM +5.7% rvol 3.2 | [SEC] 8-K filed 2026-12-22
+12-24 10:00:04 scan drop UEIC +5.6% rvol 11.5: no news 24h
+12-24 10:00:04 scan keep GMRS +5.2% rvol 4.7 | [Benzinga] GMR Solutions Inc. Announces $75 Million Share Repurchase Authorizati
+12-24 10:00:04 scan keep SRG +5.2% rvol 3.5 | [Google News] SRG Housing Finance SRGHFL Trading Window Closure Jan 2027 - Kalki
+12-24 10:00:04 scan keep IREN +5.1% rvol 2.1 | [Benzinga] Ed Yardeni Says AI Bubble Is Deflating Without Bursting Amid Increasi
+12-24 10:00:06 status 200:pos HSAI 250:pos CMPS 350:pos HSAI 400:watching 550:pos HSAI 1000:pos MSTR
