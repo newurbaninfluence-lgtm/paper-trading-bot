@@ -8371,3 +8371,9 @@
 12-25 15:06:16 bot live start (max 5.9h)
 12-25 15:06:16 market closed today (holiday/weekend)
 12-25 15:06:16 bot session end
+12-25 17:53:25 alpaca paper mirror: ON
+12-25 17:53:25 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-25 17:53:25 resumed state from 2026-12-24
+12-25 17:53:25 bot live start (max 5.9h)
+12-25 17:53:25 market closed today (holiday/weekend)
+12-25 17:53:25 bot session end
