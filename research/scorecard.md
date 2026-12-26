@@ -1,31 +1,31 @@
-# Research scorecard (2026-12-19)
+# Research scorecard (2026-12-26)
 
-Backtest: 550 trading days (2024-10-10 to 2026-12-18), 23313 signals across 2234 stocks. Same rules, fills and slippage as the live bot; candidates picked only from what was known at the open.
+Backtest: 554 trading days (2024-10-10 to 2026-12-24), 23484 signals across 2246 stocks. Same rules, fills and slippage as the live bot; candidates picked only from what was known at the open.
 
-All signals together: -0.277R per trade, win rate 42%, t=-35.75.
+All signals together: -0.279R per trade, win rate 42%, t=-36.24.
 
 ## Strategies, best to worst
 
 | Strategy | Trades | Per day | Win % | Avg R | Avg R (top 1% removed) | t | 1st half | 2nd half | With news | Status |
 |---|---|---|---|---|---|---|---|---|---|---|
-| hod_break | 757 | 1.38 | 47% | -0.150 | -0.150 | -3.94 | -0.180 | -0.120 | -0.157 | **off**: decay: last 50 live signals avg -0.15R |
-| pm_high_break | 747 | 1.36 | 46% | -0.158 | -0.158 | -4.02 | -0.154 | -0.161 | -0.142 | **off**: loses -0.16R/trade over 747 trades |
-| orb15 | 1512 | 2.75 | 45% | -0.170 | -0.170 | -6.34 | -0.188 | -0.152 | -0.153 | **off**: decay: last 50 live signals avg -0.23R |
-| orb5 | 2546 | 4.63 | 44% | -0.198 | -0.198 | -9.26 | -0.184 | -0.212 | -0.214 | **off**: decay: last 50 live signals avg -0.21R |
-| afternoon_hod | 886 | 1.61 | 42% | -0.211 | -0.211 | -6.31 | -0.234 | -0.187 | -0.177 | **off**: decay: last 50 live signals avg -0.45R |
-| bull_flag | 2504 | 4.55 | 43% | -0.258 | -0.258 | -11.52 | -0.254 | -0.262 | -0.302 | **off**: decay: last 50 live signals avg -0.41R |
-| ema_bounce | 5802 | 10.55 | 42% | -0.264 | -0.264 | -17.73 | -0.253 | -0.274 | -0.258 | **off**: decay: last 50 live signals avg -0.44R |
-| failed_breakdown | 2800 | 5.09 | 42% | -0.265 | -0.265 | -13.02 | -0.259 | -0.270 | -0.287 | **off**: loses -0.27R/trade over 2800 trades |
-| eod_squeeze | 817 | 1.49 | 37% | -0.297 | -0.398 | -3.43 | -0.136 | -0.457 | -0.222 | **off**: loses -0.30R/trade over 817 trades |
-| vwap_pullback | 4942 | 8.99 | 38% | -0.428 | -0.428 | -26.39 | -0.440 | -0.415 | -0.434 | **off**: decay: last 50 live signals avg -0.53R |
+| hod_break | 759 | 1.37 | 47% | -0.148 | -0.148 | -3.88 | -0.182 | -0.114 | -0.157 | **off**: loses -0.15R/trade over 759 trades |
+| pm_high_break | 751 | 1.36 | 46% | -0.154 | -0.154 | -3.93 | -0.159 | -0.149 | -0.142 | **off**: loses -0.15R/trade over 751 trades |
+| orb15 | 1522 | 2.75 | 45% | -0.173 | -0.173 | -6.47 | -0.185 | -0.160 | -0.153 | **off**: loses -0.17R/trade over 1522 trades |
+| orb5 | 2568 | 4.64 | 44% | -0.200 | -0.200 | -9.4 | -0.185 | -0.215 | -0.214 | **off**: decay: last 50 live signals avg -0.42R |
+| afternoon_hod | 890 | 1.61 | 42% | -0.213 | -0.213 | -6.41 | -0.236 | -0.191 | -0.176 | **off**: decay: last 50 live signals avg -0.47R |
+| bull_flag | 2530 | 4.57 | 43% | -0.261 | -0.261 | -11.74 | -0.249 | -0.274 | -0.301 | **off**: decay: last 50 live signals avg -0.38R |
+| ema_bounce | 5844 | 10.55 | 42% | -0.267 | -0.267 | -18.01 | -0.252 | -0.281 | -0.258 | **off**: decay: last 50 live signals avg -0.50R |
+| failed_breakdown | 2821 | 5.09 | 42% | -0.268 | -0.268 | -13.23 | -0.263 | -0.273 | -0.287 | **off**: loses -0.27R/trade over 2821 trades |
+| eod_squeeze | 819 | 1.48 | 37% | -0.299 | -0.399 | -3.45 | -0.139 | -0.458 | -0.222 | **off**: decay: last 50 live signals avg -0.24R |
+| vwap_pullback | 4980 | 8.99 | 38% | -0.431 | -0.431 | -26.69 | -0.442 | -0.420 | -0.435 | **off**: decay: last 50 live signals avg -0.88R |
 
 t above 2 means the edge is very unlikely to be luck; between 1 and 2 is promising; below 1 is noise.
 
 ## Trade filter (learned from conditions)
 
-Tested on the most recent 30% of data it never saw: all signals -0.283R vs filtered -0.101R (2558 of 6994 kept). Filter is **OFF (did not beat taking everything)**.
+Tested on the most recent 30% of data it never saw: all signals -0.292R vs filtered -0.117R (2850 of 7046 kept). Filter is **OFF (did not beat taking everything)**.
 
-Conditions that matter most (positive = helps, negative = hurts): log_price +0.21, risk_pct +0.13, vwap_pullback -0.13, orb5 -0.12, minute -0.07, failed_breakdown -0.07, orb15 -0.07, bull_flag +0.06, log_pm_rvol +0.05, eod_squeeze -0.05
+Conditions that matter most (positive = helps, negative = hurts): log_price +0.22, vwap_pullback -0.13, risk_pct +0.13, orb5 -0.12, failed_breakdown -0.07, minute -0.07, orb15 -0.07, bull_flag +0.06, eod_squeeze -0.05, log_pm_rvol +0.05
 
 ## Where the money goes: edge vs trading costs
 
@@ -33,35 +33,35 @@ Gross R = what the setup earned before slippage/spread. Cost R = round-trip slip
 
 | Strategy | Gross R | Cost R | Net R |
 |---|---|---|---|
-| afternoon_hod | +0.033 | 0.244 | -0.211 |
-| bull_flag | +0.055 | 0.313 | -0.258 |
-| ema_bounce | +0.088 | 0.352 | -0.264 |
-| eod_squeeze | +0.039 | 0.336 | -0.297 |
-| failed_breakdown | +0.026 | 0.291 | -0.265 |
-| hod_break | +0.045 | 0.196 | -0.150 |
-| orb15 | +0.033 | 0.203 | -0.170 |
-| orb5 | +0.001 | 0.199 | -0.198 |
-| pm_high_break | +0.043 | 0.201 | -0.158 |
-| vwap_pullback | +0.054 | 0.482 | -0.428 |
+| afternoon_hod | +0.032 | 0.245 | -0.213 |
+| bull_flag | +0.053 | 0.314 | -0.261 |
+| ema_bounce | +0.087 | 0.353 | -0.267 |
+| eod_squeeze | +0.038 | 0.337 | -0.299 |
+| failed_breakdown | +0.024 | 0.292 | -0.268 |
+| hod_break | +0.048 | 0.195 | -0.148 |
+| orb15 | +0.030 | 0.203 | -0.173 |
+| orb5 | -0.000 | 0.200 | -0.200 |
+| pm_high_break | +0.048 | 0.202 | -0.154 |
+| vwap_pullback | +0.053 | 0.483 | -0.431 |
 
 **By stock price**
 
 | Group | Trades | Gross R | Cost R | Net R |
 |---|---|---|---|---|
-| under $5 | 5015 | +0.021 | 0.563 | -0.541 |
-| $5-10 | 4220 | +0.054 | 0.324 | -0.270 |
-| $10-20 | 5009 | +0.047 | 0.232 | -0.186 |
-| $20-50 | 6180 | +0.063 | 0.246 | -0.183 |
+| under $5 | 5110 | +0.019 | 0.563 | -0.545 |
+| $5-10 | 4258 | +0.055 | 0.325 | -0.270 |
+| $10-20 | 5023 | +0.046 | 0.233 | -0.187 |
+| $20-50 | 6204 | +0.061 | 0.246 | -0.185 |
 | $50+ | 2889 | +0.073 | 0.260 | -0.186 |
 
 **By stop width**
 
 | Group | Trades | Gross R | Cost R | Net R |
 |---|---|---|---|---|
-| under 1% | 3668 | +0.127 | 0.544 | -0.417 |
-| 1-2% | 7882 | +0.064 | 0.304 | -0.240 |
-| 2-3% | 5307 | +0.031 | 0.278 | -0.247 |
-| 3%+ | 6456 | +0.005 | 0.272 | -0.267 |
+| under 1% | 3685 | +0.125 | 0.545 | -0.420 |
+| 1-2% | 7920 | +0.063 | 0.305 | -0.242 |
+| 2-3% | 5361 | +0.031 | 0.280 | -0.249 |
+| 3%+ | 6518 | +0.003 | 0.274 | -0.270 |
 
 ## Fixes tested: entry and exit variants
 
@@ -72,21 +72,21 @@ Measured quoted spreads at entry (median / 75th pct): under $5 0.46% / 0.69%, $5
 
 | Strategy | Entry | Plan | Trades | Fill rate | Gross R | Net R | t | 1st half | 2nd half |
 |---|---|---|---|---|---|---|---|---|---|
-| ema_bounce | lim | r3 | 5276 | 91% | +0.057 | -0.034 | -1.4 | -0.029 | -0.039 |
-| orb15 | lim | h2 | 1380 | 91% | +0.010 | -0.035 | -1.24 | -0.047 | -0.024 |
-| hod_break | lim | h2 | 682 | 90% | +0.003 | -0.037 | -0.93 | -0.065 | -0.010 |
-| pm_high_break | lim | h2 | 692 | 93% | +0.002 | -0.041 | -1.0 | -0.026 | -0.057 |
-| orb15 | lim | tr | 1380 | 91% | +0.008 | -0.044 | -1.61 | -0.070 | -0.018 |
-| hod_break | lim | tr | 682 | 90% | -0.002 | -0.049 | -1.3 | -0.073 | -0.026 |
-| ema_bounce | lim | h2 | 5276 | 91% | +0.006 | -0.068 | -4.37 | -0.061 | -0.076 |
-| hod_break | lim | r3 | 682 | 90% | -0.015 | -0.070 | -1.23 | -0.134 | -0.006 |
-| afternoon_hod | lim | h2 | 789 | 89% | -0.012 | -0.072 | -1.97 | -0.094 | -0.050 |
-| pm_high_break | lim | tr | 692 | 93% | -0.022 | -0.076 | -1.95 | -0.058 | -0.094 |
-| bull_flag | lim | r3 | 2242 | 90% | -0.002 | -0.079 | -2.16 | -0.134 | -0.025 |
-| orb15 | lim | r3 | 1380 | 91% | -0.022 | -0.080 | -1.99 | -0.086 | -0.073 |
-| bull_flag | lim | h2 | 2242 | 90% | -0.018 | -0.081 | -3.42 | -0.088 | -0.074 |
-| afternoon_hod | lim | tr | 789 | 89% | -0.013 | -0.081 | -2.27 | -0.115 | -0.048 |
-| orb15 | mkt | h2 | 1508 | 100% | +0.026 | -0.086 | -3.18 | -0.096 | -0.077 |
+| hod_break | lim | h2 | 684 | 90% | +0.006 | -0.035 | -0.88 | -0.060 | -0.010 |
+| ema_bounce | lim | r3 | 5316 | 91% | +0.055 | -0.036 | -1.48 | -0.028 | -0.044 |
+| pm_high_break | lim | h2 | 695 | 93% | +0.005 | -0.039 | -0.93 | -0.022 | -0.056 |
+| orb15 | lim | h2 | 1390 | 91% | +0.006 | -0.039 | -1.38 | -0.047 | -0.030 |
+| hod_break | lim | tr | 684 | 90% | +0.001 | -0.047 | -1.24 | -0.069 | -0.025 |
+| orb15 | lim | tr | 1390 | 91% | +0.005 | -0.048 | -1.76 | -0.071 | -0.024 |
+| hod_break | lim | r3 | 684 | 90% | -0.014 | -0.069 | -1.21 | -0.130 | -0.007 |
+| ema_bounce | lim | h2 | 5316 | 91% | +0.004 | -0.071 | -4.56 | -0.059 | -0.082 |
+| afternoon_hod | lim | h2 | 793 | 89% | -0.013 | -0.074 | -2.02 | -0.096 | -0.052 |
+| pm_high_break | lim | tr | 695 | 93% | -0.020 | -0.074 | -1.9 | -0.055 | -0.092 |
+| bull_flag | lim | h2 | 2265 | 90% | -0.019 | -0.082 | -3.47 | -0.089 | -0.075 |
+| afternoon_hod | lim | tr | 793 | 89% | -0.015 | -0.083 | -2.33 | -0.118 | -0.049 |
+| bull_flag | lim | r3 | 2265 | 90% | -0.006 | -0.084 | -2.29 | -0.132 | -0.035 |
+| orb15 | lim | r3 | 1390 | 91% | -0.026 | -0.084 | -2.1 | -0.084 | -0.083 |
+| hod_break | mkt | h2 | 759 | 100% | +0.016 | -0.087 | -2.29 | -0.113 | -0.061 |
 
 **Survivors (net > +0.05R, t > 2, positive in both halves, 200+ trades): 0** (none yet)
 
@@ -96,12 +96,12 @@ Current 6 accounts replayed over the backtest with every live rule (1 trade/day,
 
 | Account | $/day | Days traded | Worst day |
 |---|---|---|---|
-| $200 | $+0.00 | 0/550 | $0.00 |
-| $250 | $+0.00 | 0/550 | $0.00 |
-| $350 | $+0.00 | 0/550 | $0.00 |
-| $400 | $+0.00 | 0/550 | $0.00 |
-| $550 | $+0.00 | 0/550 | $0.00 |
-| $1000 | $+0.00 | 0/550 | $0.00 |
+| $200 | $+0.00 | 0/554 | $0.00 |
+| $250 | $+0.00 | 0/554 | $0.00 |
+| $350 | $+0.00 | 0/554 | $0.00 |
+| $400 | $+0.00 | 0/554 | $0.00 |
+| $550 | $+0.00 | 0/554 | $0.00 |
+| $1000 | $+0.00 | 0/554 | $0.00 |
 
 **All accounts: $+0.00/day.**
 The current setup does not show a positive edge after costs, so more money would only lose faster. Fix the strategy list first.
