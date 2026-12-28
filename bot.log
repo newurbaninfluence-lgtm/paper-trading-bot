@@ -8460,3 +8460,10 @@
 12-28 11:40:03 status 200:pos UP 250:pos LEO 350:done 400:done 550:done 1000:done
 12-28 11:50:03 status 200:pos UP 250:pos LEO 350:done 400:done 550:done 1000:done
 12-28 12:00:03 status 200:pos UP 250:pos LEO 350:done 400:done 550:done 1000:done
+12-28 12:10:03 status 200:pos UP 250:pos LEO 350:done 400:done 550:done 1000:done
+12-28 12:20:03 status 200:pos UP 250:pos LEO 350:done 400:done 550:done 1000:done
+12-28 12:29:02 [$200] HALF OFF 14 UP @ 1.51 (+1R), stop to breakeven
+12-28 12:29:03 [$200] ALPACA runner stop moved to 1.44
+12-28 12:30:03 status 200:pos UP 250:pos LEO 350:done 400:done 550:done 1000:done
+12-28 12:36:02 [$200] EXIT 14 UP @ 1.42 (breakeven) total P&L $0.7
+12-28 12:36:06 [$200] ALPACA result UP: sim $0.7 vs alpaca $1.55 (closed)
