@@ -8377,3 +8377,13 @@
 12-25 17:53:25 bot live start (max 5.9h)
 12-25 17:53:25 market closed today (holiday/weekend)
 12-25 17:53:25 bot session end
+12-28 08:38:48 alpaca paper mirror: ON
+12-28 08:38:48 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-28 08:38:48 resumed state from 2026-12-24
+12-28 08:38:48 bot live start (max 5.9h)
+12-28 09:31:26 market brief written: briefs/2026-12-28.md (25 Benzinga items)
+12-28 09:31:26 scan keep XRX +16.7% rvol 11.0 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-28 09:31:26 scan keep USAR +12.2% rvol 18.7 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-28 09:31:26 scan keep MTR +6.4% rvol 3.3 | [Newswire] Cooper Standard (@cooperstandard_official) - Instagram +8-K
+12-28 09:31:27 scan drop HGLB +5.6% rvol 19.4: no news 24h
+12-28 09:31:28 new day universe=['XRX', 'USAR', 'MTR']
