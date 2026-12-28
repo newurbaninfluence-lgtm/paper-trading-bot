@@ -8438,3 +8438,19 @@
 12-28 10:15:16 scan keep XRX +4.6% rvol 12.7 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
 12-28 10:20:03 status 200:watching 250:pos LEO 350:watching 400:done 550:watching 1000:done
 12-28 10:30:03 status 200:watching 250:pos LEO 350:watching 400:done 550:watching 1000:done
+12-28 10:36:02 [$200/vwap_pullback] SIGNAL UP: VWAP pullback: +14.7%, dipped to VWAP 1.40, reclaimed with green bar; stop 1.37; size 100%
+12-28 10:36:04 [$200] ALPACA paper bracket x2 sent: 28 UP limit 1.44 (ids 2)
+12-28 10:37:02 [$200] BUY 28 UP @ 1.44 stop 1.37 half@1.51 tgt 1.58 | vwap_pullback | VWAP pullback: +14.7%, dipped to VWAP 1.40, reclaimed with green bar | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag
+12-28 10:38:02 [$350/bull_flag] SIGNAL USAR: Bull flag: 3.7% pole, 1.5% flag on light vol, broke 6.62; stop 6.52; size 100%
+12-28 10:38:05 [$350] ALPACA paper bracket x2 sent: 23 USAR limit 6.67 (ids 2)
+12-28 10:38:02 [$550/bull_flag] SIGNAL USAR: Bull flag: 3.7% pole, 1.5% flag on light vol, broke 6.62; stop 6.52; size 100%
+12-28 10:38:06 [$550] ALPACA paper bracket x2 sent: 36 USAR limit 6.67 (ids 2)
+12-28 10:39:02 [$350] BUY 24 USAR @ 6.66 stop 6.52 half@6.8 tgt 6.94 | bull_flag | Bull flag: 3.7% pole, 1.5% flag on light vol, broke 6.62 | news: [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,'
+12-28 10:39:02 [$550] BUY 39 USAR @ 6.66 stop 6.52 half@6.8 tgt 6.94 | bull_flag | Bull flag: 3.7% pole, 1.5% flag on light vol, broke 6.62 | news: [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,'
+12-28 10:40:05 status 200:pos UP 250:pos LEO 350:pos USAR 400:done 550:pos USAR 1000:done
+12-28 10:49:02 [$350] EXIT 24 USAR @ 6.5 (stop) total P&L $-3.84
+12-28 10:49:06 [$350] ALPACA result USAR: sim $-3.84 vs alpaca $-2.76 (closed)
+12-28 10:49:02 [$550] EXIT 39 USAR @ 6.5 (stop) total P&L $-6.24
+12-28 10:49:08 [$550] ALPACA result USAR: sim $-6.24 vs alpaca $-4.32 (closed)
+12-28 10:50:03 status 200:pos UP 250:pos LEO 350:done 400:done 550:done 1000:done
+12-28 11:00:04 status 200:pos UP 250:pos LEO 350:done 400:done 550:done 1000:done
