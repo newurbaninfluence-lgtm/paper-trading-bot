@@ -8387,3 +8387,38 @@
 12-28 09:31:26 scan keep MTR +6.4% rvol 3.3 | [Newswire] Cooper Standard (@cooperstandard_official) - Instagram +8-K
 12-28 09:31:27 scan drop HGLB +5.6% rvol 19.4: no news 24h
 12-28 09:31:28 new day universe=['XRX', 'USAR', 'MTR']
+12-28 09:40:03 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:watching
+12-28 09:45:03 scan keep LEO +100.0% rvol 2.6 | [Newswire] EWTN News - YouTube
+12-28 09:45:04 scan drop IDE +100.0% rvol 2.7: no news 24h
+12-28 09:45:04 scan keep NFE +19.4% rvol 7.1 | [Benzinga] New Fortress Energy Agrees to Lease 10 Mobile Turbines to U.S. Custom
+12-28 09:45:04 scan drop NWCL +13.8% rvol 4.2: no news 24h
+12-28 09:45:04 scan keep UP +13.6% rvol 4.6 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-28 09:45:04 scan drop MCHX +11.1% rvol 9.3: no news 24h
+12-28 09:45:04 scan keep TZOO +10.3% rvol 8.9 | [Newswire] Travelzoo Announces Share Repurchase Program - PR Newswire
+12-28 09:45:04 scan drop DMRC +8.1% rvol 3.9: no news 24h
+12-28 09:45:05 scan drop HNVR +7.7% rvol 2.4: no news 24h
+12-28 09:45:05 scan keep XRX +7.5% rvol 20.4 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-28 09:45:05 scan keep BHFAP +6.0% rvol 2.1 | [Newswire] Brighthouse Financial Announces Decision to Terminate Merger Agreemen
+12-28 09:45:06 scan keep CDLR +5.7% rvol 7.1 | [Benzinga] Cadeler plc Secures New Offshore Wind Foundation Installation Contrac
+12-28 09:45:06 scan drop HGLB +5.6% rvol 19.4: no news 24h
+12-28 09:45:06 scan keep USAR +4.7% rvol 31.7 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-28 09:45:02 [$400/orb5] SIGNAL UP: 5-min ORB: green first 5 min, closed above range high 1.40; stop 1.4; size 100%
+12-28 09:45:10 [$400] ALPACA paper bracket x2 sent: 57 UP limit 1.47 (ids 2)
+12-28 09:45:02 [$1000/orb5] SIGNAL UP: 5-min ORB: green first 5 min, closed above range high 1.40; stop 1.4; size 100%
+12-28 09:45:12 [$1000] ALPACA paper bracket x2 sent: 143 UP limit 1.47 (ids 2)
+12-28 09:46:02 [$400] BUY 79 UP @ 1.45 stop 1.40 half@1.5 tgt 1.55 | orb5 | 5-min ORB: green first 5 min, closed above range high 1.40 | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag
+12-28 09:46:02 [$1000] BUY 199 UP @ 1.45 stop 1.40 half@1.5 tgt 1.55 | orb5 | 5-min ORB: green first 5 min, closed above range high 1.40 | news: [Newswire] Parallel | Web Search and Research APIs for AI Ag
+12-28 09:47:02 [$400] EXIT 79 UP @ 1.23 (stop) total P&L $-17.38
+12-28 09:47:06 [$400] ALPACA result UP: sim $-17.38 vs alpaca $None (partially open)
+12-28 09:47:02 [$1000] EXIT 199 UP @ 1.23 (stop) total P&L $-43.78
+12-28 09:47:10 [$1000] ALPACA result UP: sim $-43.78 vs alpaca $None (partially open)
+12-28 09:50:03 status 200:watching 250:watching 350:watching 400:done 550:watching 1000:done
+12-28 10:00:02 scan keep NFE +18.5% rvol 9.9 | [Benzinga] New Fortress Energy Agrees to Lease 10 Mobile Turbines to U.S. Custom
+12-28 10:00:02 scan keep UP +12.6% rvol 4.7 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-28 10:00:02 scan drop NWCL +8.9% rvol 4.5: no news 24h
+12-28 10:00:02 scan keep UAMY +8.3% rvol 5.2 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-28 10:00:02 scan drop MCHX +7.9% rvol 6.6: no news 24h
+12-28 10:00:02 scan keep USAR +7.1% rvol 26.1 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-28 10:00:02 scan keep TZOO +6.5% rvol 7.1 | [Newswire] Travelzoo Announces Share Repurchase Program - PR Newswire
+12-28 10:00:02 scan keep CDLR +4.4% rvol 5.8 | [Benzinga] Cadeler plc Secures New Offshore Wind Foundation Installation Contrac
+12-28 10:00:03 status 200:watching 250:watching 350:watching 400:done 550:watching 1000:done
