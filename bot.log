@@ -8490,3 +8490,11 @@
 12-28 15:10:03 status 200:done 250:pos LEO 350:done 400:done 550:done 1000:done
 12-28 15:20:03 status 200:done 250:pos LEO 350:done 400:done 550:done 1000:done
 12-28 15:30:05 status 200:done 250:pos LEO 350:done 400:done 550:done 1000:done
+12-28 15:40:03 status 200:done 250:pos LEO 350:done 400:done 550:done 1000:done
+12-28 15:50:04 status 200:done 250:pos LEO 350:done 400:done 550:done 1000:done
+12-28 15:55:02 [$250] EXIT 44 LEO @ 5.6 (time) total P&L $-2.64
+12-28 15:55:18 [$250] ALPACA result LEO: sim $-2.64 vs alpaca $-1.64 (closed)
+12-28 16:02:04 fill test: 20 fills, avg buy vs next-bar open +0.346%, vs simulator -0.383%
+12-28 16:02:05 labeled 18 signals with outcomes
+12-28 16:02:09 daily report written
+12-28 16:02:09 bot session end
