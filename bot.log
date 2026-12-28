@@ -8422,3 +8422,19 @@
 12-28 10:00:02 scan keep TZOO +6.5% rvol 7.1 | [Newswire] Travelzoo Announces Share Repurchase Program - PR Newswire
 12-28 10:00:02 scan keep CDLR +4.4% rvol 5.8 | [Benzinga] Cadeler plc Secures New Offshore Wind Foundation Installation Contrac
 12-28 10:00:03 status 200:watching 250:watching 350:watching 400:done 550:watching 1000:done
+12-28 10:10:02 [$250/orb15] SIGNAL LEO: 15-min ORB: closed above 15-min high 5.64, above VWAP; stop 5.61; size 100%
+12-28 10:10:06 [$250] ALPACA paper bracket x2 sent: 41 LEO limit 5.67 (ids 2)
+12-28 10:10:06 status 200:watching 250:pending 350:watching 400:done 550:watching 1000:done
+12-28 10:11:02 [$250] BUY 44 LEO @ 5.66 stop 5.61 half@5.71 tgt 5.76 | orb15 | 15-min ORB: closed above 15-min high 5.64, above VWAP | news: [Newswire] EWTN News - YouTube
+12-28 10:15:16 scan drop CNDT +35.1% rvol 31.9: no news 24h
+12-28 10:15:16 scan keep UP +19.4% rvol 3.7 | [Newswire] Parallel | Web Search and Research APIs for AI Agents - Parallel Web 
+12-28 10:15:16 scan keep NFE +13.0% rvol 7.9 | [Benzinga] New Fortress Energy Agrees to Lease 10 Mobile Turbines to U.S. Custom
+12-28 10:15:16 scan drop NWCL +8.9% rvol 3.3: no news 24h
+12-28 10:15:16 scan keep TZOO +8.0% rvol 5.2 | [Newswire] Travelzoo Announces Share Repurchase Program - PR Newswire
+12-28 10:15:16 scan keep ANVS +7.5% rvol 2.0 | [SEC] 8-K filed 2026-10-30
+12-28 10:15:16 scan keep USAR +7.2% rvol 20.2 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-28 10:15:16 scan drop MCHX +5.6% rvol 4.8: no news 24h
+12-28 10:15:16 scan keep CDLR +5.3% rvol 4.6 | [Benzinga] Cadeler plc Secures New Offshore Wind Foundation Installation Contrac
+12-28 10:15:16 scan keep XRX +4.6% rvol 12.7 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-28 10:20:03 status 200:watching 250:pos LEO 350:watching 400:done 550:watching 1000:done
+12-28 10:30:03 status 200:watching 250:pos LEO 350:watching 400:done 550:watching 1000:done
