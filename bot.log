@@ -8671,3 +8671,10 @@
 12-29 14:20:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
 12-29 14:30:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
 12-29 14:33:02 bot session end
+12-29 14:33:33 alpaca paper mirror: ON
+12-29 14:33:33 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-29 14:33:33 resumed state from 2026-12-29
+12-29 14:33:33 bot live start (max 5.9h)
+12-29 14:40:05 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-29 14:50:05 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-29 15:00:06 status 200:done 250:done 350:done 400:done 550:done 1000:done
