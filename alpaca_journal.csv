@@ -288,3 +288,5 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-28,550,bull_flag,USAR,-6.24,36.0,36.0,6.64,-4.32,closed
 2026-12-28,200,vwap_pullback,UP,0.7,28.0,28.0,1.42,1.55,closed
 2026-12-28,250,orb15,LEO,-2.64,41.0,41.0,5.65,-1.64,closed
+2026-12-29,400,orb5,RGTI,-4.18,10.0,10.0,11.282,-3.84,closed
+2026-12-29,1000,orb5,RGTI,-10.26,27.0,27.0,11.2804,-10.34,closed
