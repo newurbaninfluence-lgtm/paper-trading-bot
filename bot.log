@@ -8642,3 +8642,10 @@
 12-29 10:18:02 [$200] BUY 10 USAR @ 7.59 stop 7.40 half@7.78 tgt 7.97 | vwap_pullback | VWAP pullback: +9.8%, dipped to VWAP 7.52, reclaimed with green bar | news: [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,'
 12-29 10:20:04 status 200:pos USAR 250:pos RGTI 350:done 400:done 550:done 1000:done
 12-29 10:30:04 status 200:pos USAR 250:pos RGTI 350:done 400:done 550:done 1000:done
+12-29 10:40:04 status 200:pos USAR 250:pos RGTI 350:done 400:done 550:done 1000:done
+12-29 10:46:02 [$250] EXIT 5 RGTI @ 10.9 (stop) total P&L $-2.35
+12-29 10:46:06 [$250] ALPACA result RGTI: sim $-2.35 vs alpaca $-2.18 (closed)
+12-29 10:50:04 status 200:pos USAR 250:done 350:done 400:done 550:done 1000:done
+12-29 10:55:02 [$200] EXIT 10 USAR @ 7.38 (stop) total P&L $-2.1
+12-29 10:55:07 [$200] ALPACA result USAR: sim $-2.1 vs alpaca $-1.53 (closed)
+12-29 11:00:04 status 200:done 250:done 350:done 400:done 550:done 1000:done

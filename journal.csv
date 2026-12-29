@@ -292,3 +292,5 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-29,1000,orb5,RGTI,27,11.28,10.92,11.64,12.0,10.9,stop,-10.26,-1.03,1.0,,1,"5-min ORB: green first 5 min, closed above range high 11.13 | news: [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF"
 2026-12-29,350,bull_flag,QBTS,21,9.46,9.3,9.62,9.78,9.28,stop,-3.78,-1.08,1.0,,1,"Bull flag: 4.1% pole, 1.1% flag on light vol, broke 9.41 | news: [Newswire] Deadline Alert: D-Wave Quantum, Inc. Investors Ha"
 2026-12-29,550,bull_flag,QBTS,34,9.46,9.3,9.62,9.78,9.28,stop,-6.12,-1.11,1.0,,1,"Bull flag: 4.1% pole, 1.1% flag on light vol, broke 9.41 | news: [Newswire] Deadline Alert: D-Wave Quantum, Inc. Investors Ha"
+2026-12-29,250,orb15,RGTI,5,11.37,10.92,11.82,12.27,10.9,stop,-2.35,-0.94,1.0,,1,"15-min ORB: closed above 15-min high 11.30, above VWAP | news: [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF"
+2026-12-29,200,vwap_pullback,USAR,10,7.59,7.4,7.78,7.97,7.38,stop,-2.1,-1.05,1.0,,1,"VWAP pullback: +9.8%, dipped to VWAP 7.52, reclaimed with green bar | news: [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,'"
