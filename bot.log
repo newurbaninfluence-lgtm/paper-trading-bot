@@ -8530,3 +8530,23 @@
 12-28 20:53:16 labeled 0 signals with outcomes
 12-28 20:53:20 daily report written
 12-28 20:53:20 bot session end
+12-29 08:38:50 alpaca paper mirror: ON
+12-29 08:38:50 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-29 08:38:50 resumed state from 2026-12-28
+12-29 08:38:50 bot live start (max 5.9h)
+12-29 09:31:29 market brief written: briefs/2026-12-29.md (25 Benzinga items)
+12-29 09:31:30 scan keep RFL +18.5% rvol 7.0 | [Google News] RFL 8-K & SEC Filings - Yahoo Finance +8-K
+12-29 09:31:30 scan drop IONQ: negative news (SEC 424B5 filed 2026-10-14 (possible share offering))
+12-29 09:31:30 scan keep PETS +11.6% rvol 22.4 | [Benzinga] SilverCape Investments Proposes $1.50 Per Share Buyout of PetMed Expr
+12-29 09:31:30 scan keep USAR +8.6% rvol 9.9 | [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,' Says Stick With the
+12-29 09:31:30 scan keep XRX +8.5% rvol 28.5 | [Newswire] Xerox Investor News: If You Have Suffered Losses in Xerox - GlobeNews
+12-29 09:31:30 scan keep RGTI +8.2% rvol 3.0 | [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF Including Rigetti C
+12-29 09:31:30 scan keep SRL +7.8% rvol 2.5 | [Google News] Scully Royalty Ltd. Announces Proxy Materials for Extraordinary Ge
+12-29 09:31:30 scan keep UAMY +7.7% rvol 2.6 | [Benzinga] United States Antimony Corporation Announces Third Quarter 2026 Earni
+12-29 09:31:30 scan keep XPEV +7.3% rvol 4.5 | [Google News] XPEV Stock Climbs As Paris G9L Launch Fuels Global Ambitions - Tim
+12-29 09:31:30 scan keep YOU +6.7% rvol 2.3 | [Benzinga] Clear Secure Q3 2026 Earnings Call Transcript +8-K
+12-29 09:31:30 scan keep LAES +5.8% rvol 3.1 | [Benzinga] Susquehanna Securities Files Amended Schedule 13G for SEALSQ Corp
+12-29 09:31:30 scan keep NIO +5.8% rvol 2.8 | [Benzinga] NIO Inc. Schedules Third Quarter 2026 Earnings Release
+12-29 09:31:30 scan drop LZM +5.1% rvol 197.3: no news 24h
+12-29 09:31:30 scan keep LI +4.2% rvol 2.5 | [Benzinga] Li Auto Inc. Announces Unaudited Third Quarter 2026 Financial Results
+12-29 09:31:31 new day universe=['RFL', 'PETS', 'USAR', 'XRX', 'RGTI', 'SRL', 'UAMY', 'XPEV', 'YOU', 'LAES', 'NIO', 'LI']
