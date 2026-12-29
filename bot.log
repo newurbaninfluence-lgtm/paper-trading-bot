@@ -8649,3 +8649,6 @@
 12-29 10:55:02 [$200] EXIT 10 USAR @ 7.38 (stop) total P&L $-2.1
 12-29 10:55:07 [$200] ALPACA result USAR: sim $-2.1 vs alpaca $-1.53 (closed)
 12-29 11:00:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-29 11:10:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-29 11:20:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
+12-29 11:30:04 status 200:done 250:done 350:done 400:done 550:done 1000:done
