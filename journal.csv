@@ -290,3 +290,5 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-28,250,orb15,LEO,44,5.66,5.61,5.71,5.76,5.6,time,-2.64,-1.06,1.0,,1,"15-min ORB: closed above 15-min high 5.64, above VWAP | news: [Newswire] EWTN News - YouTube"
 2026-12-29,400,orb5,RGTI,11,11.28,10.92,11.64,12.0,10.9,stop,-4.18,-1.04,1.0,,1,"5-min ORB: green first 5 min, closed above range high 11.13 | news: [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF"
 2026-12-29,1000,orb5,RGTI,27,11.28,10.92,11.64,12.0,10.9,stop,-10.26,-1.03,1.0,,1,"5-min ORB: green first 5 min, closed above range high 11.13 | news: [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF"
+2026-12-29,350,bull_flag,QBTS,21,9.46,9.3,9.62,9.78,9.28,stop,-3.78,-1.08,1.0,,1,"Bull flag: 4.1% pole, 1.1% flag on light vol, broke 9.41 | news: [Newswire] Deadline Alert: D-Wave Quantum, Inc. Investors Ha"
+2026-12-29,550,bull_flag,QBTS,34,9.46,9.3,9.62,9.78,9.28,stop,-6.12,-1.11,1.0,,1,"Bull flag: 4.1% pole, 1.1% flag on light vol, broke 9.41 | news: [Newswire] Deadline Alert: D-Wave Quantum, Inc. Investors Ha"
