@@ -8782,3 +8782,31 @@
 12-30 10:00:03 scan keep TENB +5.1% rvol 2.3 | [Google News] Tenable Holdings Insider Sold Shares Worth $1,475,400, According t
 12-30 10:00:02 [$350] BUY 15 AVPT @ 20.89 stop 20.66 half@21.12 tgt 21.35 | bull_flag | Bull flag: 3.1% pole, 0.8% flag on light vol, broke 20.84 | news: [Google News] AVPT270115P00025000 Interactive Stock Chart | 
 12-30 10:00:07 status 200:pos BB 250:pos BB 350:pos AVPT 400:pos BB 550:pos BB 1000:pos BB
+12-30 10:08:02 [$350] HALF OFF 7 AVPT @ 21.12 (+1R), stop to breakeven
+12-30 10:08:04 [$350] ALPACA runner stop moved to 20.87
+12-30 10:10:04 status 200:pos BB 250:pos BB 350:pos AVPT 400:pos BB 550:pos BB 1000:pos BB
+12-30 10:15:03 scan drop NWCL +14.7% rvol 4.3: no news 24h
+12-30 10:15:03 scan keep PBT +10.8% rvol 2.7 | [Benzinga] PBT Land and Minerals Announces $250 Million Share Repurchase Program
+12-30 10:15:03 scan keep BB +9.7% rvol 7.8 | [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 Results on December 
+12-30 10:15:03 scan drop GCTS +9.2% rvol 4.6: no news 24h
+12-30 10:15:03 scan keep AVPT +9.2% rvol 3.2 | [Google News] AVPT270115P00025000 Interactive Stock Chart | AVPT Jan 2027 25.000
+12-30 10:15:03 scan keep S +9.0% rvol 4.6 | [Benzinga] Wedbush Raises Price Target on SentinelOne to $36 From $27 +8-K
+12-30 10:15:03 scan drop ALLT +9.0% rvol 8.1: no news 24h
+12-30 10:15:03 scan keep CMTL +7.6% rvol 6.8 | [Newswire] South Carolina Awards Allerium Multi-Year Contract for Continued Stat
+12-30 10:15:03 scan keep CCM +6.4% rvol 7.0 | [Google News] Crescent Cotton Mills Limited Estimates – PSX:CCM - TradingView
+12-30 10:15:03 scan keep KODK +6.3% rvol 4.8 | [Google News] Kodak (KODK) Stock Jumps 14.0% in Premarket Trading Today - GuruFo
+12-30 10:15:03 scan keep IQMX +6.1% rvol 2.6 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-30 10:15:03 scan drop AUDC +5.9% rvol 3.3: no news 24h
+12-30 10:15:03 scan keep RDWR +5.9% rvol 2.0 | [Google News] (RDWR) Movement Within Algorithmic Entry Frameworks - Stock Trader
+12-30 10:15:03 scan keep PLAY +5.6% rvol 3.3 | [Newswire] Parallel - Web Infrastructure for AI Agents - Parallel Web Systems
+12-30 10:15:03 scan keep YSG +5.2% rvol 4.2 | [Google News] Veho, Yatsen say AI tech can help strengthen consumers' trust - ma
+12-30 10:15:03 scan keep NTSK +4.8% rvol 2.9 | [Google News] Netskope (NTSK) is Gaining Serious Wall Street Attention - Yahoo F
+12-30 10:15:03 scan drop IONQ: negative news (SEC 424B5 filed 2026-10-14 (possible share offering))
+12-30 10:17:02 [$350] EXIT 8 AVPT @ 21.35 (target) total P&L $5.29
+12-30 10:17:06 [$350] ALPACA result AVPT: sim $5.29 vs alpaca $5.2 (closed)
+12-30 10:20:04 status 200:pos BB 250:pos BB 350:done 400:pos BB 550:pos BB 1000:pos BB
+12-30 10:27:02 [$400] HALF OFF 4 BB @ 14.5 (+1R), stop to breakeven
+12-30 10:27:05 [$400] ALPACA runner stop moved to 14.08
+12-30 10:27:02 [$1000] HALF OFF 11 BB @ 14.5 (+1R), stop to breakeven
+12-30 10:27:05 [$1000] ALPACA runner stop moved to 14.08
+12-30 10:30:04 status 200:pos BB 250:pos BB 350:done 400:pos BB 550:pos BB 1000:pos BB
