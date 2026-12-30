@@ -8722,3 +8722,63 @@
 12-30 09:31:22 scan keep BB +6.7% rvol 3.4 | [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 Results on December 
 12-30 09:31:22 scan drop ALLT +5.2% rvol 5.7: no news 24h
 12-30 09:31:23 new day universe=['RFL', 'BB']
+12-30 09:38:02 [$200/pm_high_break] SIGNAL BB: Premarket-high break: closed above PM high 13.86, above VWAP; stop 13.52; size 100%
+12-30 09:38:03 [$200] ALPACA paper bracket x2 sent: 4 BB limit 13.92 (ids 2)
+12-30 09:38:02 [$550/pm_high_break] SIGNAL BB: Premarket-high break: closed above PM high 13.86, above VWAP; stop 13.52; size 100%
+12-30 09:38:03 [$550] ALPACA paper bracket x2 sent: 13 BB limit 13.92 (ids 2)
+12-30 09:39:02 [$200] BUY 5 BB @ 13.91 stop 13.52 half@14.3 tgt 14.69 | pm_high_break | Premarket-high break: closed above PM high 13.86, above VWAP | news: [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 
+12-30 09:39:02 [$400/orb5] SIGNAL BB: 5-min ORB: green first 5 min, closed above range high 13.91; stop 13.62; size 100%
+12-30 09:39:02 [$400] ALPACA paper bracket x2 sent: 8 BB limit 14.08 (ids 2)
+12-30 09:39:02 [$550] BUY 14 BB @ 13.91 stop 13.52 half@14.3 tgt 14.69 | pm_high_break | Premarket-high break: closed above PM high 13.86, above VWAP | news: [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 
+12-30 09:39:02 [$1000/orb5] SIGNAL BB: 5-min ORB: green first 5 min, closed above range high 13.91; stop 13.62; size 100%
+12-30 09:39:02 [$1000] ALPACA paper bracket x2 sent: 21 BB limit 14.08 (ids 2)
+12-30 09:40:02 [$400] BUY 9 BB @ 14.06 stop 13.62 half@14.5 tgt 14.94 | orb5 | 5-min ORB: green first 5 min, closed above range high 13.91 | news: [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 
+12-30 09:40:02 [$1000] BUY 22 BB @ 14.06 stop 13.62 half@14.5 tgt 14.94 | orb5 | 5-min ORB: green first 5 min, closed above range high 13.91 | news: [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 
+12-30 09:40:03 status 200:pos BB 250:watching 350:watching 400:pos BB 550:pos BB 1000:pos BB
+12-30 09:45:03 scan keep IH +9.6% rvol 3.7 | [Newswire] Titan Machinery Inc. to Report Fiscal Third Quarter Ended October 31,
+12-30 09:45:03 scan drop ALLT +8.8% rvol 12.6: no news 24h
+12-30 09:45:03 scan keep PBT +8.6% rvol 2.8 | [Benzinga] PBT Land and Minerals Announces $250 Million Share Repurchase Program
+12-30 09:45:03 scan keep BB +8.5% rvol 10.6 | [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 Results on December 
+12-30 09:45:03 scan keep S +8.0% rvol 5.7 | [Benzinga] Wedbush Raises Price Target on SentinelOne to $36 From $27 +8-K
+12-30 09:45:04 scan keep AVPT +7.1% rvol 5.0 | [Google News] AVPT270115P00025000 Interactive Stock Chart | AVPT Jan 2027 25.000
+12-30 09:45:04 scan keep NTSK +6.8% rvol 3.9 | [Google News] Netskope (NTSK) is Gaining Serious Wall Street Attention - Yahoo F
+12-30 09:45:04 scan drop NWCL +6.5% rvol 3.9: no news 24h
+12-30 09:45:04 scan keep YSG +6.1% rvol 4.4 | [Google News] Veho, Yatsen say AI tech can help strengthen consumers' trust - ma
+12-30 09:45:05 scan drop AUDC +5.9% rvol 3.3: no news 24h
+12-30 09:45:05 scan keep RDWR +5.9% rvol 2.4 | [Google News] (RDWR) Movement Within Algorithmic Entry Frameworks - Stock Trader
+12-30 09:45:05 scan keep CCM +5.8% rvol 7.1 | [Google News] Crescent Cotton Mills Limited Estimates – PSX:CCM - TradingView
+12-30 09:45:05 scan keep RSKD +5.3% rvol 3.5 | [Benzinga] Riskified Q3 2026 Earnings Call Transcript
+12-30 09:45:05 scan keep TENB +5.2% rvol 2.3 | [Google News] Tenable Holdings Insider Sold Shares Worth $1,475,400, According t
+12-30 09:45:05 scan keep ATEN +5.0% rvol 2.1 | [Benzinga] A10 Networks Reports Financial Results for the Third Quarter of 2026 
+12-30 09:47:02 [$250/orb15] SIGNAL BB: 15-min ORB: closed above 15-min high 14.08, above VWAP; stop 13.8; size 100%
+12-30 09:47:04 [$250] ALPACA paper bracket x2 sent: 6 BB limit 14.19 (ids 2)
+12-30 09:48:02 [$250] BUY 6 BB @ 14.19 stop 13.80 half@14.58 tgt 14.97 | orb15 | 15-min ORB: closed above 15-min high 14.08, above VWAP | news: [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 
+12-30 09:49:02 [$200] HALF OFF 2 BB @ 14.3 (+1R), stop to breakeven
+12-30 09:49:04 [$200] ALPACA runner stop moved to 13.92
+12-30 09:49:02 [$550] HALF OFF 7 BB @ 14.3 (+1R), stop to breakeven
+12-30 09:49:04 [$550] ALPACA runner stop moved to 13.92
+12-30 09:50:04 status 200:pos BB 250:pos BB 350:watching 400:pos BB 550:pos BB 1000:pos BB
+12-30 09:59:02 [$350/bull_flag] SIGNAL AVPT: Bull flag: 3.1% pole, 0.8% flag on light vol, broke 20.84; stop 20.66; size 100%
+12-30 09:59:04 [$350] ALPACA paper bracket x2 sent: 16 AVPT limit 20.87 (ids 2)
+12-30 10:00:02 scan keep CNF +17.6% rvol 11.3 | [Newswire] Hyperscale Data Centers Market - Global Opportunity - GlobeNewswire
+12-30 10:00:02 scan drop NWCL +13.3% rvol 4.0: no news 24h
+12-30 10:00:02 scan keep CCM +12.8% rvol 10.4 | [Google News] Crescent Cotton Mills Limited Estimates – PSX:CCM - TradingView
+12-30 10:00:02 scan keep PBT +9.7% rvol 3.6 | [Benzinga] PBT Land and Minerals Announces $250 Million Share Repurchase Program
+12-30 10:00:02 scan drop GCTS +9.2% rvol 6.3: no news 24h
+12-30 10:00:02 scan keep BB +8.5% rvol 10.0 | [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 Results on December 
+12-30 10:00:02 scan keep S +8.1% rvol 5.6 | [Benzinga] Wedbush Raises Price Target on SentinelOne to $36 From $27 +8-K
+12-30 10:00:02 scan drop ALLT +7.4% rvol 11.0: no news 24h
+12-30 10:00:02 scan keep AVPT +7.2% rvol 4.0 | [Google News] AVPT270115P00025000 Interactive Stock Chart | AVPT Jan 2027 25.000
+12-30 10:00:02 scan keep CMTL +7.1% rvol 5.9 | [Newswire] South Carolina Awards Allerium Multi-Year Contract for Continued Stat
+12-30 10:00:02 scan drop AUDC +6.6% rvol 3.4: no news 24h
+12-30 10:00:02 scan keep IQMX +6.2% rvol 2.9 | [Google News] IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis - Simply Wa
+12-30 10:00:02 scan keep RDWR +6.0% rvol 2.7 | [Google News] (RDWR) Movement Within Algorithmic Entry Frameworks - Stock Trader
+12-30 10:00:02 scan keep PLAY +5.6% rvol 3.7 | [Newswire] Parallel - Web Infrastructure for AI Agents - Parallel Web Systems
+12-30 10:00:02 scan keep KODK +5.5% rvol 5.1 | [Google News] Kodak (KODK) Stock Jumps 14.0% in Premarket Trading Today - GuruFo
+12-30 10:00:03 scan drop EBON +5.3% rvol 4.2: no news 24h
+12-30 10:00:03 scan drop SILC +5.2% rvol 2.1: no news 24h
+12-30 10:00:03 scan drop GEN: negative news ([Newswire] Chartwells K12 Releases New "Wrap & Roll" Limited-Time Offe)
+12-30 10:00:03 scan keep ATEN +5.1% rvol 2.0 | [Benzinga] A10 Networks Reports Financial Results for the Third Quarter of 2026 
+12-30 10:00:03 scan keep TENB +5.1% rvol 2.3 | [Google News] Tenable Holdings Insider Sold Shares Worth $1,475,400, According t
+12-30 10:00:02 [$350] BUY 15 AVPT @ 20.89 stop 20.66 half@21.12 tgt 21.35 | bull_flag | Bull flag: 3.1% pole, 0.8% flag on light vol, broke 20.84 | news: [Google News] AVPT270115P00025000 Interactive Stock Chart | 
+12-30 10:00:07 status 200:pos BB 250:pos BB 350:pos AVPT 400:pos BB 550:pos BB 1000:pos BB
