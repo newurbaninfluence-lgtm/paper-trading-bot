@@ -8810,3 +8810,8 @@
 12-30 10:27:02 [$1000] HALF OFF 11 BB @ 14.5 (+1R), stop to breakeven
 12-30 10:27:05 [$1000] ALPACA runner stop moved to 14.08
 12-30 10:30:04 status 200:pos BB 250:pos BB 350:done 400:pos BB 550:pos BB 1000:pos BB
+12-30 10:40:04 status 200:pos BB 250:pos BB 350:done 400:pos BB 550:pos BB 1000:pos BB
+12-30 10:50:05 status 200:pos BB 250:pos BB 350:done 400:pos BB 550:pos BB 1000:pos BB
+12-30 10:53:02 [$250] HALF OFF 3 BB @ 14.58 (+1R), stop to breakeven
+12-30 10:53:05 [$250] ALPACA runner stop moved to 14.19
+12-30 11:00:04 status 200:pos BB 250:pos BB 350:done 400:pos BB 550:pos BB 1000:pos BB
