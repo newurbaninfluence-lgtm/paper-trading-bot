@@ -295,3 +295,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-29,250,orb15,RGTI,5,11.37,10.92,11.82,12.27,10.9,stop,-2.35,-0.94,1.0,,1,"15-min ORB: closed above 15-min high 11.30, above VWAP | news: [Benzinga] Tradr ETFs Launches 'Triple Threat' Leveraged ETF"
 2026-12-29,200,vwap_pullback,USAR,10,7.59,7.4,7.78,7.97,7.38,stop,-2.1,-1.05,1.0,,1,"VWAP pullback: +9.8%, dipped to VWAP 7.52, reclaimed with green bar | news: [Benzinga] Jim Cramer Calls Celsius 'A Second-Rate Monster,'"
 2026-12-30,350,bull_flag,AVPT,15,20.89,20.66,21.12,21.35,21.35,target,5.29,1.51,1.0,,1,"Bull flag: 3.1% pole, 0.8% flag on light vol, broke 20.84 | news: [Google News] AVPT270115P00025000 Interactive Stock Chart | "
+2026-12-30,250,orb15,BB,6,14.19,13.8,14.58,14.97,14.17,breakeven,1.11,0.44,1.0,,1,"15-min ORB: closed above 15-min high 14.08, above VWAP | news: [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 "

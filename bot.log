@@ -8844,3 +8844,8 @@
 12-30 14:40:04 status 200:pos BB 250:pos BB 350:done 400:pos BB 550:pos BB 1000:pos BB
 12-30 14:50:04 status 200:pos BB 250:pos BB 350:done 400:pos BB 550:pos BB 1000:pos BB
 12-30 15:00:04 status 200:pos BB 250:pos BB 350:done 400:pos BB 550:pos BB 1000:pos BB
+12-30 15:10:02 [$250] EXIT 3 BB @ 14.17 (breakeven) total P&L $1.11
+12-30 15:10:06 [$250] ALPACA result BB: sim $1.11 vs alpaca $1.23 (closed)
+12-30 15:10:06 status 200:pos BB 250:done 350:done 400:pos BB 550:pos BB 1000:pos BB
+12-30 15:20:04 status 200:pos BB 250:done 350:done 400:pos BB 550:pos BB 1000:pos BB
+12-30 15:30:04 status 200:pos BB 250:done 350:done 400:pos BB 550:pos BB 1000:pos BB
