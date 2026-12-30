@@ -8849,3 +8849,25 @@
 12-30 15:10:06 status 200:pos BB 250:done 350:done 400:pos BB 550:pos BB 1000:pos BB
 12-30 15:20:04 status 200:pos BB 250:done 350:done 400:pos BB 550:pos BB 1000:pos BB
 12-30 15:30:04 status 200:pos BB 250:done 350:done 400:pos BB 550:pos BB 1000:pos BB
+12-30 15:40:04 status 200:pos BB 250:done 350:done 400:pos BB 550:pos BB 1000:pos BB
+12-30 15:50:04 status 200:pos BB 250:done 350:done 400:pos BB 550:pos BB 1000:pos BB
+12-30 15:55:02 [$200] EXIT 3 BB @ 14.45 (time) total P&L $2.4
+12-30 15:55:23 alpaca DELETE /orders/e5ff2fae-7c5e-43f8-baac-46f2cf58c854 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-30 15:55:24 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"26","held_for_orders":"26","message":"insufficient qty available for order (requested: 2, available: 0)","related_orders":["a92f2496-de46-491a-8d80-e6c'
+12-30 15:55:27 [$200] ALPACA result BB: sim $2.4 vs alpaca $None (partially open)
+12-30 15:55:02 [$400] EXIT 5 BB @ 14.45 (time) total P&L $3.71
+12-30 15:55:28 alpaca DELETE /orders/4a34ebad-d12e-4544-be27-ac4c39c654f9 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-30 15:55:29 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"26","held_for_orders":"26","message":"insufficient qty available for order (requested: 4, available: 0)","related_orders":["a92f2496-de46-491a-8d80-e6c'
+12-30 15:55:31 [$400] ALPACA result BB: sim $3.71 vs alpaca $None (partially open)
+12-30 15:55:02 [$550] EXIT 7 BB @ 14.45 (time) total P&L $6.51
+12-30 15:55:32 alpaca DELETE /orders/14912bc6-3dcc-4b87-9cec-b2ae36cdd111 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-30 15:55:33 alpaca POST /orders -> 403 b'{"available":"0","code":40310000,"existing_qty":"25","held_for_orders":"25","message":"insufficient qty available for order (requested: 7, available: 0)","related_orders":["b702707b-e1f4-4265-87e3-65b'
+12-30 15:55:36 [$550] ALPACA result BB: sim $6.51 vs alpaca $None (partially open)
+12-30 15:55:02 [$1000] EXIT 11 BB @ 14.45 (time) total P&L $9.13
+12-30 15:55:37 alpaca DELETE /orders/3043292b-ab57-4ca1-bdd5-f9cad591f496 -> 422 b'{"code":42210000,"message":"order pending cancel"}'
+12-30 15:55:38 alpaca POST /orders -> 403 b'{"available":"2","code":40310000,"existing_qty":"24","held_for_orders":"22","message":"insufficient qty available for order (requested: 11, available: 2)","related_orders":["a92f2496-de46-491a-8d80-e6'
+12-30 15:55:40 [$1000] ALPACA result BB: sim $9.13 vs alpaca $None (partially open)
+12-30 16:02:22 fill test: 43 fills, avg buy vs next-bar open +0.178%, vs simulator -0.064%
+12-30 16:02:35 labeled 40 signals with outcomes
+12-30 16:02:39 daily report written
+12-30 16:02:39 bot session end
