@@ -8711,3 +8711,14 @@
 12-29 18:36:50 labeled 0 signals with outcomes
 12-29 18:36:55 daily report written
 12-29 18:36:55 bot session end
+12-30 08:38:43 alpaca paper mirror: ON
+12-30 08:38:43 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-30 08:38:43 resumed state from 2026-12-29
+12-30 08:38:43 bot live start (max 5.9h)
+12-30 09:31:21 market brief written: briefs/2026-12-30.md (25 Benzinga items)
+12-30 09:31:21 scan keep RFL +35.0% rvol 104.4 | [Google News] RFL 8-K & SEC Filings - Yahoo Finance +8-K
+12-30 09:31:22 scan drop DGICB +11.7% rvol 2.0: no news 24h
+12-30 09:31:22 scan drop GCTS +7.3% rvol 6.1: no news 24h
+12-30 09:31:22 scan keep BB +6.7% rvol 3.4 | [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 Results on December 
+12-30 09:31:22 scan drop ALLT +5.2% rvol 5.7: no news 24h
+12-30 09:31:23 new day universe=['RFL', 'BB']
