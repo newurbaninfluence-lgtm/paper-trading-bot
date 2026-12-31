@@ -1,62 +1,56 @@
-# Swing paper books (2026-12-29)
+# Swing paper books (2026-12-30)
 
-Signals at today's close (bought at the next open): INDA (trend_pb), MMSI (trend_pb), HDB (trend_pb), EPI (trend_pb), TNGX (trend_pb), SMMT (trend_pb), FRHC (trend_pb), PVLA (trend_pb), AMLX (trend_pb), ALH (trend_pb), EWTX (trend_pb), PSN (trend_pb), SARO (trend_pb), ELAN (trend_pb), CROX (trend_pb), MBX (trend_pb), TFX (trend_pb), LOAR (trend_pb), PI (trend_pb), CHYM (trend_pb), ELVN (trend_pb), KYMR (trend_pb), W (trend_pb), VVV (trend_pb), AMTM (trend_pb), PRVA (trend_pb), ARQT (trend_pb), SXT (trend_pb), CGON (trend_pb)
+Signals at today's close (bought at the next open): INDA (trend_pb), HDB (trend_pb), MMSI (trend_pb), CROX (trend_pb), ALH (trend_pb), PVLA (trend_pb), MBX (trend_pb), SMMT (trend_pb), ARQT (trend_pb), LOAR (trend_pb), EWTX (trend_pb), PI (trend_pb), CGON (trend_pb), AMLX (trend_pb), IRON (trend_pb), SARO (trend_pb), TFX (trend_pb), TARS (trend_pb), CVNA (trend_pb), EW (trend_pb), PRVA (trend_pb), IPAR (trend_pb), ORKA (trend_pb), UNFI (trend_pb), VCTR (trend_pb), TGTX (trend_pb), TBBB (trend_pb), XBI (trend_pb), HRMY (trend_pb), W (trend_pb), TMDX (trend_pb), XMTR (trend_pb), MANE (trend_pb), VVV (trend_pb), ETON (trend_pb), LIVN (trend_pb), VRDN (trend_pb), CHWY (trend_pb), ELAN (trend_pb), ICUI (trend_pb), SYRE (trend_pb), SYNA (trend_pb), KOD (trend_pb), BRKR (trend_pb), AMG (trend_pb), FTDR (trend_pb), META (trend_pb), JAZZ (trend_pb), RGLD (trend_pb), CART (trend_pb), JOYY (trend_pb), BSY (trend_pb), ASND (trend_pb), ICLR (trend_pb), ITT (trend_pb), MAS (trend_pb), NBIX (trend_pb), XNCR (trend_pb), ENOV (trend_pb), AWR (trend_pb), EL (trend_pb), KOF (trend_pb), ARES (trend_pb), VRTX (trend_pb), TVTX (trend_pb), GPN (trend_pb), SHW (trend_pb), HAS (trend_pb), SLAB (trend_pb), RVTY (trend_pb), IBB (trend_pb), IR (trend_pb), UTHR (trend_pb), VIK (trend_pb), DEO (trend_pb), ENR (trend_pb), TDY (trend_pb), VNO (trend_pb), CALF (trend_pb), MDLN (trend_pb), KMX (trend_pb), BNO (trend_pb), IHE (trend_pb), AMT (trend_pb), PTRN (trend_pb), MMYT (trend_pb), RGEN (trend_pb), BAX (trend_pb), GFF (trend_pb), SUNB (trend_pb), FTV (trend_pb), CCI (trend_pb), HRI (trend_pb), OHI (trend_pb), TXN (trend_pb), CL (trend_pb), TGLS (trend_pb), MOAT (trend_pb), ITRI (trend_pb), PSA (trend_pb), VCR (trend_pb), ATAT (trend_pb), GLBE (trend_pb), FIGS (trend_pb), TEM (trend_pb), MHK (trend_pb), J (trend_pb), MNST (trend_pb), DE (trend_pb), SWK (trend_pb)
 
 ## Open positions
 
 | Account | Ticker | Strategy | Entry date | Entry | Stop | Shares | Last | Unrealized |
 |---|---|---|---|---|---|---|---|---|
-| $200 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.3831 | 41.49 | $2.05 |
-| $200 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 0.2225 | 66.76 | $-0.38 |
-| $200 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.2406 | 97.57 | $0.01 |
-| $200 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 0.4251 | 64.22 | $0.26 |
-| $200 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.1651 | 140.98 | $-0.22 |
-| $200 | INDA | trend_pb | 2026-12-28 | 51.54 | 51.0 | 0.8593 | 51.54 | $0.0 |
-| $200 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 0.3938 | 85.12 | $-0.3 |
-| $250 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.4789 | 41.49 | $2.56 |
-| $250 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 0.2782 | 66.76 | $-0.47 |
-| $250 | EPAM | trend_pb | 2026-12-17 | 146.94 | 136.02 | 0.0822 | 158.88 | $0.98 |
-| $250 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.1771 | 97.57 | $0.01 |
-| $250 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 0.5317 | 64.22 | $0.32 |
-| $250 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.2065 | 140.98 | $-0.28 |
-| $250 | INDA | trend_pb | 2026-12-28 | 51.54 | 51.0 | 1.0737 | 51.54 | $0.0 |
-| $250 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 0.4923 | 85.12 | $-0.38 |
-| $350 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.6672 | 41.49 | $3.57 |
-| $350 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 0.3857 | 66.76 | $-0.65 |
-| $350 | EPAM | trend_pb | 2026-12-17 | 146.94 | 136.02 | 0.1152 | 158.88 | $1.38 |
-| $350 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.2465 | 97.57 | $0.01 |
-| $350 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 0.4845 | 64.22 | $0.3 |
-| $350 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.2861 | 140.98 | $-0.39 |
-| $350 | INDA | trend_pb | 2026-12-28 | 51.54 | 51.0 | 1.7903 | 51.54 | $0.0 |
-| $350 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 0.6904 | 85.12 | $-0.53 |
-| $400 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.7625 | 41.49 | $4.08 |
-| $400 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 0.4408 | 66.76 | $-0.74 |
-| $400 | EPAM | trend_pb | 2026-12-17 | 146.94 | 136.02 | 0.1316 | 158.88 | $1.57 |
-| $400 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.2817 | 97.57 | $0.01 |
-| $400 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 0.5542 | 64.22 | $0.34 |
-| $400 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.327 | 140.98 | $-0.44 |
-| $400 | INDA | trend_pb | 2026-12-28 | 51.54 | 51.0 | 2.046 | 51.54 | $0.0 |
-| $400 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 0.7888 | 85.12 | $-0.61 |
-| $550 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.0484 | 41.49 | $5.61 |
-| $550 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.0351 | 305.87 | $-0.07 |
-| $550 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 0.607 | 66.76 | $-1.03 |
-| $550 | EPAM | trend_pb | 2026-12-17 | 146.94 | 136.02 | 0.1806 | 158.88 | $2.16 |
-| $550 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.3873 | 97.57 | $0.02 |
-| $550 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 0.7614 | 64.22 | $0.46 |
-| $550 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.4503 | 140.98 | $-0.61 |
-| $550 | FCN | trend_pb | 2026-12-24 | 205.61 | 196.33 | 0.053 | 204.78 | $-0.04 |
-| $550 | INDA | trend_pb | 2026-12-28 | 51.54 | 51.0 | 2.4104 | 51.54 | $0.0 |
-| $550 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 1.0768 | 85.12 | $-0.83 |
-| $1000 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.9011 | 41.49 | $10.17 |
-| $1000 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.1032 | 305.87 | $-0.22 |
-| $1000 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 1.1011 | 66.76 | $-1.86 |
-| $1000 | EPAM | trend_pb | 2026-12-17 | 146.94 | 136.02 | 0.3273 | 158.88 | $3.91 |
-| $1000 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.7022 | 97.57 | $0.03 |
-| $1000 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 1.1604 | 64.22 | $0.71 |
-| $1000 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.8169 | 140.98 | $-1.11 |
-| $1000 | FCN | trend_pb | 2026-12-24 | 205.61 | 196.33 | 0.0975 | 204.78 | $-0.08 |
-| $1000 | INDA | trend_pb | 2026-12-28 | 51.54 | 51.0 | 4.1226 | 51.54 | $0.0 |
-| $1000 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 2.1234 | 85.12 | $-1.64 |
+| $200 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.3831 | 44.88 | $3.35 |
+| $200 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 0.2225 | 65.68 | $-0.62 |
+| $200 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.2406 | 96.33 | $-0.29 |
+| $200 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 0.4251 | 63.71 | $0.04 |
+| $200 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.1651 | 136.77 | $-0.92 |
+| $200 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 0.3938 | 84.89 | $-0.39 |
+| $250 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.4789 | 44.88 | $4.19 |
+| $250 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 0.2782 | 65.68 | $-0.77 |
+| $250 | EPAM | trend_pb | 2026-12-17 | 146.94 | 136.02 | 0.0822 | 159.65 | $1.04 |
+| $250 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.1771 | 96.33 | $-0.21 |
+| $250 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 0.5317 | 63.71 | $0.05 |
+| $250 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.2065 | 136.77 | $-1.15 |
+| $250 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 0.4923 | 84.89 | $-0.49 |
+| $350 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.6672 | 44.88 | $5.83 |
+| $350 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 0.3857 | 65.68 | $-1.07 |
+| $350 | EPAM | trend_pb | 2026-12-17 | 146.94 | 136.02 | 0.1152 | 159.65 | $1.46 |
+| $350 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.2465 | 96.33 | $-0.3 |
+| $350 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 0.4845 | 63.71 | $0.05 |
+| $350 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.2861 | 136.77 | $-1.59 |
+| $350 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 0.6904 | 84.89 | $-0.69 |
+| $400 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 0.7625 | 44.88 | $6.66 |
+| $400 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 0.4408 | 65.68 | $-1.22 |
+| $400 | EPAM | trend_pb | 2026-12-17 | 146.94 | 136.02 | 0.1316 | 159.65 | $1.67 |
+| $400 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.2817 | 96.33 | $-0.34 |
+| $400 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 0.5542 | 63.71 | $0.06 |
+| $400 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.327 | 136.77 | $-1.82 |
+| $400 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 0.7888 | 84.89 | $-0.79 |
+| $550 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.0484 | 44.88 | $9.16 |
+| $550 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.0351 | 304.38 | $-0.13 |
+| $550 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 0.607 | 65.68 | $-1.68 |
+| $550 | EPAM | trend_pb | 2026-12-17 | 146.94 | 136.02 | 0.1806 | 159.65 | $2.3 |
+| $550 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.3873 | 96.33 | $-0.46 |
+| $550 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 0.7614 | 63.71 | $0.08 |
+| $550 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.4503 | 136.77 | $-2.51 |
+| $550 | FCN | trend_pb | 2026-12-24 | 205.61 | 196.33 | 0.053 | 204.74 | $-0.05 |
+| $550 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 1.0768 | 84.89 | $-1.08 |
+| $1000 | NTSK | earn_gap | 2026-12-04 | 36.14 | 31.5 | 1.9011 | 44.88 | $16.62 |
+| $1000 | BIIB | earn_gap | 2026-12-04 | 308.0 | 270.99 | 0.1032 | 304.38 | $-0.37 |
+| $1000 | ALKS | earn_gap | 2026-12-17 | 68.45 | 60.47 | 1.1011 | 65.68 | $-3.05 |
+| $1000 | EPAM | trend_pb | 2026-12-17 | 146.94 | 136.02 | 0.3273 | 159.65 | $4.16 |
+| $1000 | DEO | trend_pb | 2026-12-22 | 97.53 | 92.84 | 0.7022 | 96.33 | $-0.84 |
+| $1000 | BMRN | trend_pb | 2026-12-23 | 63.61 | 59.45 | 1.1604 | 63.71 | $0.12 |
+| $1000 | CROX | trend_pb | 2026-12-24 | 142.34 | 131.58 | 0.8169 | 136.77 | $-4.55 |
+| $1000 | FCN | trend_pb | 2026-12-24 | 205.61 | 196.33 | 0.0975 | 204.74 | $-0.08 |
+| $1000 | MMSI | trend_pb | 2026-12-29 | 85.89 | 82.1 | 2.1234 | 84.89 | $-2.12 |
 
 ## Closed trades
 
@@ -107,6 +101,7 @@ Signals at today's close (bought at the next open): INDA (trend_pb), MMSI (trend
 | $200 | CRBG | trend_pb | 2026-12-11 | 2026-12-24 | time | $1.78 | 0.98 |
 | $200 | QTWO | trend_pb | 2026-12-11 | 2026-12-24 | time | $0.49 | 0.27 |
 | $200 | EG | trend_pb | 2026-12-14 | 2026-12-28 | time | $1.3 | 0.72 |
+| $200 | INDA | trend_pb | 2026-12-28 | 2026-12-30 | stop | $-0.49 | -0.27 |
 | $250 | DNTH | trend_pb | 2026-10-12 | 2026-10-15 | stop | $-2.52 | -1.01 |
 | $250 | JAZZ | trend_pb | 2026-10-12 | 2026-10-23 | time | $-0.84 | -0.34 |
 | $250 | AMBQ | trend_pb | 2026-10-12 | 2026-10-14 | stop | $-2.51 | -1.0 |
@@ -152,6 +147,7 @@ Signals at today's close (bought at the next open): INDA (trend_pb), MMSI (trend
 | $250 | CRBG | trend_pb | 2026-12-11 | 2026-12-24 | time | $2.22 | 0.98 |
 | $250 | QTWO | trend_pb | 2026-12-11 | 2026-12-24 | time | $0.61 | 0.27 |
 | $250 | EG | trend_pb | 2026-12-14 | 2026-12-28 | time | $1.63 | 0.73 |
+| $250 | INDA | trend_pb | 2026-12-28 | 2026-12-30 | stop | $-0.62 | -0.28 |
 | $350 | DNTH | trend_pb | 2026-10-12 | 2026-10-15 | stop | $-3.53 | -1.01 |
 | $350 | JAZZ | trend_pb | 2026-10-12 | 2026-10-23 | time | $-1.17 | -0.33 |
 | $350 | AMBQ | trend_pb | 2026-10-12 | 2026-10-14 | stop | $-3.52 | -1.01 |
@@ -199,6 +195,7 @@ Signals at today's close (bought at the next open): INDA (trend_pb), MMSI (trend
 | $350 | CRBG | trend_pb | 2026-12-11 | 2026-12-24 | time | $3.08 | 0.98 |
 | $350 | QTWO | trend_pb | 2026-12-11 | 2026-12-24 | time | $1.46 | 0.46 |
 | $350 | EG | trend_pb | 2026-12-14 | 2026-12-28 | time | $2.28 | 0.73 |
+| $350 | INDA | trend_pb | 2026-12-28 | 2026-12-30 | stop | $-1.03 | -0.33 |
 | $400 | DNTH | trend_pb | 2026-10-12 | 2026-10-15 | stop | $-4.03 | -1.01 |
 | $400 | JAZZ | trend_pb | 2026-10-12 | 2026-10-23 | time | $-1.34 | -0.34 |
 | $400 | AMBQ | trend_pb | 2026-10-12 | 2026-10-14 | stop | $-4.02 | -1.0 |
@@ -246,6 +243,7 @@ Signals at today's close (bought at the next open): INDA (trend_pb), MMSI (trend
 | $400 | CRBG | trend_pb | 2026-12-11 | 2026-12-24 | time | $3.52 | 0.98 |
 | $400 | QTWO | trend_pb | 2026-12-11 | 2026-12-24 | time | $1.66 | 0.46 |
 | $400 | EG | trend_pb | 2026-12-14 | 2026-12-28 | time | $2.61 | 0.73 |
+| $400 | INDA | trend_pb | 2026-12-28 | 2026-12-30 | stop | $-1.18 | -0.33 |
 | $550 | DNTH | trend_pb | 2026-10-12 | 2026-10-15 | stop | $-5.54 | -1.01 |
 | $550 | JAZZ | trend_pb | 2026-10-12 | 2026-10-23 | time | $-1.84 | -0.33 |
 | $550 | AMBQ | trend_pb | 2026-10-12 | 2026-10-14 | stop | $-5.53 | -1.01 |
@@ -293,6 +291,7 @@ Signals at today's close (bought at the next open): INDA (trend_pb), MMSI (trend
 | $550 | CRBG | trend_pb | 2026-12-11 | 2026-12-24 | time | $4.85 | 0.98 |
 | $550 | QTWO | trend_pb | 2026-12-11 | 2026-12-24 | time | $1.9 | 0.38 |
 | $550 | EG | trend_pb | 2026-12-14 | 2026-12-28 | time | $3.56 | 0.73 |
+| $550 | INDA | trend_pb | 2026-12-28 | 2026-12-30 | stop | $-1.39 | -0.28 |
 | $1000 | DNTH | trend_pb | 2026-10-12 | 2026-10-15 | stop | $-10.07 | -1.01 |
 | $1000 | JAZZ | trend_pb | 2026-10-12 | 2026-10-23 | time | $-3.35 | -0.34 |
 | $1000 | AMBQ | trend_pb | 2026-10-12 | 2026-10-14 | stop | $-10.05 | -1.01 |
@@ -343,5 +342,6 @@ Signals at today's close (bought at the next open): INDA (trend_pb), MMSI (trend
 | $1000 | CRBG | trend_pb | 2026-12-11 | 2026-12-24 | time | $8.8 | 0.98 |
 | $1000 | QTWO | trend_pb | 2026-12-11 | 2026-12-24 | time | $2.93 | 0.33 |
 | $1000 | EG | trend_pb | 2026-12-14 | 2026-12-28 | time | $7.02 | 0.79 |
+| $1000 | INDA | trend_pb | 2026-12-28 | 2026-12-30 | stop | $-2.37 | -0.27 |
 
-**Closed P&L: $-276.02**
+**Closed P&L: $-283.10**
