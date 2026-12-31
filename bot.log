@@ -8903,3 +8903,52 @@
 12-31 09:31:31 scan drop GCTS +5.5% rvol 2.1: no news 24h
 12-31 09:31:31 scan keep BILI +4.8% rvol 2.7 | [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at 1.58, but Shares Sli
 12-31 09:31:34 new day universe=['FCX', 'SPCE', 'KC', 'MSTR', 'BMNR', 'CRCL', 'BILI']
+12-31 09:40:03 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:watching
+12-31 09:45:03 scan drop TGB +23.1% rvol 27.2: no news 24h
+12-31 09:45:03 scan keep FCX +13.9% rvol 14.8 | [Benzinga] President Trump Announces 15% Tariff on Refined Copper Imports
+12-31 09:45:04 scan keep HBM +12.0% rvol 6.6 | [Google News] Hudbay Minerals Inc. (Canada) (HBM) Stock Price | Live Quotes & Ch
+12-31 09:45:04 scan drop SQNS +10.2% rvol 49.9: no news 24h
+12-31 09:45:04 scan keep MSTR +6.9% rvol 6.6 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
+12-31 09:45:04 scan drop PSLV +6.6% rvol 3.9: no news 24h
+12-31 09:45:04 scan keep PURR +6.5% rvol 2.2 | [Newswire] lemme - Instagram +8-K
+12-31 09:45:04 scan keep KC +6.1% rvol 5.3 | [Newswire] KC G.I.F.T. | Grants and free services for Black businesses in Kansas
+12-31 09:45:04 scan drop ERO: negative news ([Google News] Target is offering 41% off this luxurious cloud couch an)
+12-31 09:45:04 scan drop SILC +5.7% rvol 3.6: no news 24h
+12-31 09:45:04 scan keep BMNR +5.4% rvol 3.8 | [Benzinga] Bitmine Immersion Technologies Announces Halt to Weekly Ethereum Purc
+12-31 09:45:05 scan keep AKA +5.2% rvol 9.0 | [Newswire] aspca - Instagram
+12-31 09:45:05 scan keep SBSW +4.8% rvol 3.3 | [Google News] SBSW Mar 2027 7.000 call (SBSW270319C00007000) interactive stock c
+12-31 09:45:06 scan keep TECK +4.7% rvol 2.8 | [Newswire] Snowline Gold Strengthens Mangement Team with Appointment of VP Busin
+12-31 09:45:06 scan keep BILI +4.2% rvol 6.8 | [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at 1.58, but Shares Sli
+12-31 09:45:06 scan keep PAAS +4.1% rvol 2.7 | [Newswire] My Mountain Mover Combines AI and Human Expertise to Accelerate Healt
+12-31 09:45:06 scan drop GEMI +4.1% rvol 6.5: no news 24h
+12-31 09:50:04 status 200:watching 250:watching 350:watching 400:watching 550:watching 1000:watching
+12-31 09:57:02 [$250/failed_breakdown] SIGNAL SPCE: Failed breakdown: flushed to 1.08 under opening-range low 1.10, reclaimed it; stop 1.07; size 100%
+12-31 09:57:05 [$250] ALPACA paper bracket x2 sent: 38 SPCE limit 1.14 (ids 2)
+12-31 09:57:02 [$550/failed_breakdown] SIGNAL SPCE: Failed breakdown: flushed to 1.08 under opening-range low 1.10, reclaimed it; stop 1.07; size 100%
+12-31 09:57:05 [$550] ALPACA paper bracket x2 sent: 84 SPCE limit 1.14 (ids 2)
+12-31 09:58:02 [$250] BUY 49 SPCE @ 1.12 stop 1.07 half@1.17 tgt 1.22 | failed_breakdown | Failed breakdown: flushed to 1.08 under opening-range low 1.10, reclaimed it | news: [Benzinga] Virgin Galactic and Abu Dhabi Investment Office t
+12-31 09:58:02 [$550] BUY 109 SPCE @ 1.12 stop 1.07 half@1.17 tgt 1.22 | failed_breakdown | Failed breakdown: flushed to 1.08 under opening-range low 1.10, reclaimed it | news: [Benzinga] Virgin Galactic and Abu Dhabi Investment Office t
+12-31 10:00:03 scan drop TGB +24.4% rvol 22.9: no news 24h
+12-31 10:00:03 scan keep FCX +12.8% rvol 12.6 | [Benzinga] President Trump Announces 15% Tariff on Refined Copper Imports
+12-31 10:00:03 scan keep HBM +11.3% rvol 5.8 | [Google News] Hudbay Minerals Inc. (Canada) (HBM) Stock Price | Live Quotes & Ch
+12-31 10:00:03 scan drop SILC +11.2% rvol 4.1: no news 24h
+12-31 10:00:03 scan drop SQNS +10.6% rvol 33.9: no news 24h
+12-31 10:00:03 scan drop GEMI +7.9% rvol 5.5: no news 24h
+12-31 10:00:03 scan keep CNF +7.3% rvol 11.3 | [Newswire] Hyperscale Data Centers Market - Global Opportunity - GlobeNewswire
+12-31 10:00:03 scan keep MSTR +7.1% rvol 5.6 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
+12-31 10:00:03 scan keep KC +6.8% rvol 4.6 | [Newswire] KC G.I.F.T. | Grants and free services for Black businesses in Kansas
+12-31 10:00:03 scan drop PSLV +6.1% rvol 3.6: no news 24h
+12-31 10:00:03 scan drop ERO: negative news ([Google News] Target is offering 41% off this luxurious cloud couch an)
+12-31 10:00:03 scan keep AGLT +5.1% rvol 3.8 | [Google News] Total debt per share of Agility Robotics, Inc. – NASDAQ:AGLT - Tra
+12-31 10:00:03 scan keep SBSW +5.0% rvol 2.6 | [Google News] SBSW Mar 2027 7.000 call (SBSW270319C00007000) interactive stock c
+12-31 10:00:03 scan keep TECK +4.9% rvol 2.8 | [Newswire] Snowline Gold Strengthens Mangement Team with Appointment of VP Busin
+12-31 10:00:03 scan keep BILI +4.7% rvol 4.9 | [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at 1.58, but Shares Sli
+12-31 10:00:03 scan keep BMNR +4.6% rvol 3.6 | [Benzinga] Bitmine Immersion Technologies Announces Halt to Weekly Ethereum Purc
+12-31 10:00:03 scan keep PAAS +4.1% rvol 2.7 | [Newswire] My Mountain Mover Combines AI and Human Expertise to Accelerate Healt
+12-31 10:00:02 [$200/vwap_pullback] SIGNAL BILI: VWAP pullback: +4.7%, dipped to VWAP 12.64, reclaimed with green bar; stop 12.62; size 100%
+12-31 10:00:08 [$200] ALPACA paper bracket x2 sent: 15 BILI limit 12.71 (ids 2)
+12-31 10:00:02 [$400/vwap_pullback] SIGNAL BILI: VWAP pullback: +4.7%, dipped to VWAP 12.64, reclaimed with green bar; stop 12.62; size 100%
+12-31 10:00:08 [$400] ALPACA paper bracket x2 sent: 31 BILI limit 12.71 (ids 2)
+12-31 10:00:08 status 200:pending 250:pos SPCE 350:watching 400:pending 550:pos SPCE 1000:watching
+12-31 10:01:02 [$200] BUY 15 BILI @ 12.7 stop 12.62 half@12.78 tgt 12.86 | vwap_pullback | VWAP pullback: +4.7%, dipped to VWAP 12.64, reclaimed with green bar | news: [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at 
+12-31 10:01:02 [$400] BUY 31 BILI @ 12.7 stop 12.62 half@12.78 tgt 12.86 | vwap_pullback | VWAP pullback: +4.7%, dipped to VWAP 12.64, reclaimed with green bar | news: [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at 
