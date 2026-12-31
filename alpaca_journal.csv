@@ -300,3 +300,5 @@ date,account,strategy,ticker,sim_pnl,alp_shares_in,alp_shares_out,alp_avg_entry,
 2026-12-30,400,orb5,BB,3.71,8.0,4.0,14.0275,,partially open
 2026-12-30,550,pm_high_break,BB,6.51,13.0,6.0,13.8808,,partially open
 2026-12-30,1000,orb5,BB,9.13,21.0,10.0,14.03,,partially open
+2026-12-31,200,vwap_pullback,BILI,-1.5,15.0,15.0,12.658,-0.57,closed
+2026-12-31,400,vwap_pullback,BILI,-3.1,31.0,31.0,12.66,-1.25,closed

@@ -8952,3 +8952,33 @@
 12-31 10:00:08 status 200:pending 250:pos SPCE 350:watching 400:pending 550:pos SPCE 1000:watching
 12-31 10:01:02 [$200] BUY 15 BILI @ 12.7 stop 12.62 half@12.78 tgt 12.86 | vwap_pullback | VWAP pullback: +4.7%, dipped to VWAP 12.64, reclaimed with green bar | news: [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at 
 12-31 10:01:02 [$400] BUY 31 BILI @ 12.7 stop 12.62 half@12.78 tgt 12.86 | vwap_pullback | VWAP pullback: +4.7%, dipped to VWAP 12.64, reclaimed with green bar | news: [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at 
+12-31 10:04:02 [$1000/orb5] SIGNAL SBSW: 5-min ORB: green first 5 min, closed above range high 7.98; stop 7.91; size 100%
+12-31 10:04:05 [$1000] ALPACA paper bracket x2 sent: 90 SBSW limit 8.02 (ids 2)
+12-31 10:05:02 [$1000] BUY 100 SBSW @ 8.01 stop 7.91 half@8.11 tgt 8.21 | orb5 | 5-min ORB: green first 5 min, closed above range high 7.98 | news: [Google News] SBSW Mar 2027 7.000 call (SBSW270319C00007000)
+12-31 10:10:04 status 200:pos BILI 250:pos SPCE 350:watching 400:pos BILI 550:pos SPCE 1000:pos SBSW
+12-31 10:15:03 scan drop TGB +25.6% rvol 19.4: no news 24h
+12-31 10:15:03 scan keep FCX +14.3% rvol 9.8 | [Benzinga] President Trump Announces 15% Tariff on Refined Copper Imports
+12-31 10:15:03 scan keep HBM +12.8% rvol 4.8 | [Google News] Hudbay Minerals Inc. (Canada) (HBM) Stock Price | Live Quotes & Ch
+12-31 10:15:03 scan drop SQNS +11.1% rvol 22.9: no news 24h
+12-31 10:15:03 scan keep TSQ +10.9% rvol 3.0 | [Google News] Michael S. Dell is named as a potential beneficial owner of Townsq
+12-31 10:15:03 scan drop SILC +9.9% rvol 3.9: no news 24h
+12-31 10:15:04 scan drop FLWS +8.1% rvol 2.6: no news 24h
+12-31 10:15:04 scan drop ERO: negative news ([Google News] Target is offering 41% off this luxurious cloud couch an)
+12-31 10:15:04 scan keep MSTR +6.4% rvol 4.3 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
+12-31 10:15:04 scan keep KC +6.2% rvol 3.5 | [Newswire] KC G.I.F.T. | Grants and free services for Black businesses in Kansas
+12-31 10:15:04 scan drop GEMI +6.0% rvol 4.5: no news 24h
+12-31 10:15:04 scan drop PSLV +6.0% rvol 2.8: no news 24h
+12-31 10:15:04 scan keep OM +5.7% rvol 4.2 | [Newswire] Did Outset Medical, Inc. Insiders Breach their Fiduciary Duties to Sh
+12-31 10:15:04 scan keep SBSW +5.1% rvol 2.1 | [Google News] SBSW Mar 2027 7.000 call (SBSW270319C00007000) interactive stock c
+12-31 10:15:04 scan keep TECK +5.0% rvol 2.1 | [Newswire] Snowline Gold Strengthens Mangement Team with Appointment of VP Busin
+12-31 10:15:04 scan keep SPCE +4.8% rvol 6.8 | [Benzinga] Virgin Galactic and Abu Dhabi Investment Office to Explore Spacefligh
+12-31 10:15:04 scan keep PAAS +4.7% rvol 2.4 | [Newswire] My Mountain Mover Combines AI and Human Expertise to Accelerate Healt
+12-31 10:15:04 scan keep BILI +4.3% rvol 3.5 | [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at 1.58, but Shares Sli
+12-31 10:15:04 scan drop RERE +4.3% rvol 4.2: no news 24h
+12-31 10:15:05 scan keep AG +4.2% rvol 2.2 | [Newswire] Zydus and Formycon sign exclusive licensing agreement for pembrolizum
+12-31 10:18:02 [$200] EXIT 15 BILI @ 12.6 (stop) total P&L $-1.5
+12-31 10:18:07 [$200] ALPACA result BILI: sim $-1.5 vs alpaca $-0.57 (closed)
+12-31 10:18:02 [$400] EXIT 31 BILI @ 12.6 (stop) total P&L $-3.1
+12-31 10:18:09 [$400] ALPACA result BILI: sim $-3.1 vs alpaca $-1.25 (closed)
+12-31 10:20:06 status 200:done 250:pos SPCE 350:watching 400:done 550:pos SPCE 1000:pos SBSW
+12-31 10:30:05 status 200:done 250:pos SPCE 350:watching 400:done 550:pos SPCE 1000:pos SBSW
