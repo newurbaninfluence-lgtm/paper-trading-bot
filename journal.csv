@@ -302,3 +302,4 @@ date,account,strategy,ticker,shares,entry,stop,half_at,target,exit,exit_reason,p
 2026-12-30,1000,orb5,BB,22,14.06,13.62,14.5,14.94,14.45,time,9.13,0.91,1.0,,1,"5-min ORB: green first 5 min, closed above range high 13.91 | news: [Benzinga] BlackBerry to Announce Fiscal Third Quarter 2027 "
 2026-12-31,200,vwap_pullback,BILI,15,12.7,12.62,12.78,12.86,12.6,stop,-1.5,-0.75,1.0,,1,"VWAP pullback: +4.7%, dipped to VWAP 12.64, reclaimed with green bar | news: [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at "
 2026-12-31,400,vwap_pullback,BILI,31,12.7,12.62,12.78,12.86,12.6,stop,-3.1,-0.78,1.0,,1,"VWAP pullback: +4.7%, dipped to VWAP 12.64, reclaimed with green bar | news: [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at "
+2026-12-31,1000,orb5,SBSW,100,8.01,7.91,8.11,8.21,7.89,stop,-12.0,-1.2,1.0,,1,"5-min ORB: green first 5 min, closed above range high 7.98 | news: [Google News] SBSW Mar 2027 7.000 call (SBSW270319C00007000)"
