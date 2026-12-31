@@ -9020,3 +9020,9 @@
 12-31 14:40:04 status 200:done 250:done 350:watching 400:done 550:done 1000:done
 12-31 14:50:03 status 200:done 250:done 350:watching 400:done 550:done 1000:done
 12-31 15:00:04 status 200:done 250:done 350:watching 400:done 550:done 1000:done
+12-31 15:10:04 status 200:done 250:done 350:watching 400:done 550:done 1000:done
+12-31 15:20:04 status 200:done 250:done 350:watching 400:done 550:done 1000:done
+12-31 15:30:02 [$350/eod_squeeze] SIGNAL HBM: EOD squeeze: +13.0%, within 1% of HOD 20.53, hold to next open; stop 20.31; size 100%
+12-31 15:30:05 [$350] ALPACA paper bracket x2 sent: 17 HBM limit 20.46 (ids 2)
+12-31 15:30:05 status 200:done 250:done 350:pending 400:done 550:done 1000:done
+12-31 15:31:02 [$350] BUY 17 HBM @ 20.46 stop 20.31 half@20.61 tgt 20.76 | eod_squeeze | EOD squeeze: +13.0%, within 1% of HOD 20.53, hold to next open | news: [Google News] Hudbay Minerals Inc. (Canada) (HBM) Stock Pric
