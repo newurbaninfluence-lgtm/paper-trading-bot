@@ -8987,3 +8987,10 @@
 12-31 11:00:05 status 200:done 250:pos SPCE 350:watching 400:done 550:pos SPCE 1000:pos SBSW
 12-31 11:01:02 [$1000] EXIT 100 SBSW @ 7.89 (stop) total P&L $-12.0
 12-31 11:01:07 [$1000] ALPACA result SBSW: sim $-12.0 vs alpaca $-8.1 (closed)
+12-31 11:06:02 [$250] EXIT 49 SPCE @ 1.05 (stop) total P&L $-3.43
+12-31 11:06:07 [$250] ALPACA result SPCE: sim $-3.43 vs alpaca $-1.52 (closed)
+12-31 11:06:02 [$550] EXIT 109 SPCE @ 1.05 (stop) total P&L $-7.63
+12-31 11:06:09 [$550] ALPACA result SPCE: sim $-7.63 vs alpaca $-3.36 (closed)
+12-31 11:10:05 status 200:done 250:done 350:watching 400:done 550:done 1000:done
+12-31 11:20:05 status 200:done 250:done 350:watching 400:done 550:done 1000:done
+12-31 11:30:05 status 200:done 250:done 350:watching 400:done 550:done 1000:done
