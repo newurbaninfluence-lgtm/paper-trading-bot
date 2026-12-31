@@ -8887,3 +8887,19 @@
 12-30 18:38:14 labeled 0 signals with outcomes
 12-30 18:38:20 daily report written
 12-30 18:38:20 bot session end
+12-31 08:38:18 alpaca paper mirror: ON
+12-31 08:38:18 model filter: off; strategies off: ['hod_break', 'pm_high_break', 'orb15', 'orb5', 'afternoon_hod', 'bull_flag', 'ema_bounce', 'failed_breakdown', 'eod_squeeze', 'vwap_pullback']
+12-31 08:38:18 resumed state from 2026-12-30
+12-31 08:38:18 bot live start (max 5.9h)
+12-31 09:31:29 market brief written: briefs/2026-12-31.md (25 Benzinga items)
+12-31 09:31:31 scan keep FCX +12.0% rvol 5.2 | [Benzinga] President Trump Announces 15% Tariff on Refined Copper Imports
+12-31 09:31:31 scan keep SPCE +9.9% rvol 5.7 | [Benzinga] Virgin Galactic and Abu Dhabi Investment Office to Explore Spacefligh
+12-31 09:31:31 scan keep KC +9.6% rvol 2.8 | [Newswire] KC G.I.F.T. | Grants and free services for Black businesses in Kansas
+12-31 09:31:31 scan keep MSTR +8.1% rvol 4.5 | [Google News] MSTR Stock Jumps In Premarket As Bitcoin Reclaims $61K After Bruta
+12-31 09:31:31 scan keep BMNR +7.6% rvol 2.2 | [Benzinga] Bitmine Immersion Technologies Announces Halt to Weekly Ethereum Purc
+12-31 09:31:31 scan drop ERO: negative news ([Google News] Target is offering 41% off this luxurious cloud couch an)
+12-31 09:31:31 scan drop PSLV +6.4% rvol 2.6: no news 24h
+12-31 09:31:31 scan keep CRCL +6.0% rvol 2.1 | [Google News] Circle Rises 7% As Broad-Market Rebound Lifts Stocks - StocksToTra
+12-31 09:31:31 scan drop GCTS +5.5% rvol 2.1: no news 24h
+12-31 09:31:31 scan keep BILI +4.8% rvol 2.7 | [Google News] BILI Q2 2026 Earnings: EPS Beats Consensus at 1.58, but Shares Sli
+12-31 09:31:34 new day universe=['FCX', 'SPCE', 'KC', 'MSTR', 'BMNR', 'CRCL', 'BILI']
